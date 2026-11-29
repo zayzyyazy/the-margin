@@ -1,0 +1,974 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T13:59:23.966531+00:00",
+ "candidates": 137,
+ "sources_active": 52,
+ "sources_ok": 49,
+ "sources_failed": [
+  "Behavioral Scientist",
+  "The New Atlantis",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "7297a0c64ee2",
+   "title": "Reading List 11/28/2026",
+   "link": "https://www.construction-physics.com/p/reading-list-11282026",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-11-28T18:16:29+00:00",
+   "bucket": "economy",
+   "excerpt": "Welcome to the reading list, a weekly roundup of news and links related to buildings, infrastructure and industrial technology. This week we look at prefab startup Boxabl’s struggles, Asian electricity demand, SpaceX’s “Starmind” satellite constellation, Anthropic’s internal compute use, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 539,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.855,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "50d26f3cc8e0",
+   "title": "datasette-charts-pie 0.1a0",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-11-28T06:28:23+00:00",
+   "bucket": "ai",
+   "excerpt": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose. Tags: datasette-charts, datasette, visualization",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.187,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "534b5ac47796",
+   "title": "What exile was like for the first people called ‘refugees’",
+   "link": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
+   "source": "Psyche",
+   "authors": [
+    "Nora Baker"
+   ],
+   "published": "2026-11-26T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.369,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a97b6d5acec5",
+   "title": "3D Printed Pocket Watch For People With Big Pockets",
+   "link": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/",
+   "source": "Hackaday",
+   "authors": [
+    "Tyler August"
+   ],
+   "published": "2026-11-29T12:00:51+00:00",
+   "bucket": "discovery",
+   "excerpt": "In this case, we mean “big pockets” quite literally — it wouldn’t cost much to print all the parts for [Nerd3D]’s 3D-printed pocket watch, but at the size of an …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.1,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "60496bd39570",
+   "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+   "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+   "source": "Latent Space",
+   "authors": [
+    "Latent.Space"
+   ],
+   "published": "2026-11-27T22:19:18+00:00",
+   "bucket": "ai",
+   "excerpt": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 363,
+   "access": "free",
+   "lang": "en",
+   "score": 4.037,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "83164aa8c988",
+   "title": "Can America grow its way out of debt?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Tyler Cowen"
+   ],
+   "published": "2026-11-29T06:05:34+00:00",
+   "bucket": "economy",
+   "excerpt": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136% …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 651,
+   "access": "free",
+   "lang": "en",
+   "score": 3.839,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "f119bb0ba91c",
+   "title": "How labour demand is changing as AI improves",
+   "link": "https://cepr.org/voxeu/columns/how-labour-demand-changing-ai-improves",
+   "source": "VoxEU (CEPR)",
+   "authors": [
+    "Sakai Ando, Divya Kirti, Willa Lin, Assyifa Szami Ilman"
+   ],
+   "published": "2026-11-29T00:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "The rapid advances in AI have raised concerns about labour market disruption. Drawing on over 700 million online job postings across 110 economies, this column finds that labour demand has declined by nearly 10% in more AI-exposed occupations, but this impact has stabilised even as AI has become more capable. Meanwhile, demand for emerging AI skills has grown rapidly, particularly in more-exposed occupations. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.489,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 6.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "c0b5868296",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "eisenkot",
+     "netanyahu",
+     "israeli",
+     "israel"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+      "published": "2026-11-29T13:26:13+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1313,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-29T12:51:56+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 516,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
+      "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "published": "2026-11-29T12:23:02+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 895,
+      "id": "S3"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+      "published": "2026-11-29T08:45:10+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 435,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+      "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-11-28T20:39:00+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+      "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
+      "kind": "reporting",
+      "published": "2026-11-28T12:14:49+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israeli Rivals Hold Talks on Proposed Unity Government",
+     "parts": {
+      "happened": [
+       {
+        "text": "Israeli caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met for businesslike discussions at the military headquarters in Tel Aviv.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Netanyahu proposed a power-sharing arrangement where Eisenkot would serve first as prime minister before Netanyahu takes over the second half of the term.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Eisenkot has until December 6 to secure a parliamentary majority following the inconclusive parliamentary elections on October 27.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Benjamin Netanyahu is Israel's caretaker prime minister and leader of the right-wing Likud party.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Gadi Eisenkot is a former army chief who leads the centrist Yashar party and was tasked by President Isaac Herzog with forming a government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Political analyst Ahmed Najjar stated that sidelining Palestinian parties reflects a broader question about whose political participation Israel considers legitimate and preserves Likud's political influence.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "These political manoeuvres determine whether Israel can overcome its parliamentary deadlock or face prolonged instability.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Netanyahu has not publicly specified when the proposed handover of the premiership from Eisenkot would take place.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It remains unconfirmed whether the political rivals can successfully bridge their substantial differences to establish a stable administration before the fast-approaching deadline.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral national legislature of Israel."
+      },
+      {
+       "term": "Rotational government",
+       "definition": "A power-sharing arrangement where two leaders take turns serving as prime minister during a parliamentary term."
+      },
+      {
+       "term": "Caretaker prime minister",
+       "definition": "A head of government who remains in office temporarily while a new administration is being formed following an election."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.2",
+        "text": "In the October 27 elections, Netanyahu's bloc won 53 seats and Eisenkot's bloc won 48 seats in the 120-member Knesset, leaving both short of the 61-seat majority.",
+        "why": [
+         "number(s) not in evidence: 27, 61"
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Alon Pinkas stated that Netanyahu was pushing as many buttons as possible to stay in power and described the unity proposal as a desperate Hail Mary.",
+        "why": [
+         "partial",
+         "Pinkas called the move a show of desperation, but not a Hail Mary."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "Sources reported that serious gaps persisted during the talks and that it was undecided whether further meetings would take place.",
+        "why": [
+         "partial",
+         "The claim fails to attribute these findings to the reported Hebrew media."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
+       "link": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Gadi Eisenkot, an Israeli prime minister hopeful, invited Benjamin Netanyahu to coalition talks after Netanyahu offered him a deal for a rotating premiership.",
+       "kind": "reporting",
+       "published": "2026-11-28T20:39:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
+       "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+       "excerpt": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
+       "kind": "reporting",
+       "published": "2026-11-29T13:26:13+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "20e524f108",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "ukraine",
+     "russian",
+     "ukrainian",
+     "zaporizhzhia"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+      "published": "2026-11-29T10:50:38+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 413,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes",
+      "link": "https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes",
+      "published": "2026-11-29T01:57:49+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 576,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
+      "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-28T22:44:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 332,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ukraine restricts media reporting on critical infrastructure damage",
+     "parts": {
+      "happened": [
+       {
+        "text": "Ukrainian President Volodymyr Zelenskyy signed a decree prohibiting media outlets from publishing details about the impact of Russian strikes on critical infrastructure and protective structures.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The decree also orders the government to ban reporting on the timeframes for restoring damaged energy facilities.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Volodymyr Zelenskyy, Ukraine's president, previously urged media outlets not to publish location and damage information to prevent Moscow's forces from using it for future targeting.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Since Russia launched its full-scale invasion of Ukraine in 2022, both countries have implemented various degrees of military censorship.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Russia has also stepped up its missile and drone attacks on Ukraine's energy network ahead of winter.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ukrainian authorities argue that restricting damage reports is necessary because detailed information about Russian strikes helps the Russian military plan subsequent attacks.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The restrictions are designed to protect vulnerable energy and transport links as Russian air assaults intensify.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Officials have not specified how the new media restrictions will be legally or practically enforced.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Dmytro Lytvyn, an adviser to Zelenskyy, conceded that enforcement would be complicated because many such posts originate from anonymous Telegram channels.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Critical infrastructure",
+       "definition": "The vital physical systems and facilities, such as power grids and water supplies, necessary for a society to function."
+      },
+      {
+       "term": "Military censorship",
+       "definition": "The official suppression or restriction of news and information related to military operations and national security."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "Meanwhile, overnight air attacks by Russia and Ukraine killed at least three people in Ukraine and injured several others.",
+        "why": [
+         "unsupported",
+         "The evidence does not mention Ukraine conducting air attacks against Russia in the provided text."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+       "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+       "excerpt": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+       "kind": "reporting",
+       "published": "2026-11-29T10:50:38+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Ukraine war briefing: Kyiv restricts media reporting of damage to key infrastructure from Russian strikes",
+       "link": "https://www.theguardian.com/world/2026/nov/29/ukraine-war-briefing-kyiv-restricts-media-reporting-of-damage-to-key-infrastructure-from-russian-strikes",
+       "excerpt": "Zelenskyy’s decree also bans reporting about construction and condition of ‘protective structures’ at critical sites. What we know on day 1,740 Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its attacks before winter. …",
+       "kind": "reporting",
+       "published": "2026-11-29T01:57:49+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "fa72bba40a",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "spain",
+     "spaniards",
+     "sánchez",
+     "franco"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Spain voting in election that could put far right in power for first time since Franco",
+      "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+      "published": "2026-11-29T10:34:59+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1034,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Spain goes to the polls as right-wing bloc eyes victory",
+      "link": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-29T07:59:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 2181,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Spain’s bellwether election will have big repercussions – for Europe and the world",
+      "link": "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
+      "kind": "reporting",
+      "published": "2026-11-29T05:00:06+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Why Spain's election is so important",
+      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "kind": "analysis",
+      "published": "2026-11-29T08:41:47+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "error": "only 105 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Spain votes in high-stakes snap general election",
+     "parts": {
+      "happened": [
+       {
+        "text": "Spaniards are voting in a snap general election called after emergency housing legislation proposed by the government was voted down.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Voter turnout reached 45.7% by 2:00 p.m. according to figures from the Interior Ministry.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Public anger intensified in September after an 87-year-old woman was evicted from her Madrid home following a steep rent increase.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The election could bring a far-right party into government for the first time since the death of General Francisco Franco in 1975.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Survey forecasts indicate that the conservative People's Party will finish first and may form a coalition government with the far-right Vox party.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "A right-wing victory in Madrid could alter how one of the European Union's largest countries approaches defense, migration, and the war in Gaza.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains to be seen whether the Spanish Socialist Workers' Party can pull off a last-minute surge to secure a coalition.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Congress of Deputies",
+       "definition": "The lower house of Spain's bicameral parliament responsible for passing legislation and forming governments."
+      },
+      {
+       "term": "D'Hondt system",
+       "definition": "A mathematical formula used in proportional representation electoral systems to allocate seats to political parties."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "The leaders of the four main political contenders, including Prime Minister Pedro Sánchez and conservative leader Alberto Núñez Feijóo, have cast their ballots.",
+        "why": [
+         "partial",
+         "Evidence confirms four main contenders voted, but explicitly names only Abascal and Sánchez; Feijóo isn't confirmed as voting."
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Pedro Sánchez is Spain's socialist prime minister who has been in power for eight years.",
+        "why": [
+         "contradicted",
+         "The evidence does not state Sánchez has been in power for eight years."
+        ]
+       },
+       {
+        "id": "matters.2",
+        "text": "The outcome will decide the direction of Spain for the next decade.",
+        "why": [
+         "partial",
+         "The claim presents Feijóo's campaign opinion as a factual certainty without attribution."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "The final distribution of seats across the constituencies and the precise parliamentary arithmetic are still being decided as votes are counted.",
+        "why": [
+         "unsupported",
+         "The provided evidence describes seat distribution rules but does not mention ongoing vote counting processes."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Spain voting in election that could put far right in power for first time since Franco",
+       "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+       "excerpt": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. …",
+       "kind": "reporting",
+       "published": "2026-11-29T10:34:59+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.8,
+     "region": "mena",
+     "adjustments": [
+      "same region as 1 chosen"
+     ]
+    },
+    "id": "e550c46764",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "israeli",
+     "rica",
+     "albanese",
+     "palestinian"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli settler industries in West Bank strangling the Palestinian economy",
+      "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+      "published": "2026-11-29T10:29:24+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1420,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+      "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-29T01:15:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 580,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-28T20:57:51+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 771,
+      "id": "S3"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "published": "2026-11-28T18:44:41+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 475,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Spanish journalist assaulted by Israeli settlers",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-journalist-assaulted-by-israeli-settlers?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-11-29T09:39:27+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-11-28T10:34:58+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Costa Rica bars UN human rights expert from entry",
+     "parts": {
+      "happened": [
+       {
+        "text": "Francesca Albanese, the UN special rapporteur on human rights in the Palestinian territories, arrived in Mexico on Saturday after she was denied entry into Costa Rica.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Immigration authorities stated that Francesca Albanese was barred because she was the subject of an alert regarding alleged ties to terrorism, which she strongly denied.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Francesca Albanese is an Italian legal scholar who was appointed by the UN Human Rights Council in 2022 to monitor and report on human rights conditions in the Palestinian territories.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Francesca Albanese has been an outspoken critic of Israeli policies in Gaza and has previously been sanctioned by the United States.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "UN High Commissioner for Human Rights Volker Türk stated that the decision was difficult to reconcile with Costa Rica's longstanding commitment to human rights.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Israel's Ambassador to the UN, Danny Danon, applauded the decision, accusing Francesca Albanese of spreading vile propaganda and legitimising terrorist organisations.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Francesca Albanese called for an investigation into whether her denial of entry was connected to existing United States sanctions.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Specific details regarding the international alert concerning Francesca Albanese's alleged links to terrorist acts were not provided by Costa Rican immigration authorities.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The full legal basis for the Costa Rican government's decision remains to be explained, as the University of Costa Rica and lawmakers demanded clarification.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "UN Special Rapporteur",
+       "definition": "An independent expert appointed by the United Nations Human Rights Council to examine and report on specific human rights themes or country situations."
+      },
+      {
+       "term": "Honorary Doctorate",
+       "definition": "An academic degree conferred by a university as an honour without requiring the usual course of study."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "Francesca Albanese spent two nights at the airport in San José before flying to Mexico, and delivered her acceptance speech for an honorary doctorate from the University of Costa Rica via video link while sitting on the terminal floor.",
+        "why": [
+         "partial",
+         "The evidence does not confirm she delivered her speech while sitting on the terminal floor."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Costa Rica's government, led by President Laura Fernández, maintains close ties with Washington and has sought closer diplomatic and trade ties with Israel.",
+        "why": [
+         "partial",
+         "Evidence identifies the president as Laura Fernández, but does not specify her leadership role title."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israeli settler industries in West Bank strangling the Palestinian economy",
+       "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+       "excerpt": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+       "kind": "reporting",
+       "published": "2026-11-29T10:29:24+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
+       "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was the subject of an \"alert\" over links to terrorist acts.",
+       "kind": "reporting",
+       "published": "2026-11-29T01:15:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 13,
+  "items": 373,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
