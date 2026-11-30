@@ -1,0 +1,1025 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T16:38:50.858561+00:00",
+ "candidates": 146,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "3f527405b42d",
+   "title": "My recent talks on the state of post-training & open models",
+   "link": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "source": "Interconnects",
+   "authors": [
+    "Nathan Lambert"
+   ],
+   "published": "2026-11-30T14:15:28+00:00",
+   "bucket": "ai",
+   "excerpt": "I haven’t had as much time to write in the last month because I’ve been giving a flurry of talks and lectures on our research here at Interconnects and for my new post-training non-profit, Trillium Labs. The recordings and slides are all available and likely of interest to many of my subscribers. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 737,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.423,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "12ab0f036532",
+   "title": "Identifying “Excess Structural Capacity” without Most Relevant Data",
+   "link": "https://econbrowser.com/archives/2026/11/identifying-excess-structural-capacity-without-relevant-data",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-11-30T00:03:35+00:00",
+   "bucket": "economy",
+   "excerpt": "From page 32 of USTR’s report on EU. For the purposes of this investigation, USTR therefore considers structural excess capacity and production to be the following: capacity or production in an economy that is persistently in excess of the amount that would exist under market-oriented conditions and is created, sustained, or contributed to by government …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1399,
+   "access": "free",
+   "lang": "en",
+   "score": 4.488,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "71022be27ce6",
+   "title": "Does Behavior Emerge From Beyond the Physical World?",
+   "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Natalie Wolchover"
+   ],
+   "published": "2026-11-30T15:14:15+00:00",
+   "bucket": "mind",
+   "excerpt": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.555,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a029ef80f5cc",
+   "title": "Our 10 Favorite DIY Hands On Projects, 2026 Edition",
+   "link": "https://spectrum.ieee.org/hands-on-diy-2678501503",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Stephen Cass"
+   ],
+   "published": "2026-11-29T14:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 percent of our most-read articles. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.661,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "3d6a97717877",
+   "title": "AI learns from us. How can we learn from AI?",
+   "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Grace Huckins"
+   ],
+   "published": "2026-11-30T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1470,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.888,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "4522dec1330e",
+   "title": "Egg production kills more animals than beef, pork, and lamb combined",
+   "link": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
+   "source": "Our World in Data",
+   "authors": [
+    "Pablo Rosado"
+   ],
+   "published": "2026-11-30T00:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "Technology now offers us the opportunity to prevent billions of these deaths.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.355,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "113b36665985",
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "link": "https://latent.space/p/canva/",
+   "source": "Latent Space",
+   "authors": [
+    "Richard MacManus"
+   ],
+   "published": "2026-11-30T15:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1264,
+   "access": "free",
+   "lang": "en",
+   "score": 4.66,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "a982e24ff5",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "spain",
+     "vox",
+     "party",
+     "sánchez"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Spain's new PM Feijoo: A steady hand with a balancing act",
+      "link": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T15:51:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 964,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-11-30T15:46:43+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1334,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+      "link": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+      "published": "2026-11-30T14:44:46+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 817,
+      "id": "S3"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
+      "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
+      "published": "2026-11-30T13:57:58+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1293,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Pedro Sanchez quits as Spain’s Socialist Party leader",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-11-30T13:10:03+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+      "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+      "kind": "reporting",
+      "published": "2026-11-30T11:59:33+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
+      "link": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-11-30T11:38:00+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-11-30T06:03:19+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Spain's conservative People's Party wins election and eyes right-wing coalition",
+     "parts": {
+      "happened": [
+       {
+        "text": "Alberto Núñez Feijóo's People's Party won 132 seats in Spain's general election on Sunday, making it the largest party in the lower house of parliament.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Following the defeat of his progressive bloc, outgoing Prime Minister Pedro Sánchez announced his resignation as leader of the Spanish Socialist Workers' Party and stated he would not take up his congressional seat.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The conservative party and the far-right anti-immigration Vox party secured a combined 184 seats, surpassing the 176-seat threshold required for a parliamentary majority.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Santiago Abascal leads Vox, a populist party founded in 2013 by disenchanted members of the People's Party who opposed Basque and Catalan nationalism.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Pedro Sánchez called the snap election after parliament rejected measures to protect renters following mass protests over housing costs and after facing corruption allegations regarding his inner circle.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "If confirmed, a coalition involving Vox would bring an openly far-right nationalist party into national power in Spain for the first time since the end of the Franco dictatorship in 1975.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Many political analysts expect Spain's international relations with the United States and Israel to improve under the new leadership.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Researchers of populism note that while Alberto Núñez Feijóo may accept tougher migration laws, he is unlikely to greenlight radical measures involving the removal of rights or drastic public spending cuts.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Political scientists question whether Alberto Núñez Feijóo will choose an institutional profile aligned with mainstream Christian democratic parties or adopt the ideas and tone of the radical right.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Experts remain uncertain whether Vox seeks to become the dominant force on the right in Spain or will be content acting as a junior coalition partner.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The exact timeline for forming the government remains subject to parliamentary procedures, with King Felipe VI needing to consult parties before nominating a prime minister for a confidence vote in January.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Alberto Núñez Feijóo, aged 65, previously served as a civil servant, law school graduate, and president of the regional government of Galicia before becoming the national president of the People's Party in 2022.",
+        "why": [
+         "quote not found in S1"
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
+       "link": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Spain's conservatives have won the election but fallen short of a majority, meaning far-right Vox could join the next government. Socialist Prime Minister Pedro Sanchez, who called the snap vote, has conceded defeat.",
+       "kind": "reporting",
+       "published": "2026-11-30T11:38:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+       "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+       "kind": "reporting",
+       "published": "2026-11-30T15:46:43+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "35137aa5a6",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "icc",
+     "duterte",
+     "philippine",
+     "asian"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
+      "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
+      "published": "2026-11-30T13:33:30+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1069,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+      "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "published": "2026-11-30T12:03:53+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 846,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+      "link": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T08:47:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 467,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ex-Philippine President Duterte pleads not guilty in ICC trial",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ex-philippine-president-duterte-pleads-not-guilty-in-icc-trial?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-11-30T13:10:52+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-11-30T09:54:06+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-11-30T02:00:50+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "error": "only 97 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Former Philippine president Rodrigo Duterte goes on trial at ICC",
+     "parts": {
+      "happened": [
+       {
+        "text": "The trial of former Philippine president Rodrigo Duterte began at the International Criminal Court in The Hague on Monday.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Duterte pleaded not guilty to three charges relating to murders and attempted murders committed during his anti-drug campaign.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Prosecutors accused the former president of creating and leading a systematic campaign of murder against suspected criminals.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Supporters and victims' relatives gathered both outside the courtroom in the Netherlands and at screening venues in the Philippines.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "During his presidential term, Duterte launched a widely publicised crackdown on narcotics that police stated resulted in roughly 6,200 deaths.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Human rights groups estimate that the actual death toll from police and unidentified armed men was significantly higher, reaching up to 30,000.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Although the Philippines withdrew from the International Criminal Court in 2019, the court retained jurisdiction over events occurring while the country remained a member.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Amnesty International researcher Rachel Chhoa-Howard stated that the proceedings send a message that no global leader is above the law.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The outcome of the trial could establish a legal precedent for other world leaders facing arrest warrants from the court.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Human Rights Watch researcher Lian Buan noted that the trial serves as a testament to the courage of victims' families pursuing justice despite personal risks.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The exact duration of the legal proceedings remains unclear, though sources indicate the trial will last for months and likely extend into 2027.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The precise final verdict and timeline for a decision are not yet determined, with sources noting a verdict is unlikely before 2028.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Defence lawyers have disputed whether Duterte's health and alleged memory loss could impede his ability to participate in his defence.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Crimes against humanity",
+       "definition": "Widespread or systematic attacks directed against any civilian population, recognised under international law."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Rodrigo Duterte is an 81-year-old politician who served as mayor of Davao City and later as president of the Philippines from 2016 to 2022.",
+        "why": [
+         "number(s) not in evidence: 2016, 2022"
+        ]
+       }
+      ],
+      "checked": 13,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+       "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+       "excerpt": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”. …",
+       "kind": "reporting",
+       "published": "2026-11-30T12:03:53+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+       "link": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Victims' families sought justice over a crackdown that killed thousands in the Philippines. While prosecutors accuse Rodrigo Duterte of crimes against humanity, his lawyers dispute the case and his fitness for trial.",
+       "kind": "reporting",
+       "published": "2026-11-30T08:47:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "108cc53fef",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "china",
+     "korean",
+     "jinping",
+     "kim"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+      "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "published": "2026-11-30T15:10:33+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 778,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+      "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-11-30T09:54:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 628,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Nordkoreas Machthaber Kim vor Besuch in China",
+      "link": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+      "published": "2026-11-30T09:47:52+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 442,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-11-30T09:12:54+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "error": "only 149 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Kim Jong-un to visit China for first official state visit",
+     "parts": {
+      "happened": [
+       {
+        "text": "The North Korean leader, Kim Jong-un, will travel to China at the invitation of President Xi Jinping for an official state visit.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "South Korea's Yonhap news agency, citing intelligence sources, reported that Kim would leave Pyongyang by train on Monday and return on Thursday.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "China's foreign ministry stated that Xi would hold a welcoming ceremony, a banquet, and bilateral talks with Kim during the visit.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "This trip marks the first time Beijing has described a visit by Kim as an official state visit, which represents the highest level of diplomatic protocol.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "China serves as North Korea's largest trading partner and provides vital diplomatic, economic, and political support to Pyongyang.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Kim has recently drawn closer to Russia by sending troops to support the Russian war effort in Ukraine, while Moscow has provided technological assistance for North Korea's weapons testing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "According to intelligence committee officials cited by Yonhap, Kim and Xi will coordinate messages toward the United States ahead of the upcoming G20 summit in Florida.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Nam Sung-wook, a former head of South Korea’s Institute for National Security Strategy, stated that Kim wants to convey North Korea's position firmly to Donald Trump through Xi as a powerful intermediary.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Tongfi Kim from the Centre for Security, Diplomacy and Strategy noted that both Beijing and Pyongyang gain leverage over Washington by being seen together before the summit.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Official state media in North Korea and China did not initially provide precise details regarding the exact timing of Kim's arrival or specific locations within China.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "South Korea's president, Lee Jae Myung, cautioned that there were too many variables to accurately predict the outcomes of the meeting between Kim and Xi.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "State visit",
+       "definition": "A formal official visit by a head of state to a foreign country, representing the highest level of diplomatic protocol."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.2",
+        "text": "Experts remain uncertain whether China will formally accept North Korea's nuclear status during these discussions.",
+        "why": [
+         "unsupported",
+         "The claim generalizes as 'experts' what is specifically a conditional hypothetical raised by one analyst."
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+       "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+       "excerpt": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting. …",
+       "kind": "reporting",
+       "published": "2026-11-30T15:10:33+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+       "link": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "It is the second time North Korea's Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit.",
+       "kind": "reporting",
+       "published": "2026-11-30T09:54:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2.5,
+     "region": "mena",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "2b885ddfc4",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "israel",
+     "eisenkot",
+     "netanyahu",
+     "netanyahu-eisenkot"
+    ],
+    "sources": [
+     {
+      "outlet": "tagesschau",
+      "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
+      "link": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
+      "published": "2026-11-29T15:44:41+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 340,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+      "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+      "published": "2026-11-29T14:58:55+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 947,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+      "link": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
+      "published": "2026-11-30T12:00:36+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 1056,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israel unity government talks stall between Netanyahu and Eisenkot",
+     "parts": {
+      "happened": [
+       {
+        "text": "Opposition leader Gadi Eisenkot and caretaker Prime Minister Benjamin Netanyahu ended their discussions about forming a unity government without reaching an agreement.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The two figures met in Tel Aviv for approximately two hours, and a planned follow-up meeting was subsequently cancelled by the negotiation teams.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Netanyahu proposed a rotation for the premiership, but Eisenkot rejected the condition to postpone his own entry into office indefinitely due to security considerations.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Benjamin Netanyahu is Israel's long-serving prime minister and leads the conservative Likud party.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Analyst Mamoun Abu Amer stated that Netanyahu would likely try to bring down any government and force new elections if things did not go to his vision.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Analyst Ehab Jabareen expressed belief that a rotation law would likely be enacted because trust simply does not exist between the two sides.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Israeli writer Yoav Stern stated that Netanyahu's offer was closer to a political manoeuvre designed to keep Likud at the centre of negotiations.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unknown how any power-sharing rotation would actually be structured due to gaps in policy and differing reports on the timeline.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Sources note it is unclear whether Eisenkot will ultimately secure enough support from other factions to successfully form a governing majority.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral national legislature of Israel."
+      },
+      {
+       "term": "Likud",
+       "definition": "A major right-wing to conservative political party in Israel."
+      },
+      {
+       "term": "Rotation agreement",
+       "definition": "A political arrangement where coalition partners share the office of prime minister sequentially."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.2",
+        "text": "Following inconclusive elections in October, Israel's president tasked Eisenkot with forming a government by 6 December.",
+        "why": [
+         "number(s) not in evidence: 6"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Gadi Eisenkot is a former military chief and the head of the centrist Yashar party who hopes to become Israel's next prime minister.",
+        "why": [
+         "partial",
+         "Evidence does not mention the name of the 'Yashar' party."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+       "link": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
+       "excerpt": "With Israel’s rotation law repealed, any Netanyahu-Eisenkot deal faces legal traps and bitter distrust.",
+       "kind": "analysis",
+       "published": "2026-11-30T12:00:36+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+       "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
+       "excerpt": "Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals. …",
+       "kind": "reporting",
+       "published": "2026-11-29T14:58:55+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 10,
+  "items": 389,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
