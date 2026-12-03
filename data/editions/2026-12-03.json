@@ -1,0 +1,909 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T06:57:01.229243+00:00",
+ "candidates": 167,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "048ad4c969fc",
+   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+   "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-02T00:02:51+00:00",
+   "bucket": "ai",
+   "excerpt": "After Black Friday/Cyber Monday, it is open weights Tuesday. In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo, a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 5306,
+   "access": "free",
+   "lang": "en",
+   "score": 4.616,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "d9b1094ef6d5",
+   "title": "We’re hiring a Finance and Operations Manager",
+   "link": "https://ourworldindata.org/were-hiring-a-finance-and-operations-manager",
+   "source": "Our World in Data",
+   "authors": [
+    "Our World in Data team"
+   ],
+   "published": "2026-12-02T00:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "to lead our finance function and make sure our organization is well run as our work grows.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.222,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "699d68928361",
+   "title": "How to appreciate the night sky",
+   "link": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
+   "source": "Psyche",
+   "authors": [
+    "Peter Allan"
+   ],
+   "published": "2026-12-01T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Don’t overlook this ageless source of wonder: wherever you live, an astronomer’s tips can help you soak it all in - by Peter Allan …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.215,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "32f08e7e0e00",
+   "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+   "link": "https://spectrum.ieee.org/erector-set-inventor",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Allison Marsh"
+   ],
+   "published": "2026-12-01T15:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.434,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "aca1537ae495",
+   "title": "The Organizational AI Gap",
+   "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "source": "One Useful Thing",
+   "authors": [
+    "Ethan Mollick"
+   ],
+   "published": "2026-11-30T22:03:20+00:00",
+   "bucket": "ai",
+   "excerpt": "I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 3354,
+   "access": "free",
+   "lang": "en",
+   "score": 4.58,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "fcd95d3669fa",
+   "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+   "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Erica Klarreich"
+   ],
+   "published": "2026-12-02T14:55:39+00:00",
+   "bucket": "discovery",
+   "excerpt": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.355,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "d6e3af2188d0",
+   "title": "Quoting Matthew Prince",
+   "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-03T05:06:41+00:00",
+   "bucket": "ai",
+   "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.265,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "8e28ca9469",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "russian",
+     "kyiv",
+     "ukraine",
+     "moscow"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T00:15:42+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1074,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+      "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+      "published": "2026-12-02T23:48:51+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 944,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
+      "link": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-02T16:49:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 2139,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Moment missile hits central Kyiv",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-03T02:24:57+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+      "link": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-02T15:14:00+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
+      "link": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-02T08:23:00+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-02T01:54:24+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+      "error": "only 30 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Russian drone strikes damage German embassy and Kyiv opera house",
+     "parts": {
+      "happened": [
+       {
+        "text": "A Russian drone strike damaged the German embassy facade in Kyiv during a wave of attacks across Ukraine that killed at least 25 people, officials said.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Germany is a European nation that has served as Kyiv's biggest supporter, providing substantial financial and military assistance.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "German Foreign Minister Johann Wadephul stated that the attacks demonstrate Putin does not want to negotiate, meaning allies must continue to stand behind Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "US Secretary of State Marco Rubio warned that deadlocked conflicts carry an alarming risk of spreading into other countries.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "NATO Secretary General Mark Rutte stated there is currently no consensus among alliance members on intercepting Russian aerial attacks over Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "NATO",
+       "definition": "An intergovernmental military alliance consisting of European and North American member states."
+      },
+      {
+       "term": "Patriot",
+       "definition": "A surface-to-air missile system designed to intercept incoming ballistic missiles and aircraft."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The Ukrainian National Opera House in central Kyiv also suffered facade and window damage, and an 80-year-old member of its orchestra was killed.",
+        "why": [
+         "number(s) not in evidence: 80"
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "Strikes elsewhere in Ukraine hit a bus terminal in Kharkiv and locations in the Zaporizhzhia, Odesa, Poltava and Donetsk regions, injuring more than 90 people nationwide.",
+        "why": [
+         "number(s) not in evidence: 90"
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "Officials noted it remains unclear how long the National Opera House will be forced to suspend its performances.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Russian President Vladimir Putin launched a full-scale invasion of Ukraine in February 2022 and has intensified attacks against critical energy and logistics infrastructure.",
+        "why": [
+         "partial",
+         "Evidence does not mention intensifying attacks against logistics infrastructure."
+        ]
+       }
+      ],
+      "checked": 6,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+       "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+       "kind": "reporting",
+       "published": "2026-12-03T00:15:42+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
+       "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+       "excerpt": "Orchestra member killed hours after Moscow again calls on western diplomats to leave Ukrainian capital A Russian drone damaged the German embassy in Kyiv and the Ukrainian National Opera building, killing a member of the orchestra, hours after Moscow again called on western diplomats to evacuate the city. …",
+       "kind": "reporting",
+       "published": "2026-12-02T23:48:51+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "636035a017",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "hasan",
+     "court",
+     "hood",
+     "army"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "US court clears way for Nidal Hasan's execution by firing squad",
+      "link": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-03T05:42:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 380,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
+      "link": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
+      "published": "2026-12-03T05:35:43+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 300,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Fort Hood shooter Nidal Hasan asks US Supreme Court to halt execution",
+      "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+      "published": "2026-12-03T01:45:39+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 672,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US court clears the way for former Major Nidal Hasan's execution",
+     "parts": {
+      "happened": [
+       {
+        "text": "The United States Army will execute former Major Nidal Hasan by firing squad at the Fort Hood military base.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Acting Army Secretary Adam Telle stated that the execution was rescheduled to Saturday to allow for survivor and family witness travel.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "A federal appeals court vacated a lower court's stay of execution, finding that the lower court had committed a legal error.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Nidal Hasan is a 56-year-old former Army psychiatrist who opened fire at the Fort Hood military base on November 5, 2009.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The shooting resulted in the deaths of 13 people and left around 30 others wounded, leading to Hasan's death sentence by a military court in 2013.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "US President Donald Trump approved the execution in October, and Defense Secretary Pete Hegseth initially announced plans to livestream it before those plans were scrapped.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "If carried out, this would mark the first military execution in the United States since 1961 and the first by firing squad since World War II.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Lawyers from the American Civil Liberties Union, representing Hasan, stated that the appeals court decision is unprecedented and prioritises the government's desire to execute over fundamental legal protections.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Marikay DeCrow, whose husband Justin DeCrow was killed in the attack, expressed relief regarding the progression of the process.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Hasan asked the US Supreme Court to temporarily halt the execution while he pursues a legal challenge to his sentence.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "habeas corpus",
+       "definition": "A legal procedure that allows detainees to challenge the lawfulness of their imprisonment before a court."
+      },
+      {
+       "term": "court-martial",
+       "definition": "A judicial court for trying members of the armed services accused of offences against military law."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.1",
+        "text": "Defence lawyers argued that President Trump and Defence Secretary Hegseth exercised unlawful command influence, though the appeals court deemed these claims patently frivolous.",
+        "why": [
+         "partial",
+         "Evidence states lawyers 'suggested' the influence, but does not confirm the court called claims 'patently frivolous'."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Fort Hood shooter Nidal Hasan asks US Supreme Court to halt execution",
+       "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+       "excerpt": "Hasan files emergency request after federal appeals court earlier allowed military to go ahead with execution.",
+       "kind": "reporting",
+       "published": "2026-12-03T01:45:39+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "US court clears way for Nidal Hasan's execution by firing squad",
+       "link": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "A federal appeals court overturned a ruling that had paused the execution of the former Army major convicted of killing 13 people at Fort Hood in 2009. Hasan has appealed the US Supreme Court for a temporary stay.",
+       "kind": "reporting",
+       "published": "2026-12-03T05:42:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "05db98d3d7",
+    "significance": 2,
+    "outlets": [
+     "Al Jazeera",
+     "DW"
+    ],
+    "names": [
+     "netanyahu",
+     "eisenkot",
+     "bennett",
+     "arab"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab parties",
+      "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+      "published": "2026-12-03T01:30:20+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 646,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
+      "link": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-03T00:11:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 397,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Naftali Bennett rejects minority government backed by Arab parties",
+     "parts": {
+      "happened": [
+       {
+        "text": "Israeli politician Naftali Bennett ruled out backing a minority government that relies on support from Israel's main Palestinian factions.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Bennett announced on Wednesday that he would not agree to be part of a minority government that relies on the Joint List to take and keep power.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Bennett stated that the factions within the Joint List prioritize the interests of the enemy and characterize Israel's war in Gaza as genocide.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Gadi Eisenkot was close to forming a government and ousting Prime Minister Benjamin Netanyahu after inconclusive elections in October.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Eisenkot's Change Bloc controls 48 of parliament's 120 seats, while Netanyahu and his partners control 46.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "President Isaac Herzog gave Eisenkot until Sunday to form a government following the October 27 vote.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Bennett stated that a government relying on the Joint List would collapse in a short time, leading back to a government led by Netanyahu.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Joint List leader Yousef Jabareen accused Bennett of serving Netanyahu and blocking the move to replace the government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Eisenkot now needs deals with both the United Torah Judaism party and Ra'am to secure enough votes in parliament.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unconfirmed whether President Isaac Herzog will offer an extension to the deadline for Eisenkot to form a government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It is undecided whether Eisenkot can successfully navigate demands from United Torah Judaism for military service exemptions.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "DW reports that Israel could face another election if no candidate secures enough support.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral legislature and parliament of Israel."
+      },
+      {
+       "term": "Confidence vote",
+       "definition": "A parliamentary vote on whether a government retains the support of a majority of lawmakers."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 12,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "The text incorrectly identifies Gadi Eisenkot as the leader of the Change Bloc and primary challenger to Netanyahu.",
+        "The October elections mentioned do not align with the historical timeline of Naftali Bennett's political activities.",
+        "The narrative refers to an election in October, which misrepresents the actual political history of this period.",
+        "The text implies a conflict involving Eisenkot that did not occur in the context of Bennett's decision."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab parties",
+       "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+       "excerpt": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+       "kind": "reporting",
+       "published": "2026-12-03T01:30:20+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
+       "link": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Naftali Bennett has rejected a minority government that would rely on an Arab-led bloc for support. The move narrows former military chief Gadi Eisenkot's path to replacing incumbent Benjamin Netanyahu.",
+       "kind": "reporting",
+       "published": "2026-12-03T00:11:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "9c094bb935",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "buffett",
+     "omaha",
+     "sage",
+     "oracle"
+    ],
+    "sources": [
+     {
+      "outlet": "tagesschau",
+      "title": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
+      "published": "2026-12-02T06:46:37+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 509,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Warren Buffett: Oracle of Omaha dies",
+      "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-02T00:26:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 748,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-02T00:09:36+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1238,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Warren Buffett, legendary investor and billionaire philanthropist, dies at 96",
+     "parts": {
+      "happened": [
+       {
+        "text": "Warren Buffett, the US billionaire business magnate and philanthropist often described as the world's greatest money-maker, has died at the age of 96.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The company he built, Berkshire Hathaway, announced that Buffett had passed away peacefully on the second of December.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Born in Omaha, Nebraska, in 1930, Warren Buffett started his investment career as a child by buying his first shares at age eleven and filing his first tax return at thirteen.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Over six decades, he transformed a struggling Massachusetts textile company named Berkshire Hathaway into one of the world's largest conglomerates and holding companies.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Having pledged in 2006 to gradually give away 99 per cent of his fortune, Buffett previously announced plans to distribute his entire Berkshire wealth through philanthropic channels.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "His sprawling corporate empire now holds major investments in prominent global firms such as Apple, Bank of America, Coca-Cola, Wells Fargo and Kraft Heinz.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Critics have at times accused Berkshire Hathaway of acting as a financial predator and investing heavily in polluting sectors of the economy.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Berkshire Hathaway",
+       "definition": "A major American multinational conglomerate holding company headquartered in Omaha, Nebraska."
+      },
+      {
+       "term": "Philanthropist",
+       "definition": "A person who seeks to promote the welfare of others, typically by the generous donation of money to good causes."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.2",
+        "text": "Known widely by nicknames such as the Oracle of Omaha or the Sage of Omaha, he became one of the planet's richest people while maintaining a notably frugal lifestyle.",
+        "why": [
+         "partial",
+         "Evidence mentions him as richest person and frugal, but omits the nicknames."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Warren Buffett: Oracle of Omaha dies",
+       "link": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffett died at the age of 96.",
+       "kind": "reporting",
+       "published": "2026-12-02T00:26:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 11,
+  "items": 395,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
