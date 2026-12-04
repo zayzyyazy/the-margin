@@ -1,0 +1,930 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T14:39:45.580198+00:00",
+ "candidates": 170,
+ "sources_active": 52,
+ "sources_ok": 51,
+ "sources_failed": [
+  "Behavioral Scientist"
+ ],
+ "items": [
+  {
+   "id": "a16bce8803dc",
+   "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+   "link": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-04T13:02:09+00:00",
+   "bucket": "economy",
+   "excerpt": "Antibiotics are one of the most important medical discoveries of the 20th century. Thanks to drugs like penicillin, streptomycin, tetracycline, and other bacteria-killing substances, deaths from infection have dropped dramatically, and deadly diseases like tuberculosis which previously had no treatment available became treatable. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 4848,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 6.594,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "add45323b45f",
+   "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+   "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+   "source": "Engineering at Meta",
+   "authors": [],
+   "published": "2026-12-02T18:00:15+00:00",
+   "bucket": "ai",
+   "excerpt": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data. The key insight was surprisingly …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 3478,
+   "access": "free",
+   "lang": "en",
+   "score": 4.808,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "860e5f972b25",
+   "title": "How the ‘surreal’ was drained of its radical potential",
+   "link": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+   "source": "Psyche",
+   "authors": [
+    "Brittany Rosemary Jones"
+   ],
+   "published": "2026-12-04T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to - by Brittany Rosemary Jones …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.5,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "df4b60e21bc0",
+   "title": "Anthropic’s Claude Still Falls For Old Jailbreak Exploits",
+   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "David Kuszmar"
+   ],
+   "published": "2026-12-04T14:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.6,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "6a18d1196168",
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-03T23:59:21+00:00",
+   "bucket": "ai",
+   "excerpt": "Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.265,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "c2dc4f726c3f",
+   "title": "Linux Fu: The Wayland Submission",
+   "link": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
+   "source": "Hackaday",
+   "authors": [
+    "Al Williams"
+   ],
+   "published": "2026-12-03T18:00:00+00:00",
+   "bucket": "discovery",
+   "excerpt": "X11 was a brilliant design, though it certainly lacked in some areas that were less important when it was born. However, a funny thing happened. People, for the most part, …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1223,
+   "access": "free",
+   "lang": "en",
+   "score": 4.1,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "f47bc079b074",
+   "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+   "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "David Hambling"
+   ],
+   "published": "2026-12-04T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1473,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.088,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4,
+     "region": "americas",
+     "adjustments": []
+    },
+    "id": "5b48c70595",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "venezuela",
+     "gonzález",
+     "maduro",
+     "urrutia"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "published": "2026-12-04T14:14:50+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 789,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
+      "link": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
+      "published": "2026-12-04T07:49:50+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 355,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+      "link": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-04T05:22:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 289,
+      "id": "S3"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T04:22:31+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 316,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Venezuelan opposition figure Edmundo González returns from exile",
+     "parts": {
+      "happened": [
+       {
+        "text": "Edmundo González returned to Venezuela on Thursday after spending over two years in exile in Spain.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "While opposition electoral data showed González winning by a landslide, the electoral authority declared incumbent Nicolás Maduro the victor, prompting an arrest warrant against González and his subsequent flight to Europe.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The opposition hopes a fresh presidential election will soon be called and is demanding that it take place on 24 July 2027.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Phil Gunson, a political analyst for the International Crisis Group, stated that the country is currently in a pre-transition phase rather than a full transition.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": []
+     },
+     "terms": [
+      {
+       "term": "Interim president",
+       "definition": "A temporary head of state who governs until a permanent leader or regular government is established through elections."
+      },
+      {
+       "term": "Political exile",
+       "definition": "The state of being barred from one's native country, typically for political reasons or to escape criminal prosecution."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "Hundreds of supporters and opposition leader María Corina Machado greeted the 77-year-old former diplomat at the main international airport outside Caracas.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "González stood as the opposition candidate in Venezuela's disputed 2024 presidential election after María Corina Machado was barred from running.",
+        "why": [
+         "quote not found in S3"
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "It remains unclear whether the United States administration will push for the opposition's requested election date to happen.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "It is also uncertain whether María Corina Machado will be permitted to stand as a candidate in any upcoming presidential vote.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "Maduro was later removed from power during a United States military operation in January, and his former vice-president, Delcy Rodríguez, took over as interim leader.",
+        "why": [
+         "unsupported",
+         "Evidence confirms the current government but does not mention a US military operation removing Maduro."
+        ]
+       }
+      ],
+      "checked": 5,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+       "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+       "excerpt": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain. …",
+       "kind": "reporting",
+       "published": "2026-12-04T14:14:50+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+       "link": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Supporters chanting \"Elections now!\" have welcomed Edmundo Gonzalez Urrutia back to Venezuela. The former presidential candidate returns to a country where Nicolas Maduro is gone and no election date has been set.",
+       "kind": "reporting",
+       "published": "2026-12-04T05:22:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "d75b6cf685",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "huang",
+     "china",
+     "nvidia",
+     "senate"
+    ],
+    "sources": [
+     {
+      "outlet": "tagesschau",
+      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+      "published": "2026-12-04T14:27:31+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 646,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+      "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+      "published": "2026-12-04T13:15:27+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 741,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-04T12:41:08+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1101,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "tagesschau",
+      "title": "Chip-Schmuggel nach China: Wusste Nvidia-Chef Huang mehr?",
+      "link": "https://www.tagesschau.de/video/video-1694876.html",
+      "kind": "reporting",
+      "published": "2026-12-03T23:21:21+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-03T22:57:43+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-03T22:51:27+00:00"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
+      "kind": "reporting",
+      "published": "2026-12-03T20:10:25+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-03T10:18:30+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Nvidia Chief Jensen Huang Faces US Senate Over China Chips and Espionage Scandal",
+     "parts": {
+      "happened": [
+       {
+        "text": "Nvidia Chief Executive Officer Jensen Huang testified for more than three hours before the United States Senate on Thursday.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "During the hearing, Huang acknowledged for the first time that Nvidia artificial intelligence chips had been illegally smuggled into China.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Lawmakers from both political parties subjected Huang to sharp criticism regarding national security and his relationship with Alice Huang, a manager suspected of ties to Chinese intelligence.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Jensen Huang is the leader of Nvidia, a major trillion-dollar corporation that produces semiconductors heavily sought after for artificial intelligence data centres.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Huang had previously resigned in November after his extramarital affairs became public, but returned to his post eleven days later following pressure from United States President Donald Trump.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "United States authorities have also been investigating Megaspeed, a major purchaser of Nvidia chips in South East Asia, over suspicions it diverted advanced hardware to China.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ravi Ramamurti, an international business professor at Northeastern University, stated that the scandal has serious implications for the economy and national security, ensuring the investigations will persist for weeks or months.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Arun Sundararajan, a business professor at New York University, noted that the intense congressional scrutiny will prevent the company from returning to normal business operations easily.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Legislators indicated plans to issue subpoenas to members of Nvidia's board of directors to determine what they knew about the situation and when they learned it.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The Senate committee also reached an agreement to subpoena Commerce Secretary Howard Lutnick if he fails to attend a scheduled interview later in the month.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "President Donald Trump remarked that while he currently supports Huang, he could easily alter his perspective.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Artificial Intelligence chip",
+       "definition": "A specialised processor designed to handle the heavy computational tasks required to build and run machine learning models."
+      },
+      {
+       "term": "Subpoena",
+       "definition": "A legal writ requiring a person to attend court or a legislative hearing to give testimony or provide documents."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.2",
+        "text": "Democratic Senator Elizabeth Warren warned that Congress intends to stop the company from jeopardising national security.",
+        "why": [
+         "quote not found in S2"
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+       "kind": "reporting",
+       "published": "2026-12-04T12:41:08+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "What’s next for Nvidia and its beleaguered CEO Jensen Huang?",
+       "link": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+       "excerpt": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled Nvidia CEO Jensen Huang for more than three hours on Thursday. …",
+       "kind": "reporting",
+       "published": "2026-12-04T13:15:27+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "ad470231bd",
+    "significance": 2,
+    "outlets": [
+     "Al Jazeera",
+     "The Guardian"
+    ],
+    "names": [
+     "lebanese",
+     "hezbollah",
+     "caravan"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+      "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+      "published": "2026-12-04T12:38:40+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 505,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "link": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+      "published": "2026-12-03T19:22:03+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 930,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Clashes erupt in Beirut as Lebanon and Hezbollah clash",
+     "parts": {
+      "happened": [
+       {
+        "text": "A grenade and gun attack has injured three Lebanese soldiers while they patrolled near a protest held by Hezbollah near the airport in Beirut.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Hezbollah supporters have blocked key roads, set tyres on fire and clashed with security forces following the government's decision to refer a minivan explosives case to a special court.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The confrontation stems from an early October incident when a minivan carrying hundreds of pounds of explosives was stopped at an army checkpoint.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Michael Young said that the government's credibility is at stake in this confrontation, while Hezbollah will resist anything that limits its security margin.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Kassem Kassir stated that Hezbollah is using the escalation to reject the characterisation of its fighters as terrorists and reaffirm its right to resistance.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Sources note that it remains unclear how far either side will push the confrontation and who will blink first in this test of strength.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Michael Young suggests that despite escalating tensions, the country remains some distance away from renewed civil strife.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Hezbollah",
+       "definition": "A major political party and armed group based in Lebanon."
+      },
+      {
+       "term": "Grand Serail",
+       "definition": "The historical headquarters of the Lebanese government."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.1",
+        "text": "Hezbollah is an Iran-backed political and military group that has long dominated Lebanese politics and justified its armed presence by claiming to protect the country from Israel.",
+        "why": [
+         "partial",
+         "Evidence mentions Iran-backed group, but lacks specific details on long-term political domination."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+       "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+       "excerpt": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+       "kind": "reporting",
+       "published": "2026-12-04T12:38:40+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+       "link": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+       "excerpt": "Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at the checkpoint, noticing that the minivan was overloaded, waved it to the side for a routine inspection. …",
+       "kind": "reporting",
+       "published": "2026-12-03T19:22:03+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "94e4de0024",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "russia",
+     "ukraine",
+     "france",
+     "paris"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
+      "link": "https://www.dw.com/en/ukraine-paris-conference-to-raise-pressure-on-russia-s-shadow-fleet/live-80140321?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-04T12:21:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 962,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+      "published": "2026-12-04T10:24:28+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 964,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-03T18:48:17+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 1264,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Russia summons ambassadors over fake transcript of European leaders",
+     "parts": {
+      "happened": [
+       {
+        "text": "Russia's Foreign Ministry summoned the British and French ambassadors to Moscow over an alleged telephone call between Andy Burnham and Emmanuel Macron.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Crimea was illegally annexed by Russia from Ukraine in 2014, and Kaliningrad is where Moscow stations its ballistic missiles.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The diplomatic friction occurred as European leaders have been pushing to join United States-led negotiations between Russia and Ukraine to end the nearly five-year war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The European Commission's chief spokeswoman Paula Pinho stated that reports about the call were taken directly from Russia's propaganda playbook.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "European officials warned that Europe should not be distracted by the false reports.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The European Commission stated that the incident raised questions about why Moscow was amplifying the text and whether the Kremlin was using it as a pretext to justify future actions.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The identity of the anonymous user who originally published the text remains under investigation by the blogging platform.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Kaliningrad",
+       "definition": "A Russian exclave situated on the Baltic Sea between Poland and Lithuania."
+      },
+      {
+       "term": "Exclave",
+       "definition": "A portion of a territory geographically separated from the main part by surrounding alien territory."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "Both France and the UK have denounced the transcript as absurd and total nonsense, while the Kremlin insisted it had every reason to believe the text was authentic.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "The alleged text of the call had been published on a blogging platform by an anonymous user before being amplified by Russian media and officials.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "matters.2",
+        "text": "According to BBC News analysis, the reaction inside Russia indicates deep Kremlin fixations regarding Western rearmament and long-running suspicions about European involvement in peace talks.",
+        "why": [
+         "interpretation attributes a view to someone"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Andy Burnham is the United Kingdom Prime Minister and Emmanuel Macron is the President of France, while Dmitry Peskov serves as the Kremlin spokesman.",
+        "why": [
+         "partial",
+         "The evidence does not confirm Dmitry Peskov serves as the Kremlin spokesman."
+        ]
+       },
+       {
+        "id": "uncertain.2",
+        "text": "BBC News reported that it is harder to discern whether the episode will set the scene for another twist in the war or for a wider escalation.",
+        "why": [
+         "contradicted",
+         "The claim falsely attributes an opinion to BBC News that was stated generally in the text."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
+       "link": "https://www.dw.com/en/ukraine-paris-conference-to-raise-pressure-on-russia-s-shadow-fleet/live-80140321?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Western allies are meeting in Paris to tighten the noose on Russia's war economy. The European Commission has disbursed nearly €1.8 billion to Ukraine. Follow DW.",
+       "kind": "reporting",
+       "published": "2026-12-04T12:21:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+       "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+       "excerpt": "UK and France say 'transcript' of call in which leaders allegedly discussed prolonging the Ukraine war is fake.",
+       "kind": "reporting",
+       "published": "2026-12-04T10:24:28+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 14,
+  "items": 400,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
