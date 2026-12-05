@@ -1,0 +1,985 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T14:03:35.795662+00:00",
+ "candidates": 180,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "6495b8c65428",
+   "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+   "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Rohini Subrahmanyam"
+   ],
+   "published": "2026-12-04T15:16:26+00:00",
+   "bucket": "discovery",
+   "excerpt": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.894,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "e957208c94e2",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "source": "Latent Space",
+   "authors": [
+    "Basil Chatha"
+   ],
+   "published": "2026-12-04T19:48:56+00:00",
+   "bucket": "ai",
+   "excerpt": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 19793,
+   "access": "free",
+   "lang": "en",
+   "score": 4.524,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "9f7508aff2bc",
+   "title": "Reading List 12/05/2026",
+   "link": "https://www.construction-physics.com/p/reading-list-12052026",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-05T13:02:24+00:00",
+   "bucket": "economy",
+   "excerpt": "BAAJA becoming law, a shrinking US population, China’s robot export controls, Taiwan’s return to nuclear power, and more.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 544,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.294,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a9a6619ef82b",
+   "title": "Anatomy of a fall",
+   "link": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
+   "source": "Psyche",
+   "authors": [
+    "Vicky Grut"
+   ],
+   "published": "2026-12-03T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.218,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "4dc191153275",
+   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+   "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+   "source": "Engineering at Meta",
+   "authors": [],
+   "published": "2026-12-04T18:56:54+00:00",
+   "bucket": "ai",
+   "excerpt": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language models (LLMs) for use in ads recommendations. By treating engagement history as an indexed set …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1504,
+   "access": "free",
+   "lang": "en",
+   "score": 4.355,
+   "why": [
+    "long-form",
+    "explanatory",
+    "about the publisher"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "d85c3880d3bc",
+   "title": "The Ups and Downs of Robot Sounds",
+   "link": "https://spectrum.ieee.org/robot-sounds",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Naomi Fitter"
+   ],
+   "published": "2026-12-05T14:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.6,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "211cf5231f8a",
+   "title": "Quoting Lawrence Lessig",
+   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-05T06:14:18+00:00",
+   "bucket": "ai",
+   "excerpt": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.243,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "01b855cb30",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "trump",
+     "waltz",
+     "house",
+     "zacharia"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T10:04:08+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 589,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+      "published": "2026-12-05T07:12:53+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 333,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+      "published": "2026-12-05T06:59:57+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 465,
+      "id": "S3"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump picks Mike Waltz as next White House press secretary",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "published": "2026-12-05T06:57:50+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 617,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "link": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-05T06:25:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Trump Appoints UN Envoy Mike Waltz as Press Secretary",
+     "parts": {
+      "happened": [
+       {
+        "text": "United States President Donald Trump announced that Mike Waltz, the US ambassador to the United Nations, will become the new White House press secretary.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The post had been vacant since August following the departure of Karoline Leavitt and an unsuccessful five-day tenure by conservative commentator Katie Zacharia.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Mike Waltz is a 52-year-old retired military colonel, former Green Beret, and former Republican congressman who previously served as Donald Trump's national security adviser.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Following that security breach, Donald Trump moved Waltz to New York to serve as the United States ambassador to the United Nations.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Donald Trump stated that Mike Waltz has been outstanding at every level and expressed no doubt that he will be a truly great press secretary.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Al Jazeera reported that the move signals Waltz has regained his standing within Donald Trump's inner circle after previously being shifted out of his national security role.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Donald Trump stated that Waltz's replacement at the United Nations would be announced at an appropriate time.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "BBC News noted that it remains unclear who will cover the press secretary role during the interim period before 1 January.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "White House press secretary",
+       "definition": "A senior United States presidential official whose primary responsibility is acting as a spokesperson for the administration."
+      },
+      {
+       "term": "Green Berets",
+       "definition": "A specialized elite force of the United States Army trained for guerrilla warfare, counter-insurgency, and special operations."
+      },
+      {
+       "term": "National security adviser",
+       "definition": "An appointed senior official in the Executive Office of the President who serves as chief adviser on national security issues."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "Waltz is scheduled to take up his new responsibilities on 1 January as the third White House press secretary of Donald Trump's second term.",
+        "why": [
+         "partial",
+         "Claim states the date as fact, while evidence says it is expected."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "He stepped down from his national security post in 2025 after accidentally adding the editor-in-chief of The Atlantic magazine to a secure chat discussing military plans in Yemen.",
+        "why": [
+         "partial",
+         "Evidence mentions a journalist, but not specifically the editor-in-chief of The Atlantic."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+       "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+       "kind": "reporting",
+       "published": "2026-12-05T10:04:08+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+       "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+       "excerpt": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+       "kind": "reporting",
+       "published": "2026-12-05T06:59:57+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "dcf6361744",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "trump",
+     "bolton",
+     "there"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/john-bolton-trump-adviser-prison",
+      "published": "2026-12-05T13:00:27+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 912,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T03:48:08+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 879,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html",
+      "published": "2026-12-04T19:52:44+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 500,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+      "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-04T18:42:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 355,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Former United States national security adviser John Bolton sentenced to prison",
+     "parts": {
+      "happened": [
+       {
+        "text": "John Bolton, a former United States national security adviser, was sentenced to six months in federal prison for sending classified information to relatives.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Federal prosecutors stated that an Iran-linked hacker compromised the non-governmental email account Bolton used to transmit the top-secret material.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "John Bolton served as national security adviser during Donald Trump's first presidency before the pair parted ways acrimoniously in September 2019.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Following his departure, Bolton became a prominent public critic of Donald Trump and published a memoir titled The Room Where It Happened.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Prosecutors argued that Bolton's mishandling of classified information posed a serious threat to national security.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Roman Rozhavsky of the Federal Bureau of Investigation stated that the sentence sends an unmistakable message that there is a high price to pay for abusing positions of trust.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "As part of his plea agreement, Bolton will also lose his federal pension after more than four decades of public service.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unverified whether any foreign intelligence agency successfully exploited the hacked emails beyond the initial compromise reported by prosecutors.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "National security adviser",
+       "definition": "A senior official in the executive branch who serves as the president's principal adviser on national security and foreign policy matters."
+      },
+      {
+       "term": "Classified information",
+       "definition": "Government material deemed sensitive and restricted from public disclosure to protect national security."
+      },
+      {
+       "term": "Neo-conservative",
+       "definition": "A political ideology characterised by an interventionist foreign policy and a strong stance on promoting national interests abroad."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "The 78-year-old pleaded guilty in June and expressed deep regret in court before US District Judge Theodore Chuang handed down the sentence.",
+        "why": [
+         "number(s) not in evidence: 78"
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "Donald Trump responded to the sentencing by calling Bolton a total sleazebag on his Truth Social platform.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "The sources do not indicate whether Bolton will successfully delay his prison surrender date beyond 8 February.",
+        "why": [
+         "interpretation contains a number"
+        ]
+       }
+      ],
+      "checked": 7,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Prison beckons for John Bolton, hawk’s hawk whose dalliance with Trump turned sour",
+       "link": "https://www.theguardian.com/us-news/2026/dec/05/john-bolton-trump-adviser-prison",
+       "excerpt": "Neocon hardliner rose to become national security adviser but clashes on number of issues prompted bitter split There may be a temptation for John Bolton’s critics – and he has many – to say the world will be safer with him behind bars. Bolton was, after all, the hawk’s hawk. …",
+       "kind": "reporting",
+       "published": "2026-12-05T13:00:27+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "3af3d5168e",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "hormuz",
+     "f-16",
+     "strait",
+     "iran"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T12:28:39+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 588,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "published": "2026-12-05T11:39:34+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 611,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+      "published": "2026-12-05T11:29:30+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1386,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+      "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-05T00:33:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 337,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+      "kind": "reporting",
+      "published": "2026-12-05T07:24:13+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US fighter jet crashes in Strait of Hormuz",
+     "parts": {
+      "happened": [
+       {
+        "text": "An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a United States drone boat.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "US President Donald Trump stated that the pilot was in great shape, though he noted that nobody knew exactly what had happened with the plane.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The United States military Central Command stated that the pilot successfully ejected near the coast of Oman and that the exact cause of the incident remained under investigation.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Iran issued conflicting accounts of the event, with an official news agency quoting the Iranian Armed Forces headquarters as saying the jet was hit by a missile from another American fighter, while a semi-official agency initially claimed Iranian air defences shot it down before withdrawing the report.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The ongoing conflict began on 28 February when the United States and Israel launched a joint attack on Iran.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The United States Central Command oversees military operations in the Middle East.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Former CNN Pentagon correspondent Barbara Starr stated she expected Donald Trump to seek a proportional target for responding to the downed jet.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Blaise Metreweli, the head of the United Kingdom intelligence agency MI6, warned that assertive Iranian activity could restart the war.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "United States officials and leaders have acknowledged that the exact cause of the F-16 crash remains undetermined.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Negotiations regarding the reopening of the Strait of Hormuz appear to have stalled after preliminary agreements fell apart.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "F-16",
+       "definition": "A single-engine supersonic multirole fighter aircraft used by the United States Air Force and international allies."
+      },
+      {
+       "term": "Drone boat",
+       "definition": "An uncrewed surface vessel designed to perform maritime tasks autonomously or via remote control."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.2",
+        "text": "Military and intelligence analyst Elijah Magnier stated that Tehran continues to challenge the United States constantly.",
+        "why": [
+         "quote not found in S3"
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "The Islamic Revolutionary Guard Corps is a branch of the Iranian armed forces founded to protect the country's Islamic system.",
+        "why": [
+         "unsupported",
+         "The provided text mentions the IRGC but does not define its founding purpose."
+        ]
+       },
+       {
+        "id": "uncertain.2",
+        "text": "Outgoing United Nations Secretary General António Guterres stated he had no idea what would happen on 1 January when his term concludes.",
+        "why": [
+         "unsupported",
+         "This claim discusses the UN Secretary General and is off-topic to the jet crash."
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+       "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+       "excerpt": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said. …",
+       "kind": "reporting",
+       "published": "2026-12-05T11:39:34+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+       "kind": "reporting",
+       "published": "2026-12-05T12:28:39+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "7dce552838",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "pakistan",
+     "diq",
+     "australians",
+     "balochistan"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-05T11:46:11+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 396,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "At least two Australians among miners taken hostage in Pakistan",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "published": "2026-12-05T04:46:18+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 570,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Pakistan: Militants storm mining project and take foreign hostages",
+      "link": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-05T04:04:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 277,
+      "id": "S3"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+      "published": "2026-12-05T11:55:42+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 1580,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-05T08:27:25+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+      "error": "only 60 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Hostages seized in militant attack on Pakistan mine",
+     "parts": {
+      "happened": [
+       {
+        "text": "Five people were killed and 14 wounded in a militant attack on a mining project in Balochistan, Pakistan, according to a senior official in the region.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "About two dozen hostages are being held by the attackers, including at least two Australians and at least two South Africans, according to reports.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Mineral-rich Balochistan in south-western Pakistan has faced a decades-long separatist insurgency, with militants accusing the central government of exploiting its resources.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The Reko Diq project is one of the largest undeveloped copper-gold projects in the world and is operated by Barrick Mining Corporation.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Australian Foreign Minister Penny Wong stated that the government had serious concerns for the welfare of the workers being held at the site.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Pakistan's prime minister, Shehbaz Sharif, stated that securing the release of the hostages was the top priority.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Security analyst Zaki Khalid stated that the breach underscored a meticulous level of pre-attack reconnaissance and field intelligence.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Al Jazeera reported that it could not independently verify a former employee's account regarding the security layout and how the attackers breached the site.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Barrick Mining Corporation",
+       "definition": "A major international mining company involved in large-scale gold and copper extraction projects."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "The Balochistan Liberation Front claimed responsibility for the attack, although local government officials initially said the Balochistan Liberation Army was behind the incident.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "The exact total number of hostages and their precise breakdown of nationalities remained subject to varying reports from officials and media outlets.",
+        "why": [
+         "interpretation attributes a view to someone"
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
+       "excerpt": ": At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.",
+       "kind": "reporting",
+       "published": "2026-12-05T08:27:25+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "At least two Australians among miners taken hostage in Pakistan",
+       "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+       "excerpt": "Militants attack a camp at Barrick Mining’s Reko Diq copper-gold project and take a group of people hostage, including foreign nationals Get our breaking news email, free app or daily news podcast At least two Australians are among up to 30 hostages reportedly taken by separatist militants in an attack on a mining camp in Pakistan’s south-west. …",
+       "kind": "reporting",
+       "published": "2026-12-05T04:46:18+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 13,
+  "items": 394,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
