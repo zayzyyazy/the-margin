@@ -1,0 +1,935 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T14:13:09.452944+00:00",
+ "candidates": 176,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "26ae7dd5f007",
+   "title": "How Could AI Kill All Humans?",
+   "link": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-05T20:26:18+00:00",
+   "bucket": "ai",
+   "excerpt": "I’m trying the Inkhaven challenge, where I have to write a post a day until December 11. Expect a commensurate decrease in length and rigor. This has become a popular challenge to AI “doomers”. Isn’t it stuck inside a computer? …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1374,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.843,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "9fec51bbf9cb",
+   "title": "EconoFact on “Trade, Tariffs, and Global Imbalances”",
+   "link": "https://econbrowser.com/archives/2026/12/econofact-on-trade-tariffs-and-global-imbalances",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-04T00:19:54+00:00",
+   "bucket": "economy",
+   "excerpt": "Some internationally oriented selections from the indispensable EconoFact. Last week, on the day before Thanksgiving, the United States Trade Representative proposed tariffs ranging from 15% to 40% on imports from 14 different countries. These represent an effort to circumvent the Supreme Court ruling that struck down the “Liberation Day” tariffs announced in April 2025. The Administration’s …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 614,
+   "access": "free",
+   "lang": "en",
+   "score": 3.593,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "320da4e7a4a2",
+   "title": "Occasional paper: Radiation",
+   "link": "https://crookedtimber.org/2026/12/04/occasional-paper-radiation/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Doug Muir"
+   ],
+   "published": "2026-12-04T15:13:04+00:00",
+   "bucket": "mind",
+   "excerpt": "I picked this paper for two reasons. One is this absolutely gorgeous graphic: Take a moment to click and expand. Isn’t that fantastic? The other reason is that, years ago, when I was living in the Marianas Islands, the Marianas Kingfisher (#31) was my spark bird. (We thought it was a subspecies of the …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1431,
+   "access": "free",
+   "lang": "en",
+   "score": 3.9,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "c18688aeda77",
+   "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+   "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Harry Goldstein"
+   ],
+   "published": "2026-12-01T14:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.64,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "16cab4454dea",
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-05T02:53:58+00:00",
+   "bucket": "ai",
+   "excerpt": "Jared Kaplan has published Anthropic’s pretraining-loss curve, from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in. Well, now it has. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 5596,
+   "access": "free",
+   "lang": "en",
+   "score": 4.276,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "55d5f9adcdfc",
+   "title": "A Modest Proposal for the Vindication and Further Improvement of the Hand-Finger Convention (guest post)",
+   "link": "https://dailynous.com/2026/12/04/a-modest-proposal-for-the-vindication-and-further-improvement-of-the-hand-finger-convention-guest-post/",
+   "source": "Daily Nous",
+   "authors": [
+    "Justin Weinberg"
+   ],
+   "published": "2026-12-04T15:23:07+00:00",
+   "bucket": "mind",
+   "excerpt": "Most readers of Daily Nous will be familiar with the “hand/finger” method of discussion management at talks: you can raise your hand to be put …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 2639,
+   "access": "free",
+   "lang": "en",
+   "score": 3.55,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "a716674907dd",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-05T23:57:34+00:00",
+   "bucket": "ai",
+   "excerpt": "A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.2,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "710b0506fb",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "tagesschau"
+    ],
+    "names": [
+     "sabih",
+     "hamas",
+     "gaza",
+     "israel"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+      "published": "2026-12-06T13:05:38+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 899,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T12:17:02+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 405,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+      "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+      "published": "2026-12-06T11:57:09+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 331,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israel kills Hamas military chief Nafez Sabih in Gaza strike",
+     "parts": {
+      "happened": [
+       {
+        "text": "An Israeli air raid on an apartment in Gaza City killed six Palestinians, including two children, and wounded nine or twelve people.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Israel's military and the Shin Bet internal security agency stated that the strike assassinated Nafez Sabih, the most senior figure in Hamas's armed wing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Sabih is the fifth commander in Hamas's armed faction to be killed since the war began in October 2023.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The conflict started following a Hamas-led attack on southern Israel on 7 October 2023.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Sabih was 53 years old, known as Abu Jalal, and belonged to the old guard of the Qassam Brigades.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Analyst Ehab Jabareen stated that Prime Minister Benjamin Netanyahu sought political credit and aimed to cause disruptions as Gadi Eisenkot moves closer to leading a new Israeli government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Israeli military stated that it will continue its offensive policy until Hamas is no longer in Gaza and the territory is free of threats.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Ehab Jabareen stated that reopening negotiations over the price of abstention is more likely than certainty that Netanyahu's government bid will collapse.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The exact full list of casualties and details on whether additional senior figures besides Sabih were killed remain subject to varying reports from local ministries and news agencies.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Shin Bet",
+       "definition": "Israel's internal security agency responsible for counter-intelligence and domestic security."
+      },
+      {
+       "term": "Qassam Brigades",
+       "definition": "The military wing of the Palestinian organisation Hamas."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.0",
+        "text": "Analyst Wissam Afifa stated that Hamas is willing to absorb repeated Israeli blows during the ceasefire to spare Gaza's people from a return to full-scale genocide.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "A senior Hamas official and a Hamas spokesperson confirmed his death.",
+        "why": [
+         "partial",
+         "Evidence only confirms a senior official, not a spokesperson, confirmed the death."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+       "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+       "excerpt": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+       "kind": "reporting",
+       "published": "2026-12-06T13:05:38+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Hamas military chief killed in overnight Gaza strike",
+       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+       "kind": "reporting",
+       "published": "2026-12-06T12:17:02+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "ce3c77071c",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "hasan",
+     "hood",
+     "texas",
+     "bbc"
+    ],
+    "sources": [
+     {
+      "outlet": "tagesschau",
+      "title": "Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
+      "link": "https://www.tagesschau.de/eilmeldung/hinrichtung-militaer-usa-100.html",
+      "published": "2026-12-05T20:06:51+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 319,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "US military executes Fort Hood shooter by firing squad",
+      "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-05T19:26:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 569,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-06T09:03:59+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-06T02:39:16+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+      "error": "only 40 words readable"
+     },
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "error": "only 111 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "US military executes Fort Hood shooter by firing squad",
+     "parts": {
+      "happened": [
+       {
+        "text": "Nidal Hasan was executed by a military firing squad at the Fort Hood base in Texas.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The firing squad consisted of fourteen soldiers, including an officer in charge, who volunteered for the duty.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Four of the soldiers fired live ammunition and nine fired blanks so they would not know who fired the fatal shots.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The execution marked the first time the US military has carried out a death sentence in over six decades.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "In 2009, Nidal Hasan opened fire on the Fort Hood military base, killing thirteen people and injuring over thirty others.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Hasan was a military psychiatrist who was scheduled to be deployed to Afghanistan shortly after the shooting occurred.",
+        "kind": "fact",
+        "cites": [
+         "S1",
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "US President Donald Trump described the execution as an act of justice.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "President Trump stated that the United States would not serve as a safe haven for terrorists who murder innocent Americans.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Human Rights Watch criticized the execution method and capital punishment as a relic of an inhumane past.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Hasan's legal team attempted to stall the execution through last-minute legal challenges.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Hasan's lawyers argued that the legal decisions surrounding the execution violated the due process rights of military personnel.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Controversy also surrounded earlier plans by Defense Secretary Pete Hegseth to livestream the execution, which were ultimately scrapped following public backlash.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Supreme Court",
+       "definition": "The highest judicial court in a country or state."
+      },
+      {
+       "term": "Firing squad",
+       "definition": "A group of people assembled to shoot someone as a method of capital punishment."
+      },
+      {
+       "term": "Death penalty",
+       "definition": "The legally authorized killing of someone as punishment for a crime."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.2",
+        "text": "A military court sentenced Hasan to death in 2013 for his crimes.",
+        "why": [
+         "quote not found in S1"
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+       "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+       "kind": "reporting",
+       "published": "2026-12-06T02:39:16+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "26c79abb7f",
+    "significance": 2,
+    "outlets": [
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "ukraine",
+     "russian",
+     "ratcliffe",
+     "putin"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "‘You choose a side – darkness or light’: the Russian exile making missiles for Ukraine",
+      "link": "https://www.theguardian.com/news/2026/dec/06/you-choose-a-side-darkness-or-light-the-russian-exile-making-missiles-for-ukraine",
+      "published": "2026-12-06T06:00:48+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1333,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+      "link": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+      "published": "2026-12-06T03:58:54+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 267,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
+      "kind": "reporting",
+      "published": "2026-12-06T05:15:15+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "link": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
+      "kind": "reporting",
+      "published": "2026-12-06T02:27:18+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Russian Exile Supplies Missiles to Ukraine as US Expects Winter Stalemate",
+     "parts": {
+      "happened": [
+       {
+        "text": "Seven Ruta cruise missiles produced by the Dutch-based defence startup Destinus were used in a coordinated Ukrainian attack that brought down a bridge span linking occupied Crimea to Russia.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Destinus now produces close to 300 short-range Ruta missiles a month, according to Mikhail Kokorich.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "John Ratcliffe, the director of the Central Intelligence Agency, stated that Russia's president, Vladimir Putin, is determined to continue fighting against Ukraine through the winter months.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Destinus originally focused on developing supersonic jets before pivoting to drones and missiles following Russia's full-scale invasion of Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "John Ratcliffe travelled to Russia in August to provide Vladimir Putin with an assessment of the conflict.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Mikhail Kokorich stated that the company's upgraded Ruta Block 2 missile was expected to enter Ukrainian service before the end of the year.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "John Ratcliffe forecast that diplomatic options might not be considered by Vladimir Putin until the spring.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The Central Intelligence Agency director suggested that Vladimir Putin could be forced to the negotiating table if Russian citizens increasingly experience long-range Ukrainian attacks on targets in Moscow and Saint Petersburg.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The Russian embassy in Washington did not immediately comment on the intelligence assessments.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Destinus has encountered hurdles including protracted negotiations over a joint venture with the German arms manufacturer Rheinmetall.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It remains to be seen how political friction in the Netherlands and threats from Russia will affect the company's operations.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Cruise missile",
+       "definition": "A guided self-propelled weapon that flies at a low altitude to deliver an explosive payload over a specific target."
+      },
+      {
+       "term": "Central Intelligence Agency",
+       "definition": "A civilian foreign intelligence service of the United States government tasked with gathering and processing national security information."
+      },
+      {
+       "term": "Startup",
+       "definition": "A newly established company designed to rapidly grow and develop a unique product or service."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Mikhail Kokorich is a 50-year-old Russian-born entrepreneur who founded Destinus after moving to Switzerland in 2021 and later gave up his Russian passport.",
+        "why": [
+         "number(s) not in evidence: 2021"
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "‘You choose a side – darkness or light’: the Russian exile making missiles for Ukraine",
+       "link": "https://www.theguardian.com/news/2026/dec/06/you-choose-a-side-darkness-or-light-the-russian-exile-making-missiles-for-ukraine",
+       "excerpt": "Mikhail Kokorich’s startup made the missiles that helped down the Kerch bridge. The former physics prodigy explains what led him to take up arms manufacturing against his homeland Mikhail Kokorich speaks fondly of his modest childhood in rural Siberia, where his family kept cows, bears roamed the surrounding forests and there was no running water. …",
+       "kind": "reporting",
+       "published": "2026-12-06T06:00:48+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2.4,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "f23f3a5bf7",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "pakistan",
+     "diq",
+     "get",
+     "australian"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "published": "2026-12-06T09:43:22+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 795,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-06T03:21:21+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 587,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+      "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-05T20:01:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 432,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "At least two Australians among miners taken hostage in Pakistan",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "kind": "reporting",
+      "published": "2026-12-05T04:46:18+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Hostages and miners killed in attack on Pakistan project",
+     "parts": {
+      "happened": [
+       {
+        "text": "The victims included one Australian and two South Africans, alongside five Pakistani nationals.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The attack targeted the Reko Diq copper-goldmine project in the Chagai district of Balochistan province.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The project is co-owned by the Canadian mining company Barrick, alongside Pakistani state-owned enterprises and the provincial government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Balochistan has faced a decades-long separatist insurgency, with local militants accusing the central government of exploiting the region's natural resources.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Barrick Mining Corporation announced that all operations at Reko Diq had been suspended following the incident.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Pakistan accused India of sponsoring the network behind the attack, an allegation that Delhi denied as baseless.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Barrick",
+       "definition": "A major Canadian-based mining company engaged in large-scale gold and copper extraction globally."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "Pakistani security forces launched a rescue operation during which all seven attackers and one soldier were killed, while more than 900 workers were evacuated to safety.",
+        "why": [
+         "number(s) not in evidence: 900"
+        ]
+       },
+       {
+        "id": "happened.0",
+        "text": "Armed militants attacked a copper and gold mining project camp in southwestern Pakistan, resulting in the deaths of eight people including three foreign nationals.",
+        "why": [
+         "partial",
+         "The evidence does not specify the nationality of the project owners, only the site's location."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Australian Prime Minister Anthony Albanese and Foreign Minister Penny Wong condemned the attack and stated that consular assistance was being provided to affected Australians and their families.",
+        "why": [
+         "partial",
+         "Evidence mentions Prime Minister Albanese's statement but does not confirm Penny Wong provided an official condemnation."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "Official responsibility for the attack was disputed initially, with the provincial government first blaming the Balochistan Liberation Army before the Balochistan Liberation Front claimed responsibility.",
+        "why": [
+         "partial",
+         "The evidence does not explicitly confirm that the provincial government blamed the BLA 'first'."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+       "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+       "excerpt": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email, free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. …",
+       "kind": "reporting",
+       "published": "2026-12-06T09:43:22+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 12,
+  "items": 386,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
