@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T16:42:57.178970+00:00",
+ "candidates": 177,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "edabc135bb8b",
+   "title": "The Case for AI Systems Engineering",
+   "link": "https://latent.space/p/aisys/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-06T21:52:58+00:00",
+   "bucket": "ai",
+   "excerpt": "Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026. It’s been 3.5 years since the Rise of the AI Engineer, and, one million AI Engineers later, I confess that I’ve become a bit disillusioned with typical AI Engineering discourse: Software engineering is solved! Or it’s not! Try my skill! It’ll change your life! Here’s our new personal agent! It’s done with taste! …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1551,
+   "access": "free",
+   "lang": "en",
+   "score": 4.994,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "950b49e0bd95",
+   "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Alex Tabarrok"
+   ],
+   "published": "2026-12-07T12:17:17+00:00",
+   "bucket": "economy",
+   "excerpt": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 618,
+   "access": "free",
+   "lang": "en",
+   "score": 3.839,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "d70d76a849e3",
+   "title": "The neuroscience of how gaslighting makes you doubt your own mind",
+   "link": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+   "source": "Psyche",
+   "authors": [
+    "Willis Klein"
+   ],
+   "published": "2026-12-07T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Freudian theories are rich but unscientific. A new explanation hints at a way for victims to recover their sense of reality - by Willis Klein …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.543,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "b873ccf85c7c",
+   "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Stephen Ornes"
+   ],
+   "published": "2026-12-07T15:30:54+00:00",
+   "bucket": "discovery",
+   "excerpt": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.494,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b2f6795ec137",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-07T05:33:18+00:00",
+   "bucket": "ai",
+   "excerpt": "Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.8,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "17512db870d4",
+   "title": "Has Native-Born Employment Increased during Trump 2.0?",
+   "link": "https://econbrowser.com/archives/2026/12/has-native-born-employment-increased-during-trump-2-0",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-07T05:54:28+00:00",
+   "bucket": "economy",
+   "excerpt": "No. My impression is that the current administration seeks to accelerate the growth of native born (or at least white native born) employment. We can estimate the trend in native born employment; it is a slight negative growth during the second Trump administration. Figure 1: Native born employment (blue), and 2025M01-26M11 log linear trend (red), …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.688,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "9e163ca3b07a",
+   "title": "AI leaders say they want transparency — here’s one metric they could start with",
+   "link": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+   "source": "Our World in Data",
+   "authors": [
+    "Hannah Ritchie",
+    "Esteban Ortiz-Ospina",
+    "Daniel Bachler"
+   ],
+   "published": "2026-12-07T00:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Understanding what drives AI progress requires data on the computing power going into new models. AI companies already track these numbers — they should have to publish them.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.355,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "e8ad953910",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "israel",
+     "israeli",
+     "gaza",
+     "eisenkot"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+      "link": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel",
+      "published": "2026-12-07T16:17:37+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 859,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
+      "published": "2026-12-07T04:02:00+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 1278,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+      "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-06T19:30:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 898,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Israel extends detention of Palestinian Hebrew University student",
+      "link": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student",
+      "kind": "reporting",
+      "published": "2026-12-07T14:50:17+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-07T14:23:52+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+      "error": "only 60 words readable"
+     }
+    ],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
+       "excerpt": "Norway’s Foreign Minister Espen Barth Eide says Israel's government has undermined respect for international law.",
+       "kind": "reporting",
+       "published": "2026-12-07T14:23:52+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Gadi Eisenkot: A former IDF general and Israel's next prime minister",
+       "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-next-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Gadi Eisenkot looks set to take on Israel's top job. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
+       "kind": "reporting",
+       "published": "2026-12-06T19:30:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "25fbfe9bc9",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "tesla",
+     "spacex"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+      "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+      "published": "2026-12-07T15:55:11+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 722,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T14:50:45+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 404,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Tesla und SpaceX beenden Fusionsgespräche",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html",
+      "published": "2026-12-07T13:11:08+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 370,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+       "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
+       "excerpt": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. …",
+       "kind": "reporting",
+       "published": "2026-12-07T15:55:11+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+       "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "A combination of the two companies would have marked one of the largest mergers in history.",
+       "kind": "reporting",
+       "published": "2026-12-07T14:50:45+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "99d672124a",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "zelenskyy",
+     "russia",
+     "london",
+     "burnham"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+      "link": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+      "published": "2026-12-07T15:05:55+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 599,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
+      "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-07T11:34:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 849,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Zelenskyy is right – Russia hates the UK | Zoe Williams",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/07/zelenskyy-russia-hates-uk-ukraine",
+      "kind": "opinion",
+      "published": "2026-12-07T15:28:53+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Zelenskyy meets with UK's Andy Burnham in London",
+       "link": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Volodymyr Zelenskyy is in the UK for a parliamentary summit and a meeting with Prime Minister Andy Burnham. France has warned that Russia will continue to intensify attacks against civilians. DW has more.",
+       "kind": "reporting",
+       "published": "2026-12-07T11:34:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "africa",
+     "adjustments": []
+    },
+    "id": "80a7b8e7af",
+    "significance": 2,
+    "outlets": [
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "nigeria",
+     "ebola",
+     "nigerian",
+     "ebola-free"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Nigeria is declared free of Ebola virus, WHO confirms",
+      "link": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-07T12:50:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 265,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-07T11:52:50+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 587,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Nigeria is declared free of Ebola virus, WHO confirms",
+       "link": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The Nigerian government declared the country Ebola-free after 42 days had passed, the required monitoring period, without a new case of the disease.",
+       "kind": "reporting",
+       "published": "2026-12-07T12:50:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+       "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+       "kind": "reporting",
+       "published": "2026-12-07T11:52:50+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   }
+  ],
+  "clusters_found": 10,
+  "items": 396,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
