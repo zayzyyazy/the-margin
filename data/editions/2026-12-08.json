@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T16:18:20.288149+00:00",
+ "candidates": 170,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "f748cd9e3640",
+   "title": "RSI's human factors",
+   "link": "https://www.interconnects.ai/p/rsis-human-factors",
+   "source": "Interconnects",
+   "authors": [
+    "Nathan Lambert"
+   ],
+   "published": "2026-12-07T22:01:39+00:00",
+   "bucket": "ai",
+   "excerpt": "This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page), or our new merch, which I worked on for a while to only create stuff that is high-quality and will last. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1401,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.855,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "833fdc7eccd2",
+   "title": "Demand, Supply and the October Employment Situation",
+   "link": "https://econbrowser.com/archives/2026/12/demand-supply-and-the-october-employment-situation",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-08T06:04:58+00:00",
+   "bucket": "economy",
+   "excerpt": "NEC Director Kevin Hasset says a decline in employment in the CES is due to a decrease in the labor stock (The Hill): “If you look at the household survey, it’s 1.7 million [jobs created],” Hassett told Fox News’s Larry Kudlow on Sunday, referring to the BLS’s Current Population Survey. “I mention the household survey …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.488,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "e5f629b2b1a6",
+   "title": "Someone else’s war",
+   "link": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
+   "source": "Psyche",
+   "authors": [
+    "Sunita Neupane"
+   ],
+   "published": "2026-12-08T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.9,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "2eddb4cd6e24",
+   "title": "Inside a Trojan Power Strip",
+   "link": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
+   "source": "Hackaday",
+   "authors": [
+    "Jenny List"
+   ],
+   "published": "2026-12-08T06:00:32+00:00",
+   "bucket": "discovery",
+   "excerpt": "Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the bad guys. [OffSeq Cybersecurity] were handed a …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.7,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "c2d613756906",
+   "title": "Why nostalgia and retro tech went mainstream this year",
+   "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Daniel Seifert"
+   ],
+   "published": "2026-12-08T09:40:15+00:00",
+   "bucket": "ai",
+   "excerpt": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 2897,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.688,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "f84d3db85415",
+   "title": "Testing The Multiple Stage Fallacy",
+   "link": "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-07T23:50:02+00:00",
+   "bucket": "mind",
+   "excerpt": "I’m trying the Inkhaven challenge, where I have to write a post a day until December 11. Expect a commensurate decrease in length and rigor. I. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 3493,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 3.5,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "2f83d69b360b",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "link": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-07T23:57:32+00:00",
+   "bucket": "ai",
+   "excerpt": "I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.2,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "a08478147e",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "siegmund",
+     "saxony-anhalt",
+     "german",
+     "germany"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Far-right politician elected as German state premier for first time since 1945",
+      "link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+      "published": "2026-12-08T15:45:55+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1286,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Far right takes power in German state for first time since World War Two",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T15:00:06+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1035,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Steinmeier mahnt Siegmund zur Verfassungstreue",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+      "published": "2026-12-08T14:25:37+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 983,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+      "link": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-08T11:35:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1082,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Ulrich Siegmund: new far-right German state leader’s smiling image masks extremist agenda",
+      "link": "https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda",
+      "kind": "reporting",
+      "published": "2026-12-08T15:30:44+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Germany news: Merz ally warns against backing far right in state vote",
+      "link": "https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-07T08:45:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Ulrich Siegmund: new far-right German state leader’s smiling image masks extremist agenda",
+       "link": "https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda",
+       "excerpt": "Premier of Saxony-Anhalt is pro-Moscow and anti-immigration and has achieved AfD’s biggest success yet He is the far-right populist with the winning smile; the radical ethno-nationalist whose public persona projects a man who is anything but. …",
+       "kind": "reporting",
+       "published": "2026-12-08T15:30:44+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Who is Ulrich Siegmund, Germany's first AfD premier?",
+       "link": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.",
+       "kind": "reporting",
+       "published": "2026-12-08T11:35:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "c84b3b880a",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "zelenskyy",
+     "ukraine",
+     "russia",
+     "democratic"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+      "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
+      "published": "2026-12-08T13:43:34+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 260,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+      "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-08T09:14:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 719,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Zelenskyy is right – Russia hates the UK | Zoe Williams",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/07/zelenskyy-russia-hates-uk-ukraine",
+      "kind": "opinion",
+      "published": "2026-12-07T15:28:53+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+       "link": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Speaking in London, Zelenskyy said Russia is the \"weakest\" it has been on the battlefield in years. On Tuesday, the Ukrainian president headed for Finland to host an international security summit. DW has the latest.",
+       "kind": "reporting",
+       "published": "2026-12-08T09:14:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Zelenskyy says he hopes US will not suspend aid to Ukraine",
+       "link": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
+       "excerpt": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget.",
+       "kind": "reporting",
+       "published": "2026-12-08T13:43:34+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "americas",
+     "adjustments": []
+    },
+    "id": "acc2d7c79f",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "schumer",
+     "senate",
+     "ocasio-cortez",
+     "york"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T15:59:24+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 451,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
+      "link": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
+      "published": "2026-12-08T15:43:55+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 553,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "AOC announces 2028 Senate bid following Schumer retirement news",
+      "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-08T13:41:23+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
+      "error": "only 190 words readable"
+     }
+    ],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+       "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+       "kind": "reporting",
+       "published": "2026-12-08T15:59:24+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Alexandria Ocasio-Cortez announces run for US Senate, ending presidential speculation for 2028",
+       "link": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
+       "excerpt": "Progressive US congresswoman says she’ll run to succeed Chuck Schumer when he retires in two years US politics live – latest updates Alexandria Ocasio-Cortez has announced she will run for the US Senate in 2028. The progressive Democratic congresswoman – one of the party’s most prominent and well-funded figures – said she will campaign to succeed Chuck Schumer in the upper chamber.",
+       "kind": "reporting",
+       "published": "2026-12-08T15:43:55+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   }
+  ],
+  "clusters_found": 11,
+  "items": 388,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped israel, eisenkot, israeli: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
