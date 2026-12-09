@@ -1,0 +1,956 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T18:44:06.662560+00:00",
+ "candidates": 169,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "a2e3e466b135",
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "source": "Experimental History",
+   "authors": [
+    "Adam Mastroianni"
+   ],
+   "published": "2026-12-08T16:30:26+00:00",
+   "bucket": "mind",
+   "excerpt": "Last call: if you’ve preordered THE STRANGEST IDEA IN THE WORLD, I’d like to send you something special in the mail (besides the book, when it comes out in March). …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 3733,
+   "access": "free",
+   "lang": "en",
+   "score": 5.2,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "5567c9662b28",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Charlie Wood"
+   ],
+   "published": "2026-12-09T17:05:25+00:00",
+   "bucket": "ai",
+   "excerpt": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.294,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b2ce35a7a9f1",
+   "title": "How consistent is the body of U.S. law anyway?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Tyler Cowen"
+   ],
+   "published": "2026-12-09T08:38:06+00:00",
+   "bucket": "economy",
+   "excerpt": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it. We also demonstrated how a bill could be linted before Congress, to catch …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.939,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "09dbd8f59796",
+   "title": "New Data Center Demos an Energy-Saving Mode",
+   "link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Emily Waltz"
+   ],
+   "published": "2026-12-09T14:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.689,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "6e0654a1f93e",
+   "title": "datasette 1.0a48",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-09T05:52:48+00:00",
+   "bucket": "ai",
+   "excerpt": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR. A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.141,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "aeaaa25d7172",
+   "title": "What an ancient Chinese parable tells us about caring well",
+   "link": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+   "source": "Psyche",
+   "authors": [
+    "Lucas Tse"
+   ],
+   "published": "2026-12-09T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "From infants to animals, many of those we care for can’t tell us what they need. So we need a ‘know-how of not-knowing’ - by Lucas Tse …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.9,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "1fdfec296818",
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Amit Katwala"
+   ],
+   "published": "2026-12-09T14:54:05+00:00",
+   "bucket": "ai",
+   "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1454,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.088,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "f6eb7872fa",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "tower",
+     "houthis",
+     "riyadh",
+     "arabia"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+      "link": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+      "published": "2026-12-09T18:26:49+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 614,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+      "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+      "published": "2026-12-09T17:40:01+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 558,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T10:33:42+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 735,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+      "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-09T04:21:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 384,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Houthi projectile damages landmark Riyadh skyscraper",
+     "parts": {
+      "happened": [
+       {
+        "text": "Thirteen people were injured when a projectile launched by the Houthis struck the landmark Kingdom Tower in Riyadh.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The injured people included seven Saudi citizens and six foreign residents from various countries.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Hours before the strike, the Houthi movement had issued an evacuation order for residents, calling the skyscraper a legitimate target.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The building's owner, Prince Alwaleed bin Talal, stated that he had ordered repair work to begin promptly.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [],
+      "matters": [
+       {
+        "text": "The recent escalation involves daily exchanges of fire, including Houthi attacks on financial and energy infrastructure within Saudi Arabia.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Authorities were still working to determine the exact type of projectile used in the attack on the skyscraper.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Observers noted uncertainty over whether the building was struck directly by a missile or by debris resulting from air defence interceptions.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The full extent and precise nature of the material damage caused to the tower remain to be fully detailed.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "It remains to be seen how the warring parties will respond to the ongoing escalation and whether diplomatic channels can be restored.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Bab al-Mandab Strait",
+       "definition": "A critical international waterway situated between the Arabian Peninsula and the Horn of Africa, connecting the Red Sea to the Gulf of Aden."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "The conflict began when the Houthis overtook the Yemeni capital of Sanaa and ousted the government, prompting a Saudi-led coalition to intervene in 2015.",
+        "why": [
+         "supported",
+         "The claim is supported by evidence but pertains to the broader conflict context."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "A United Nations-brokered ceasefire agreed in 2022 largely held until a renewed Houthi offensive escalated hostilities this year.",
+        "why": [
+         "partial",
+         "The evidence does not explicitly state a renewed Houthi offensive escalated hostilities this year."
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "The Houthis are an Iran-aligned movement currently controlling large parts of Yemen, including territory overlooking the Bab al-Mandab Strait.",
+        "why": [
+         "supported",
+         "The evidence supports the Houthi control of territory near the Bab al-Mandab Strait."
+        ]
+       },
+       {
+        "id": "background.3",
+        "text": "The Saudi-led coalition supports the internationally recognised government of Yemen through military campaigns.",
+        "why": [
+         "supported",
+         "Evidence confirms Saudi Arabia supports the internationally recognized Yemeni government through a military coalition."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Humanitarians stated that the current flare-up in fighting is exacerbating already dire living conditions in Yemen.",
+        "why": [
+         "partial",
+         "The claim fails to include specific indicators like 'more than' for the displaced and food-insecure figures."
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "The regional conflict has increasingly impacted global energy flows and international maritime trade routes.",
+        "why": [
+         "partial",
+         "The claim drops the 'up to' qualifier regarding the percentage of global maritime trade."
+        ]
+       },
+       {
+        "id": "matters.3",
+        "text": "The ongoing hostilities have displaced hundreds of thousands of people and left numerous hospitals out of service.",
+        "why": [
+         "partial",
+         "The claim ignores qualifiers like 'more than' and 'nearly' present in the source evidence."
+        ]
+       }
+      ],
+      "checked": 15,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+       "link": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+       "excerpt": "Thirteen people were injured in the attack, which is the second strike on a major skyscraper in the Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on a landmark in the kingdom. …",
+       "kind": "reporting",
+       "published": "2026-12-09T18:26:49+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+       "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
+       "kind": "reporting",
+       "published": "2026-12-09T04:21:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "da35b0ba26",
+    "significance": 2,
+    "outlets": [
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "russia",
+     "ukraine",
+     "jcb",
+     "korea"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-09T16:08:16+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 683,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Are Russia and North Korea no longer partners?",
+      "link": "https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-08T15:31:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 848,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-09T09:31:05+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "UK government drops JCB from event over alleged Russia sales",
+     "parts": {
+      "happened": [
+       {
+        "text": "The British government has dropped construction equipment manufacturer JCB from a planned event to launch new defence contracts.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "A four million pound contract with the company to develop autonomous vehicles looks likely to be put on hold while the government investigates allegations.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The company's chief executive has also been called before a committee of Members of Parliament.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The government action follows a media report claiming that Russia has received two hundred million pounds worth of JCB equipment since sanctions were imposed after the 2022 invasion.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The report was based on leaked customs data and stated that more than two thousand construction vehicles and fifteen thousand shipments of parts have been supplied to Russia.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Business Committee chair Liam Byrne stated that the public will be outraged by the suggestion that a British company contributed to Vladimir Putin's atrocities.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Conservative leader Kemi Badenoch stated that her party did not know how the vehicles arrived in Russia, suggesting they might have been stolen.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "JCB",
+       "definition": "A major British manufacturer of heavy equipment for construction, agriculture, waste handling and demolition."
+      },
+      {
+       "term": "Sanctions",
+       "definition": "Official restrictions imposed by countries or international bodies to limit trade and economic activity with a target state or entity."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.2",
+        "text": "JCB is owned by billionaire Lord Bamford, who has donated millions of pounds to the Conservative Party and more recently to Reform United Kingdom.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "Liberal Democrat Foreign Affairs spokesperson Calum Miller stated that neither the Conservatives nor Reform United Kingdom can claim to stand up to Russian aggression if their party coffers are lined with cash from sanctions-busting sources.",
+        "why": [
+         "partial",
+         "The claim slightly paraphrases the specific wording of the original quote."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "JCB has utterly rejected suggestions that it has not obeyed the letter and spirit of the law, stating that it has fully complied with all United Kingdom sanctions.",
+        "why": [
+         "partial",
+         "The evidence does not contain the word all regarding sanctions compliance."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+       "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+       "kind": "reporting",
+       "published": "2026-12-09T16:08:16+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Are Russia and North Korea no longer partners?",
+       "link": "https://www.dw.com/en/are-russia-and-north-korea-no-longer-partners/a-80170149?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Reports of a complete breakdown in the Russia-North Korea relationship may be overblown, but changes on the battlefield in Ukraine mean the alliance might hold less appeal.",
+       "kind": "reporting",
+       "published": "2026-12-08T15:31:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "798e337739",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "nvidia",
+     "megaspeed",
+     "china",
+     "singaporean"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+      "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+      "published": "2026-12-08T20:05:39+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 486,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T18:58:15+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 832,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
+      "link": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-09T14:54:41+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-08T10:17:17+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+      "error": "only 209 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "US charges executives over Nvidia chip diversion to China",
+     "parts": {
+      "happened": [
+       {
+        "text": "The United States Department of Justice announced criminal charges against three men accused of conspiring to illegally divert computer servers featuring Nvidia technology to China.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Prosecutors stated that a Chinese executive named Shuwei Shao worked on behalf of the Singapore-based firm Megaspeed to coordinate the shipment of restricted artificial intelligence technology.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "One of the defendants is currently awaiting trial after pleading not guilty, while two others remain fugitives from the law.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Nvidia is a prominent manufacturer of advanced computer chips that are widely required for artificial intelligence work due to their data-processing capabilities.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Megaspeed became a customer of Nvidia in the year 2023 and subsequently purchased billions of dollars worth of the company's hardware.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The firm became embroiled in a high-profile controversy surrounding Nvidia Chief Executive Officer Jensen Huang and an affair with a former Megaspeed executive whom American officials suspect of spying for China.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The unsealed indictment is expected to increase scrutiny on Megaspeed and the allegations that advanced technology has been smuggled to China in violation of export controls.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Lawmakers stated their intention to hold further congressional hearings and question top Nvidia leadership regarding what they knew about the alleged export violations and the executive affair.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The Chinese government and Jensen Huang have both rejected allegations linking the company and its former executives to Chinese intelligence operations.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Jensen Huang previously testified in Congress that he did not believe Megaspeed had ever diverted Nvidia chips to entities in China, directly contradicting the assertions made in the recent federal indictment.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Export controls",
+       "definition": "Government restrictions that regulate the shipment of sensitive technology and goods across international borders."
+      },
+      {
+       "term": "Artificial intelligence",
+       "definition": "Computer systems capable of performing tasks that typically require human intellect, such as learning and data analysis."
+      },
+      {
+       "term": "Indictment",
+       "definition": "A formal written accusation issued by a grand jury charging a person with the commission of a crime."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 10,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "The affair involving Jensen Huang lacks context and is not part of the current criminal charges.",
+        "The text introduces an affair as fact without evidence or relevance to the criminal indictment.",
+        "The text attributes an affair to an executive without defining who that person is."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+       "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+       "kind": "reporting",
+       "published": "2026-12-08T18:58:15+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Megaspeed denies ties to Chinese businessman accused in Nvidia scandal",
+       "link": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss",
+       "excerpt": "Singapore-based Megaspeed refutes claims linking Shao to its operations, reserving its rights for legal action against him.",
+       "kind": "reporting",
+       "published": "2026-12-09T14:54:41+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "africa",
+     "adjustments": []
+    },
+    "id": "e312c66355",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "ethiopian",
+     "gesese",
+     "african",
+     "ababa"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08T16:42:33+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 669,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+      "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+      "published": "2026-12-08T12:40:52+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 578,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ethiopian athlete, 20, dies with husband named as suspect",
+      "link": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-08T12:10:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 400,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
+     "parts": {
+      "happened": [
+       {
+        "text": "The Ethiopian athlete Frehiwot Gesese was found killed at her home in the capital Addis Ababa.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Gesese was laid to rest in her hometown of Debre Zeit in western Ethiopia.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Frehiwot Gesese was a 20-year-old elite steeplechase runner who rose to national prominence in 2024 when she won bronze at the World Athletics Under-20 Championships.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The sources describe the broader context of violence against female runners by intimate partners in the region.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "matters": [
+       {
+        "text": "World Athletics President Sebastian Coe stated that the governing body could impose tougher sanctions on national federations that failed to protect athletes.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Campaigner Joan Chelimo called on sports authorities to establish confidential and safe reporting mechanisms for female athletes.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Police stated they expected to release the findings of a detailed investigation within a few days.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Steeplechase",
+       "definition": "An athletics track event in which runners clear hurdles and water jumps."
+      },
+      {
+       "term": "World Athletics",
+       "definition": "The international governing body for the sport of athletics."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.1",
+        "text": "Her death follows a series of killings of female athletes in East Africa in recent years, including the deaths of Agnes Tirop and Rebecca Cheptegei.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "Police stated that the main suspect was her husband, Getahun Eshetu, who was later found dead alongside a note admitting responsibility.",
+        "why": [
+         "partial",
+         "The claim omits the word 'reportedly' concerning the suicide note, altering the certainty."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "Accounts regarding the husband's athletic background differed, with her coach dismissing reports that he had any involvement in the sport.",
+        "why": [
+         "partial",
+         "The evidence identifies Wakjira as dismissing the reports, not necessarily her coach."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+       "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+       "kind": "reporting",
+       "published": "2026-12-08T16:42:33+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
+       "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+       "excerpt": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case. Firehiwot, a 20-year-old steeplechaser, was found at her house in the capital, Addis Ababa, on Sunday. …",
+       "kind": "reporting",
+       "published": "2026-12-08T12:40:52+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 9,
+  "items": 407,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
