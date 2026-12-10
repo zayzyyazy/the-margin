@@ -1,0 +1,806 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T20:38:31.619905+00:00",
+ "candidates": 166,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "eba1dbcb43bf",
+   "title": "The Structure of Technological Search",
+   "link": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-10T13:01:59+00:00",
+   "bucket": "economy",
+   "excerpt": "In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a search problem, a problem that’s efficiently solved by gathering information to narrow down the space of possible options.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 3708,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.794,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "fe4c6593753e",
+   "title": "How to Future-Proof Careers in the Age of AI",
+   "link": "https://spectrum.ieee.org/future-proof-careers-ai",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Alexander Brem"
+   ],
+   "published": "2026-12-09T19:00:02+00:00",
+   "bucket": "ai",
+   "excerpt": "Preuniversity students are watching the rise of artificial intelligence and are wondering: What can I study in college that is future-proof? The premise that AI will substantially reconfigure labor markets is well established. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.772,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "b808999f13f7",
+   "title": "How to find your way through a cancer diagnosis",
+   "link": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
+   "source": "Psyche",
+   "authors": [
+    "Jane Clark"
+   ],
+   "published": "2026-12-10T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.5,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "73b2870689ed",
+   "title": "Grounded by a router: One Friday afternoon change stopped American aviation",
+   "link": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
+   "source": "Hackaday",
+   "authors": [
+    "Mike Kershaw"
+   ],
+   "published": "2026-12-10T15:00:10+00:00",
+   "bucket": "discovery",
+   "excerpt": "At about 3:30 in the afternoon Eastern time on Friday, November 13, the network that ties together American air traffic control started to come apart. Radar feeds and communications channels …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 3845,
+   "access": "free",
+   "lang": "en",
+   "score": 4.1,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "8e73812256a7",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-09T23:56:27+00:00",
+   "bucket": "ai",
+   "excerpt": "datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Agent. In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.723,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "b381206273eb",
+   "title": "Three Experiences I Didn’t Learn Anything From",
+   "link": "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-09T22:01:26+00:00",
+   "bucket": "mind",
+   "excerpt": "I’m trying the Inkhaven challenge, where I have to write a post a day until December 11. Expect a commensurate decrease in length and rigor. 1: Travel I know this is supposed to broaden your horizons. Reveal the rich tapestry of humankind. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1535,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.043,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "b5c491ec201d",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "authors": [
+    "BrianKrebs"
+   ],
+   "published": "2026-12-09T00:42:14+00:00",
+   "bucket": "ai",
+   "excerpt": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 608,
+   "access": "free",
+   "lang": "en",
+   "score": 4.215,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "f396ab0974",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "eisenkot",
+     "knesset",
+     "netanyahu",
+     "israeli"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "published": "2026-12-10T20:28:53+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1078,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Israel: Knesset votes on new Eisenkot coalition government",
+      "link": "https://www.dw.com/en/israel-knesset-votes-on-new-eisenkot-coalition-government/a-80193422?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-10T18:08:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 540,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+      "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+      "published": "2026-12-10T16:52:20+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 452,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "tagesschau",
+      "title": "tagesschau 20:00 Uhr",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699240.html",
+      "kind": "reporting",
+      "published": "2026-12-10T19:18:56+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-10T17:09:07+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "tagesschau",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699240.html",
+      "error": "only 16 words readable"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+      "error": "only 46 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Gadi Eisenkot sworn in as Israeli prime minister",
+     "parts": {
+      "happened": [
+       {
+        "text": "Gadi Eisenkot has taken office as Israel's prime minister after winning a confidence vote in the Knesset.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "On Thursday the former military chief secured 58 votes in favour against 50 opponents, while 11 lawmakers abstained.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Eisenkot fell short of an absolute majority of 61 but succeeded because more parliamentarians voted yes than no.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Benjamin Netanyahu, who served as Israel's prime minister for 19 of the last 30 years, was ousted from power by the new coalition.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Gadi Eisenkot is a 66-year-old former head of the Israel Defense Forces who leads the centre-right Yashar party and entered politics four years ago.",
+        "kind": "fact",
+        "cites": [
+         "S1",
+         "S2"
+        ]
+       },
+       {
+        "text": "The new prime minister has assembled an unwieldy minority coalition ranging from right-wing settlers to the centre-left and ultra-orthodox factions.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "United States President Donald Trump stated that he expects Israel's new leader to do a great job and be excellent.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Al Jazeera reported that analysts have predicted Eisenkot's leadership will not result in a major shift in United States-Israel relations.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Activists and analysts have also warned that the coming weeks could bring greater violence against Palestinians in the occupied West Bank and on Israeli streets.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains to be seen whether the fragile minority coalition can survive or if it will suffer the same fate as previous short-lived administrations.",
+        "kind": "interp",
+        "cites": []
+       },
+       {
+        "text": "The attorney general has not yet responded to judges' urging to settle or drop some corruption charges against Benjamin Netanyahu.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral national legislature of Israel."
+      },
+      {
+       "term": "Israel Defense Forces",
+       "definition": "The military forces of the State of Israel."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 10,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "Gadi Eisenkot is not the prime minister of Israel; this is a counter-factual statement.",
+        "The text refers to the Yashar party, which does not exist in the context of Israeli politics."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+       "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+       "excerpt": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule. …",
+       "kind": "reporting",
+       "published": "2026-12-10T20:28:53+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+       "excerpt": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
+       "kind": "reporting",
+       "published": "2026-12-10T17:09:07+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "32bc220e13",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "trump",
+     "china",
+     "china-us",
+     "american"
+    ],
+    "sources": [
+     {
+      "outlet": "tagesschau",
+      "title": "Trump will Zollpause mit China verlängern - weitere Gespräche geplant",
+      "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html",
+      "published": "2026-12-10T18:37:29+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 310,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Trump says US will extend trade truce with China",
+      "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+      "published": "2026-12-10T16:39:21+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 479,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+      "link": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+      "published": "2026-12-10T01:08:08+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 392,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Donald Trump and Xi Jinping to Discuss Trade Truce at G20",
+     "parts": {
+      "happened": [
+       {
+        "text": "US President Donald Trump stated that the United States will extend a trade agreement with China that was scheduled to expire on January 10.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Yufang Rong stated that her husband, American seismologist Youlin Chen, was put on a secret trial in China on October 20.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The United States and China are the world's two largest economies, and their relationship has experienced rising trade tensions over export restrictions and industrial overproduction.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The trade truce between Washington and Beijing was initially reached in Busan, South Korea, last year.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Youlin Chen was detained in November 2024 and has been declared a wrongful detainee by the United States.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Donald Trump stated that China is going to purchase a significant quantity of soybeans and other goods under the extended agreement.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Global Reach chief strategy officer Eric Lebson warned that Beijing is steering bilateral relations in a bad direction.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Yufang Rong expressed confidence that her husband will return home through a political solution rather than through the court system.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Donald Trump did not provide any specific details regarding how long the trade truce will be extended.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The exact timing for when a verdict in Youlin Chen's trial will be announced remains unknown.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "G20",
+       "definition": "An international forum for the governments and central bank governors from major industrialised and emerging economies."
+      },
+      {
+       "term": "Seismologist",
+       "definition": "A scientist who studies earthquakes and the propagation of seismic waves through the Earth."
+      },
+      {
+       "term": "Tariff",
+       "definition": "A tax or duty imposed by a government on imported goods and services from other countries."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "Trump and Chinese President Xi Jinping are scheduled to meet at the Group of 20 summit in Florida to discuss the trade truce and other matters.",
+        "why": [
+         "number(s) not in evidence: 20"
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump says US will extend trade truce with China",
+       "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss",
+       "excerpt": "Key China-US trade agreement was set to expire January 10.",
+       "kind": "reporting",
+       "published": "2026-12-10T16:39:21+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+       "link": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+       "excerpt": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. …",
+       "kind": "reporting",
+       "published": "2026-12-10T01:08:08+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "5aeae41aee",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "russia",
+     "ukraine",
+     "putin",
+     "european"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+      "link": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+      "published": "2026-12-10T15:37:31+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 912,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T13:44:50+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1135,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
+      "link": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-10T05:46:00+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 945,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-10T10:26:20+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-09T19:25:51+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-09T09:31:05+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Putin vows to press ahead with Ukraine war and strengthen Kaliningrad",
+     "parts": {
+      "happened": [
+       {
+        "text": "Vladimir Putin used his annual televised press conference and phone-in to vow that Russia would press ahead with the war in Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Russian leader also stated that the conquest of the eastern Donbas region was inevitable.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "In addition, Vladimir Putin promised to bolster the military defences of Kaliningrad, the Russian Baltic exclave.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "During the broadcast, the Russian president issued a thinly veiled nuclear threat by mentioning the size of the country's nuclear arsenal.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Vladimir Putin ordered Russia's full-scale invasion of Ukraine nearly five years ago, in February 2022.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The annual event combining Putin's press conference and phone-in has evolved into a staple of the Kremlin's political calendar.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Kaliningrad is a Russian exclave positioned near Poland and Lithuania that once served as Russia's window to Europe.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Vladimir Putin stated that the conflict in Ukraine would end within a few months if western sponsors stopped supporting Kyiv.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "According to DW's analysis, these security anxieties and rumors of blockades are shifting the mood among local residents.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Independent estimates challenge official assertions regarding the exact proportion of territory held by Russian forces in eastern Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "It remains unclear when the war will finally conclude, with military analysts and officials offering differing expectations on timing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The exact total of casualties from the Kaliningrad region remains difficult to verify precisely due to reporting delays in military registries.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Kaliningrad",
+       "definition": "A Russian exclave situated on the Baltic Sea, geographically separated from the rest of Russia and bordered by Poland and Lithuania."
+      },
+      {
+       "term": "North Atlantic Treaty Organization",
+       "definition": "An intergovernmental military alliance consisting of European and North American countries."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.1",
+        "text": "The analysis notes that Kaliningrad has become increasingly isolated and that regional security concerns have grown following border restrictions and incidents such as false air raid alarms.",
+        "why": [
+         "partial",
+         "Evidence confirms isolation but does not mention air raid alarms or specific regional security restrictions."
+        ]
+       }
+      ],
+      "checked": 13,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+       "link": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+       "excerpt": "President claims Russia is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad, using his annual televised press conference to reaffirm his territorial ambitions. …",
+       "kind": "reporting",
+       "published": "2026-12-10T15:37:31+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+       "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+       "kind": "reporting",
+       "published": "2026-12-10T13:44:50+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 11,
+  "items": 398,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped espriella, abelardo, colombia: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
