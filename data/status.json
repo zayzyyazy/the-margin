@@ -1,27 +1,7 @@
 {
  "feeds": {
-  "checked_at": "2026-12-11T21:44:59.206970+00:00",
+  "checked_at": "2026-12-12T20:28:40.986715+00:00",
   "reports": [
-   {
-    "name": "Bruegel",
-    "feed": "https://www.bruegel.org/rss.xml",
-    "bucket": "economy",
-    "ok": false,
-    "status": 403,
-    "items": 0,
-    "newest": null,
-    "error": "HTTP 403"
-   },
-   {
-    "name": "Import AI",
-    "feed": "https://importai.substack.com/feed",
-    "bucket": "ai",
-    "ok": false,
-    "status": 403,
-    "items": 0,
-    "newest": null,
-    "error": "HTTP 403"
-   },
    {
     "name": "AWS Machine Learning Blog",
     "feed": "https://aws.amazon.com/blogs/machine-learning/feed/",
@@ -49,7 +29,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-11-15T12:10:37+00:00",
+    "newest": "2026-12-12T12:21:28+00:00",
     "error": null
    },
    {
@@ -69,7 +49,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-11T21:21:37+00:00",
+    "newest": "2026-12-12T12:11:14+00:00",
     "error": null
    },
    {
@@ -89,7 +69,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-11T01:31:38+00:00",
+    "newest": "2026-12-11T23:16:06+00:00",
     "error": null
    },
    {
@@ -113,6 +93,16 @@
     "error": null
    },
    {
+    "name": "Bruegel",
+    "feed": "https://www.bruegel.org/rss.xml",
+    "bucket": "economy",
+    "ok": true,
+    "status": 200,
+    "items": 10,
+    "newest": "2026-08-19T09:43:45+00:00",
+    "error": null
+   },
+   {
     "name": "Chip Huyen",
     "feed": "https://huyenchip.com/feed.xml",
     "bucket": "ai",
@@ -129,7 +119,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-10T13:01:59+00:00",
+    "newest": "2026-12-12T13:02:22+00:00",
     "error": null
    },
    {
@@ -149,7 +139,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-11T14:32:20+00:00",
+    "newest": "2026-12-11T22:41:53+00:00",
     "error": null
    },
    {
@@ -169,7 +159,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-11T18:46:13+00:00",
+    "newest": "2026-12-11T23:19:29+00:00",
     "error": null
    },
    {
@@ -219,7 +209,7 @@
     "ok": true,
     "status": 200,
     "items": 7,
-    "newest": "2026-12-11T21:00:12+00:00",
+    "newest": "2026-12-12T18:00:32+00:00",
     "error": null
    },
    {
@@ -229,7 +219,7 @@
     "ok": true,
     "status": 200,
     "items": 25,
-    "newest": "2026-12-11T18:05:57+00:00",
+    "newest": "2026-12-12T01:06:26+00:00",
     "error": null
    },
    {
@@ -260,6 +250,16 @@
     "status": 200,
     "items": 30,
     "newest": "2026-12-11T19:00:01+00:00",
+    "error": null
+   },
+   {
+    "name": "Import AI",
+    "feed": "https://importai.substack.com/feed",
+    "bucket": "ai",
+    "ok": true,
+    "status": 200,
+    "items": 20,
+    "newest": "2026-12-07T14:02:45+00:00",
     "error": null
    },
    {
@@ -299,7 +299,7 @@
     "ok": true,
     "status": 301,
     "items": 20,
-    "newest": "2026-12-10T21:51:50+00:00",
+    "newest": "2026-12-12T04:30:34+00:00",
     "error": null
    },
    {
@@ -339,7 +339,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-10T21:06:08+00:00",
+    "newest": "2026-12-12T01:22:35+00:00",
     "error": null
    },
    {
@@ -349,7 +349,7 @@
     "ok": true,
     "status": 200,
     "items": 15,
-    "newest": "2026-12-11T18:24:05+00:00",
+    "newest": "2026-12-12T16:10:00+00:00",
     "error": null
    },
    {
@@ -369,7 +369,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-11T21:00:00+00:00",
+    "newest": "2026-12-12T15:00:00+00:00",
     "error": null
    },
    {
@@ -379,7 +379,7 @@
     "ok": true,
     "status": 301,
     "items": 10,
-    "newest": "2026-12-11T17:50:46+00:00",
+    "newest": "2026-12-12T10:00:00+00:00",
     "error": null
    },
    {
@@ -459,7 +459,7 @@
     "ok": true,
     "status": 200,
     "items": 50,
-    "newest": "2026-12-11T20:43:00+00:00",
+    "newest": "2026-12-12T12:00:00+00:00",
     "error": null
    },
    {
@@ -469,7 +469,7 @@
     "ok": true,
     "status": 200,
     "items": 30,
-    "newest": "2026-12-11T08:30:19+00:00",
+    "newest": "2026-12-11T23:52:35+00:00",
     "error": null
    },
    {
@@ -509,7 +509,7 @@
     "ok": true,
     "status": 200,
     "items": 50,
-    "newest": "2026-12-11T00:00:00+00:00",
+    "newest": "2026-12-12T00:00:00+00:00",
     "error": null
    },
    {
@@ -518,25 +518,25 @@
     "bucket": "economy",
     "ok": true,
     "status": 200,
-    "items": 78,
-    "newest": "2026-12-11T21:36:23+00:00",
+    "items": 79,
+    "newest": "2026-12-12T20:09:55+00:00",
     "error": null
    }
   ]
  },
  "last_attempt": {
-  "at": "2026-12-11T21:44:59.206970+00:00",
-  "edition_date": "2026-12-11",
+  "at": "2026-12-12T20:28:40.986715+00:00",
+  "edition_date": "2026-12-12",
   "sources_active": 52,
-  "sources_ok": 50,
-  "items_fetched": 2191,
+  "sources_ok": 52,
+  "items_fetched": 2222,
   "candidates": 170,
   "result": "ok",
   "reason": null
  },
  "last_success": {
-  "at": "2026-12-11T21:44:59.206970+00:00",
-  "edition_date": "2026-12-11",
+  "at": "2026-12-12T20:28:40.986715+00:00",
+  "edition_date": "2026-12-12",
   "articles": 7
  }
 }

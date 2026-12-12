@@ -1,0 +1,983 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T20:28:40.986715+00:00",
+ "candidates": 170,
+ "sources_active": 52,
+ "sources_ok": 52,
+ "sources_failed": [],
+ "items": [
+  {
+   "id": "061bdd9cb16b",
+   "title": "How US and Chinese LLMs Build on Each Other",
+   "link": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "source": "Ahead of AI",
+   "authors": [
+    "Sebastian Raschka, PhD"
+   ],
+   "published": "2026-12-12T12:21:28+00:00",
+   "bucket": "ai",
+   "excerpt": "In a short Note on Substack, I recently wrote that US open-weight models wouldn’t be this good without Chinese open-weight models and vice versa. And proprietary models wouldn’t be this good (and cheap) without open-weight models. In this article, I wanted to follow up on this post and analyze the contributions from each side in a bit more detail, one component at a time. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 784,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 6.023,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "03764490064e",
+   "title": "Reading List 12/12/26",
+   "link": "https://www.construction-physics.com/p/reading-list-121226",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-12T13:02:22+00:00",
+   "bucket": "economy",
+   "excerpt": "Single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 576,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.355,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b414022b5a68",
+   "title": "The ride of his life",
+   "link": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
+   "source": "Psyche",
+   "authors": [
+    "M M Owen"
+   ],
+   "published": "2026-12-11T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out - by M M Owen …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.761,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "6e4c21863b0a",
+   "title": "Humans Have Rights. Machines Do Not",
+   "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Allison Stanger"
+   ],
+   "published": "2026-12-11T13:06:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "This story was originally published by Tech Policy Press. Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.612,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "e74ae65ec9ac",
+   "title": "Why dim software factories are the way forward",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Tariq Shaukat"
+   ],
+   "published": "2026-12-11T18:23:07+00:00",
+   "bucket": "ai",
+   "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 930,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.166,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "46596a19db60",
+   "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+   "link": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
+   "source": "The Conversation · Global",
+   "authors": [
+    "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst"
+   ],
+   "published": "2026-12-11T11:42:52+00:00",
+   "bucket": "mind",
+   "excerpt": "“Our shared humanity is what binds us, and we must defend that humanity with a commitment to uphold human rights, to promote equality, and to protect the rule of law with vigilance and action.” Those were the words of South African jurist Navanethem “Navi” Pillay during her speech at the Nobel Peace Prize ceremony in Oslo, Norway, on Dec. 10. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1282,
+   "access": "free",
+   "lang": "en",
+   "score": 3.709,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "930ef5c23465",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-11T23:52:35+00:00",
+   "bucket": "ai",
+   "excerpt": "The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.123,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "f59ffc9c55",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "wever",
+     "bart",
+     "philippe",
+     "belgium"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T19:03:04+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 745,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+      "link": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+      "published": "2026-12-12T18:38:29+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 450,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+      "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-12T16:41:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 274,
+      "id": "S3"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+      "link": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+      "published": "2026-12-12T15:33:55+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 304,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Belgium's Prime Minister Bart De Wever resigns",
+     "parts": {
+      "happened": [
+       {
+        "text": "Belgium's Prime Minister Bart De Wever has resigned after his government repeatedly failed to agree a deal on the country's budget.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "King Philippe accepted the resignation and asked the government to continue handling day-to-day affairs in a caretaker capacity.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "De Wever described the political crisis as serious and stated that his disappointment over the failed negotiations was particularly profound.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Disputes arose because a socialist coalition member refused to endorse cuts, wanting to raise taxes on the rich instead.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The push to slash spending sparked a string of protests and national strikes across Belgium that disrupted public transport and caused flight cancellations.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "De Wever warned that failing to address the funding emergency risks causing lasting damage to politics and the country's financial situation.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "He also warned that a failure to pursue a thorough recovery of public finances risks losing the freedom to make independent political choices.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains to be seen whether efforts will be made to form a new coalition or if Belgium will face fresh parliamentary elections.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Political reactions varied, with some parties calling for compromise while others demanded snap elections.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Caretaker government",
+       "definition": "A temporary administration that manages routine daily affairs while a permanent government is formed."
+      },
+      {
+       "term": "Austerity budget",
+       "definition": "Government financial plans focused on reducing public spending and cutting deficits."
+      },
+      {
+       "term": "Coalition government",
+       "definition": "An administration formed by an alliance of multiple political parties."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Bart De Wever led a five-party coalition government that had been locked in months of negotiations over an austerity budget to find 10 billion euros in savings.",
+        "why": [
+         "number(s) not in evidence: 10"
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+       "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business.",
+       "kind": "reporting",
+       "published": "2026-12-12T16:41:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.5,
+     "region": "mena",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "9b48e875bb",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "israeli",
+     "eisenkot",
+     "gaza",
+     "israel"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+      "published": "2026-12-12T19:16:45+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1155,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "published": "2026-12-12T16:35:24+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 441,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T12:44:39+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 589,
+      "id": "S3"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html",
+      "published": "2026-12-12T07:30:06+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 500,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+      "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-12T18:28:55+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-12T14:58:44+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+      "kind": "reporting",
+      "published": "2026-12-12T11:50:21+00:00"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
+      "link": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html",
+      "kind": "reporting",
+      "published": "2026-12-11T16:43:06+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israel's New Leadership and Continuing Conflict in Gaza",
+     "parts": {
+      "happened": [
+       {
+        "text": "Israeli airstrikes in Gaza killed at least 15 people over two days, including a couple whose unborn baby was successfully delivered via emergency caesarean section after the mother sustained fatal injuries.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The new Israeli Prime Minister Gadi Eisenkot announced the appointment of Ron Prosor as the country's ambassador to the United States.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "US President Donald Trump called to congratulate Eisenkot on taking office and invited him to the White House for a meeting.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Gadi Eisenkot took office as Israel's prime minister, ending Benjamin Netanyahu's latest tenure.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The conflict in Gaza was triggered by the Hamas-led attack on Israel on October 7, 2023.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Former US Middle East negotiator Aaron David Miller stated that Eisenkot could ease restrictions to allow more humanitarian aid into Gaza.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Prime Minister Eisenkot pledged to destroy Hamas as a military and governing power.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Incoming Senate Democratic leader Chuck Schumer suggested the change in Israeli leadership offers an opportunity to reset relations with the United States.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Sources state it remains unconfirmed when Ron Prosor will formally start his duties in Washington.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It remains open whether Donald Trump will proceed with cutting annual US defense support for Israel.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Caesarean section",
+       "definition": "A surgical procedure used to deliver a baby through incisions in the mother's abdomen and uterus."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.2",
+        "text": "Ron Prosor previously served as Israel's ambassador to Germany and permanent representative to the United Nations.",
+        "why": [
+         "partial",
+         "The evidence confirms Prosor was ambassador to Germany, but omits the UN role."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+       "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+       "excerpt": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. …",
+       "kind": "reporting",
+       "published": "2026-12-12T11:50:21+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+       "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+       "excerpt": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
+       "kind": "reporting",
+       "published": "2026-12-12T19:16:45+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "22e7a433bf",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "ukraine",
+     "trump",
+     "putin",
+     "kyiv"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T06:02:14+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 675,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+      "published": "2026-12-11T21:31:20+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 503,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+      "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-11T21:22:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1119,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "tagesschau",
+      "title": "Putin soll laut Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt haben",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700284.html",
+      "kind": "reporting",
+      "published": "2026-12-12T19:34:51+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-11T16:43:48+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "tagesschau",
+      "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700284.html",
+      "error": "only 28 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ukraine and Russia signal support for holiday ceasefires",
+     "parts": {
+      "happened": [
+       {
+        "text": "Both Ukraine and Russia have signalled their support for proposed ceasefires over the Christmas and New Year period following phone calls with US President Donald Trump.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Donald Trump stated that Russia's President Vladimir Putin agreed to pause fighting from 31 December to 2 January and from 6 to 8 January, with a possible additional halt from 24 to 26 December under discussion.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Volodymyr Zelenskyy, Ukraine's president, stated that Ukraine supported the American proposal, though details remained to be worked out by negotiating teams.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "In addition to the holiday truces, the leaders agreed on a prisoner exchange involving 3,404 individuals split evenly between the two countries.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The announcement of holiday ceasefires follows a localized temporary truce in late October for the Russian-occupied city of Oleshky.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The recent diplomatic developments occurred alongside severe attacks, including Russian strikes in Zaporizhzhia and a car bombing in Kyiv that killed four people, among them senior military figures.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Volodymyr Zelenskyy described the planned swap as the largest prisoner exchange of the war and expressed hope that the ceasefires could provide an opportunity to negotiate a lasting peace.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Donald Trump stated that the overarching goal of these agreements is to bring prisoners home and end what he termed a bloodstained war as quickly as possible.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Volodymyr Zelenskyy expressed hope that the planned truces will prevent a return to active hostilities and serve as a moment to stop the war.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "While Donald Trump asserted that Vladimir Putin agreed to the dates, Volodymyr Zelenskyy stopped short of confirming that the ceasefires were definitively agreed upon.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Discussions regarding an additional ceasefire period from 24 to 26 December remain under consideration by both sides.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It remains to be seen how all operational aspects and details of the proposals will be finalised by the respective teams.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ceasefire",
+       "definition": "A temporary stoppage of a war in which each side agrees with the other to suspend aggressive actions."
+      },
+      {
+       "term": "Orthodox Christmas",
+       "definition": "The celebration of the birth of Jesus Christ observed according to the Julian calendar used by several Eastern Orthodox churches."
+      },
+      {
+       "term": "Prisoner exchange",
+       "definition": "A deal between opposing parties in a conflict to release prisoners of war."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Russia launched its full-scale invasion of Ukraine in February 2022, leading to a protracted conflict across a vast frontline.",
+        "why": [
+         "partial",
+         "The evidence does not explicitly state that the invasion caused a protracted conflict."
+        ]
+       }
+      ],
+      "checked": 13,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+       "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Donald Trump had earlier said that Vladimir Putin had agreed to two end-of-year ceasefires. It comes after Ukraine blamed Russia for a car bomb in Kyiv that killed a commander and other military personnel.",
+       "kind": "reporting",
+       "published": "2026-12-11T21:22:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "tagesschau",
+       "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+       "link": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+       "excerpt": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
+       "kind": "reporting",
+       "published": "2026-12-11T21:31:20+00:00",
+       "lang": "de"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "863a4437cd",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "punch",
+     "japan",
+     "tokyo"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Japan: Fans of Punch gather at zoo to mourn his death",
+      "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-12T15:49:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 390,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+      "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+      "published": "2026-12-11T10:32:12+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 517,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-12T16:10:54+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+      "error": "only 55 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Mourners Gather in Japan Following Death of Punch the Monkey",
+     "parts": {
+      "happened": [
+       {
+        "text": "Punch, a young Japanese macaque who became an international internet sensation, died at a veterinary facility at Ichikawa city zoo on Friday at just 16 months old.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Fans gathered at the Japanese zoo near Tokyo on Saturday to mourn the sudden death of the young monkey.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Ichikawa Mayor Koh Tanaka announced that he is planning a memorial service to honour Punch at a later date.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [],
+      "matters": [
+       {
+        "text": "The news of Punch's death prompted widespread grief in Japan and beyond, with visitors expressing heartbreak over the sudden loss.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Takashi Yasunaga, head of the Ichikawa Zoo, stated that zookeepers who raised Punch were extremely heartbroken and deeply affected by his death.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Ichikawa Mayor Koh Tanaka stated on Friday that the cause of Punch's death was still being investigated after he became noticeably weak and lost his appetite.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Japanese macaque",
+       "definition": "A species of native primate originating in Japan, often called the snow monkey."
+      },
+      {
+       "term": "Balantidiasis",
+       "definition": "An intestinal infection caused by a parasitic protozoan."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.1",
+        "text": "His mother abandoned him shortly after his birth in July 2025, with experts speculating she suffered from exhaustion after giving birth during a heatwave.",
+        "why": [
+         "number(s) not in evidence: 2025"
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "Zookeepers gave him an orangutan plushie from IKEA to comfort him and help him learn how to cling, and videos of his attempts to socialise turned him into a global internet darling.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Punch was a Japanese macaque born at the Ichikawa City Zoological and Botanical Gardens, an institution located near Tokyo.",
+        "why": [
+         "partial",
+         "The evidence confirms the zoo location, but does not explicitly state Punch was born there."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "Examinations indicated balantidiasis, an infection of the intestine, but the zoo is still reviewing the exact cause of death.",
+        "why": [
+         "partial",
+         "The provided evidence does not mention balantidiasis for this claim."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
+       "excerpt": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
+       "kind": "reporting",
+       "published": "2026-12-12T16:10:54+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Japan: Fans of Punch gather at zoo to mourn his death",
+       "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Hundreds gathered to pay tribute to the young macaque, who touched many around the world with his inseparable orangutan plushie. The news of his death prompted widespread grief in Japan and beyond.",
+       "kind": "reporting",
+       "published": "2026-12-12T15:49:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 12,
+  "items": 398,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
