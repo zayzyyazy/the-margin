@@ -1,0 +1,937 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T19:45:11.277756+00:00",
+ "candidates": 163,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "5259b483950e",
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-12T23:54:53+00:00",
+   "bucket": "ai",
+   "excerpt": "This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.123,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "ee06cbf32458",
+   "title": "Greg Ip: “Recession Risk Is Rising. Here’s When to Worry”",
+   "link": "https://econbrowser.com/archives/2026/12/greg-ip-recession-risk-is-rising-heres-when-to-worry",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-12T22:40:53+00:00",
+   "bucket": "economy",
+   "excerpt": "From today’s WSJ: Nonetheless, the risk of a recession is rising for one key reason: Inflation is a problem, and the Federal Reserve is prepared to keep raising interest rates until it isn’t. Recessions are notoriously hard to predict. The random probability in any given 12-month stretch is about 15%. In a Wall Street Journal …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 804,
+   "access": "free",
+   "lang": "en",
+   "score": 3.988,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "780f229ad631",
+   "title": "Questionable Metaphors",
+   "link": "https://www.astralcodexten.com/p/questionable-metaphors",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-11T23:16:06+00:00",
+   "bucket": "mind",
+   "excerpt": "I’m trying the Inkhaven challenge, where I have to write a post a day until December 11. Expect a commensurate decrease in length and rigor. “You can’t put the genie back in the bottle” Of course you can. You can wish “Genie, I wish you would go back in the bottle”. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1155,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 3.329,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "f7727ef08e21",
+   "title": "Making Room for Possibility: Inside Hudson Montessori’s School Maker Faire",
+   "link": "https://makezine.com/article/maker-news/making-room-for-possibility-inside-hudson-montessoris-school-maker-faire/",
+   "source": "Make",
+   "authors": [
+    "Jennifer Blakeslee"
+   ],
+   "published": "2026-12-12T01:22:35+00:00",
+   "bucket": "discovery",
+   "excerpt": "At Hudson Montessori School in Jersey City, New Jersey, making has become more than an occasional classroom activity. It has grown into a culture of experimentation, collaboration, and creative problem-solving, one that culminates each year in a School Maker Faire, the next of which will be held n January 25, 2027. STEAM Curriculum Coordinator Michelle …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.503,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "a528320d8c9c",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-12T04:30:34+00:00",
+   "bucket": "ai",
+   "excerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 9121,
+   "access": "free",
+   "lang": "en",
+   "score": 3.796,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "93e54b0d77b0",
+   "title": "Questions that are increasingly asked",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Tyler Cowen"
+   ],
+   "published": "2026-12-13T13:09:34+00:00",
+   "bucket": "economy",
+   "excerpt": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans. I have not seen …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.139,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "04eee6bcdf48",
+   "title": "Looking for ideas: How can an academic department navigate AI in research?",
+   "link": "https://crookedtimber.org/2026/12/11/looking-for-ideas-how-can-an-academic-department-navigate-ai-in-research/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Eszter Hargittai"
+   ],
+   "published": "2026-12-11T10:59:26+00:00",
+   "bucket": "ai",
+   "excerpt": "A few colleagues and I started an AI Working Group for our department (Communication and Media Research, University of Zurich). I’d like to hear from people who are a part of something similar (or who aren’t but have given these issues thought). Our goal is to foster and encourage informed, critical, and responsible engagement with …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.653,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4.5,
+     "region": "mena",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "194b60587a",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "gaza",
+     "israeli",
+     "israel",
+     "eisenkot"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+      "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+      "published": "2026-12-13T16:39:22+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 508,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
+      "link": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-13T15:57:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 260,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+      "link": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+      "published": "2026-12-13T00:47:44+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 391,
+      "id": "S3"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "published": "2026-12-12T16:35:24+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 441,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-13T16:07:42+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+      "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-13T15:35:31+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-13T14:41:10+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+      "link": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-12T20:46:00+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-12T12:44:39+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+      "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+      "kind": "reporting",
+      "published": "2026-12-12T11:50:21+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israel forms new government under Prime Minister Gadi Eisenkot",
+     "parts": {
+      "happened": [
+       {
+        "text": "Clashes broke out during protests in Tel Aviv involving supporters and opponents of the new government, resulting in 16 arrests and four injured police officers.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Doctors in Gaza delivered a baby via emergency caesarean section after an Israeli airstrike killed the child's parents.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Benjamin Netanyahu served as Israel's longest-serving prime minister before being ousted after a coalition led by Gadi Eisenkot won a confidence vote in the Knesset.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The ongoing conflict was triggered by the October 7, 2023, attacks led by Hamas, which killed about 1,200 people.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Foreign Minister Yair Lapid stated that Israel would put an end to attacks by violent settlers and implement administrative detention and harsher measures.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Lapid announced that Israel plans to re-engage diplomatically by returning an ambassador to Madrid and reopening its embassy in Dublin.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Foreign Minister Yair Lapid asserted that a Palestinian state would not be established in the coming years due to security infeasibility and a lack of domestic majority.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral national legislature of Israel."
+      },
+      {
+       "term": "Administrative detention",
+       "definition": "A procedure that permits authorities to hold detainees without charge or trial."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.0",
+        "text": "It remains to be seen whether the newly announced state commission of inquiry will bring former Prime Minister Benjamin Netanyahu and Prime Minister Gadi Eisenkot under direct scrutiny.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "happened.0",
+        "text": "Israeli Prime Minister Gadi Eisenkot announced that his new government will launch a state commission of inquiry into the security failures that preceded the October 7, 2023, Hamas attacks.",
+        "why": [
+         "partial",
+         "Eisenkot plans to seek approval for the inquiry; the claim states it as an accomplished fact."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+       "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+       "excerpt": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources. …",
+       "kind": "reporting",
+       "published": "2026-12-12T11:50:21+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+       "link": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+       "excerpt": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
+       "kind": "reporting",
+       "published": "2026-12-13T16:07:42+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "5e7b144f2b",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "india",
+     "canada",
+     "carney",
+     "modi"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-13T03:36:30+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 412,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "India, Canada end trade talks to cut tariffs, Carney says",
+      "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-12T22:24:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 2041,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "India and Canada strike landmark trade deal after years of tensions",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-13T16:55:58+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+      "error": "only 48 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Canada and India conclude trade negotiations to cut tariffs",
+     "parts": {
+      "happened": [
+       {
+        "text": "Canada and India concluded negotiations on an agreement to cut or eliminate tariffs on almost all goods traded between the countries.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Indian Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney announced the conclusion of the talks during a joint news conference.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The two leaders also announced the creation of a joint security task force and agreements to exchange classified information.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Relations between Canada and India were strained following allegations that Indian government agents were linked to the 2023 targeted killing of a Sikh separatist leader on Canadian soil.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Trade talks between Ottawa and Delhi froze after the incident, and diplomacy chilled for several years.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "As Canada's relationship with the United States deteriorated, Canadian Prime Minister Mark Carney turned toward building alliances with other powers.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "According to Canadian Prime Minister Mark Carney, tariffs would be reduced or eliminated on ninety-five per cent of the goods and services traded between the two countries.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Indian Prime Minister Narendra Modi stated that the agreement would help the nations reach a goal of achieving seventy billion Canadian dollars in trade by 2030.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Although the negotiations have concluded, the deal known as the Comprehensive Economic Partnership Agreement has yet to be finalised and signed.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Comprehensive Economic Partnership Agreement",
+       "definition": "A comprehensive free trade pact between two nations aimed at lowering or eliminating tariffs on goods and services."
+      },
+      {
+       "term": "Tariffs",
+       "definition": "Taxes imposed by a government on imported goods and services from other countries."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.2",
+        "text": "Canadian Prime Minister Mark Carney stated that the agreement will create opportunities for generations of Indians and Canadians and allow Canada to participate in India's transformation.",
+        "why": [
+         "partial",
+         "The evidence does not mention the claim about India's transformation; only the part about future opportunities."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+       "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+       "kind": "reporting",
+       "published": "2026-12-13T03:36:30+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "India, Canada end trade talks to cut tariffs, Carney says",
+       "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more.",
+       "kind": "reporting",
+       "published": "2026-12-12T22:24:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "0754001ebd",
+    "significance": 3,
+    "outlets": [
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "pen",
+     "marine",
+     "cannes",
+     "lisnard"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+      "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+      "published": "2026-12-13T18:21:36+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1111,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "France's hard left hails Greens' backing of Melenchon for president",
+      "link": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-13T11:59:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 345,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
+      "published": "2026-12-13T09:54:43+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 741,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+      "link": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-12T08:17:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "French mayor David Lisnard emerges as presidential challenger",
+     "parts": {
+      "happened": [
+       {
+        "text": "David Lisnard held his first major presidential election rally in Lyon, attended by 15,000 people.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "He has campaigned by promising to cut public spending, shrink the civil service and slash government regulations.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "His campaign has gained momentum through social media activity and artificial intelligence-generated videos.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "He left the traditional right-wing Les Républicains party to found his own political movement named Nouvelle Énergie.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The presidential election will determine the successor to Emmanuel Macron, who is constitutionally barred from running for a third consecutive term.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Supporters and analysts note that his rise introduces a new conservative alternative to Marine Le Pen's far-right National Rally.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Geoffroy Boulard stated that the campaign aims to reach the final round of the presidential election to challenge Le Pen.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Critics argue that his proposed cuts and introduction of private healthcare competition run contrary to France's tradition of state protection.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains to be seen whether his current popularity is a lasting political shift or merely a temporary flash in the pan.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Analysts question whether he can successfully expand his base beyond high-earning and higher-educated voters.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "David Lisnard is the conservative mayor of Cannes and head of the French mayors' association.",
+        "why": [
+         "partial",
+         "Evidence confirms he is mayor of Cannes, but omits he is head of the mayors' association."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+       "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+       "excerpt": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen. …",
+       "kind": "reporting",
+       "published": "2026-12-13T18:21:36+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "d1caf40a89",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "belgrade",
+     "serbia",
+     "barič",
+     "balkans"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-12T19:36:43+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 928,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+      "link": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-12T19:03:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 984,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-13T18:21:32+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+      "error": "only 54 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Deadly explosions rock Serbian explosives plant near Belgrade",
+     "parts": {
+      "happened": [
+       {
+        "text": "A series of massive explosions occurred at an explosives factory in Barič near Belgrade early on Saturday, resulting in at least 13 deaths and over 1,700 injuries.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Established in 1938, the affected facility Prva Iskra-Namenska Proizvodnja produces high explosives such as TNT, RDX and HMX, serving as a key supplier for ammunition manufacturers in Serbia.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The industrial complex was previously heavily damaged during the North Atlantic Treaty Organization bombing campaign against the then-Yugoslavia in 1999 and experienced another major production unit explosion in 2006.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The tragedy coincides with a political transition period in Serbia where the Student List won a landslide victory in October parliamentary elections but has yet to form a government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Serbia's caretaker Prime Minister Djuro Macut announced three days of national mourning following the incident.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Serbia's acting defence minister, Bratislav Gašić, stated that he has not ruled out sabotage at the factory.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The exact cause of the explosions has yet to be determined by officials and experts.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The full economic impact of the disaster on the broader defence sector remains unclear according to reports.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Gross Domestic Product",
+       "definition": "A standard monetary measure of the market value of all final goods and services produced in a country."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The country's Seismological Survey recorded more than ten detonations within a 15-minute time span, shattering windows, destroying homes and forcing the evacuation of most of the town's 6,000 residents.",
+        "why": [
+         "number(s) not in evidence: 6000"
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "Emergency services, police and volunteers responded by cordoning off the area, treating the injured in capital hospitals, and setting up makeshift shelters at the Belgrade fairgrounds.",
+        "why": [
+         "partial",
+         "The evidence does not mention makeshift shelters at the Belgrade fairgrounds."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "The disaster has dealt a severe blow to Serbia's growing domestic defence industry, prompting Krusik to temporarily suspend operations at its plant in Valjevo with employees placed on paid leave.",
+        "why": [
+         "partial",
+         "Evidence mentions Krusik's suspension but not as a direct consequence of the Prva Iskra explosion."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+       "link": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?",
+       "kind": "reporting",
+       "published": "2026-12-12T19:03:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 13,
+  "items": 396,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
