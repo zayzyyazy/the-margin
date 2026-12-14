@@ -1,0 +1,584 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T22:01:37.772366+00:00",
+ "candidates": 171,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "251f38bb8c67",
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+   "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "source": "Interconnects",
+   "authors": [
+    "Florian Brand"
+   ],
+   "published": "2026-12-14T13:46:03+00:00",
+   "bucket": "ai",
+   "excerpt": "155 days after I (Nathan) wrote my warning for coming regulatory attacks on the prospects of an open model economy, called 6 months to live for open models, we’re seeing the biggest wave of anti-open source AI regulation in the last few years. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1316,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.794,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "3ed87de94dcb",
+   "title": "When Flood Insurance Prices Reflect Risk, Who Stays Covered?",
+   "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/",
+   "source": "Liberty Street Economics",
+   "authors": [],
+   "published": "2026-12-14T12:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "Policymakers face a difficult challenge: aligning insurance premiums more closely with risk without reducing coverage, particularly for lower-income households. In late 2021 and early 2022, the Federal Emergency Management Agency (FEMA), which administers the National Flood Insurance Program (NFIP), began implementing a reform designed to align premiums more closely with flood risk. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 970,
+   "access": "free",
+   "lang": "en",
+   "score": 4.555,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "dc04d8060be5",
+   "title": "You can’t hack gold",
+   "link": "https://crookedtimber.org/2026/12/14/you-cant-hack-gold/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Hannah Forsyth"
+   ],
+   "published": "2026-12-14T02:47:13+00:00",
+   "bucket": "mind",
+   "excerpt": "This week, when Australia’s retail giants, the postal service and the attorney general’s office were all hacked, I admitted in a Teams meeting at work that I was thinking of popping up the street to get out some cash just in case. One of my truly excellent colleagues confessed that he’s a bit of a …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1707,
+   "access": "free",
+   "lang": "en",
+   "score": 4.089,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "62c70e2b78fe",
+   "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+   "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Claire L. Evans"
+   ],
+   "published": "2026-12-14T14:50:19+00:00",
+   "bucket": "discovery",
+   "excerpt": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.294,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "66de137861d1",
+   "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+   "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+   "source": "Engineering at Meta",
+   "authors": [],
+   "published": "2026-12-14T17:00:41+00:00",
+   "bucket": "ai",
+   "excerpt": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1771,
+   "access": "free",
+   "lang": "en",
+   "score": 4.839,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "db3e0fa589e5",
+   "title": "Tracking data on cyberattacks and security vulnerabilities",
+   "link": "https://ourworldindata.org/cyberattacks",
+   "source": "Our World in Data",
+   "authors": [
+    "Edouard Mathieu"
+   ],
+   "published": "2026-12-14T00:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.423,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "0afd619ba750",
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-13T23:45:15+00:00",
+   "bucket": "ai",
+   "excerpt": "Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.18,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 6.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "2f76718209",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "ukraine",
+     "russia",
+     "putin",
+     "g20"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+      "published": "2026-12-14T21:23:43+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 920,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T19:35:45+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 852,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
+      "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-14T16:26:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 311,
+      "id": "S3"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
+      "link": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
+      "published": "2026-12-14T15:53:01+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 318,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russia-Ukraine war dominates discussions at G20 summit",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-14T21:05:35+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+      "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-14T15:31:27+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+      "kind": "analysis",
+      "published": "2026-12-14T15:35:35+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
+      "error": "only 40 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "G20 leaders clash with Putin as holiday ceasefires are announced",
+     "parts": {
+      "happened": [
+       {
+        "text": "The Russian military confirmed that it would observe three separate 48-hour ceasefires over the coming holiday season.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "During the G20 summit hosted in Florida, Vladimir Putin addressed world leaders by video link and denied that Russia had invaded Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The G20 summit in Miami brought together major international figures, including the US president, Donald Trump, and the British prime minister, Andy Burnham.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The gathering provided a rare direct audience for Vladimir Putin to address western leaders who view Russia as hostile.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Australian prime minister Anthony Albanese stated that the humanitarian consequences of the ongoing conflict are catastrophic.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Donald Trump expressed belief that both countries want to make a deal, though he noted that tremendous hatred exists between the opposing leaders.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Ukrainian ambassador Vasyl Myroshnychenko stated that Ukraine must continue fighting to avoid living under Russian occupation.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains to be seen whether the announced holiday ceasefires will hold, given that previous temporary truces have proven fragile and subject to mutual accusations of violations.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Whether a comprehensive and lasting peace settlement can be achieved through current diplomatic efforts is still unclear.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "G20",
+       "definition": "An international forum for the governments and central bank governors from major economies to discuss global economic issues."
+      },
+      {
+       "term": "Ceasefire",
+       "definition": "A temporary stoppage of a war in which each side agrees with the other to suspend aggressive actions."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "Western leaders at the summit strongly condemned the conflict, with several explicitly telling the Russian leader that he could end the war immediately.",
+        "why": [
+         "partial",
+         "Evidence mentions one prime minister condemned the invasion, but not 'several' leaders explicitly telling Putin he could end it."
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Russia launched its war against neighbouring Ukraine nearly five years ago, expecting an easy victory that ultimately failed to materialise.",
+        "why": [
+         "partial",
+         "Evidence states the invasion began February 24, 2022, which is less than five years ago."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+       "link": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+       "excerpt": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email, free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader further, as another piecemeal ceasefire was secured. …",
+       "kind": "reporting",
+       "published": "2026-12-14T21:23:43+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+       "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+       "kind": "reporting",
+       "published": "2026-12-14T19:35:45+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "b9f3c4039b",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "tagesschau"
+    ],
+    "names": [
+     "facebook",
+     "whatsapp",
+     "meta",
+     "instagram"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+      "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+      "published": "2026-12-14T19:00:56+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 275,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-14T12:53:07+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 637,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Störungen bei Meta-Diensten wie Facebook und WhatsApp offenbar behoben",
+      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
+      "published": "2026-12-14T09:24:20+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 297,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Meta Platforms Restore Services After Global Outage",
+     "parts": {
+      "happened": [
+       {
+        "text": "Instagram, Facebook, WhatsApp, and Meta's AI agent tool Muse experienced a widespread outage affecting users globally on Monday.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The platform monitor Downdetector received more than 30,000 reports of issues from users shortly after 05:00 GMT.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Meta stated that the disruption was resolved as quickly as possible and apologised for any inconvenience caused to users.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Meta is a United States-based multinational technology conglomerate that owns major social networks and communication applications including Instagram, Facebook, and WhatsApp.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "India and the United States represent two of the largest markets for Meta platforms.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The disruption follows a series of recent high-profile technology outages affecting popular global services.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Business tools including the WhatsApp Business Platform and Facebook Ads Manager suffered strong disruptions that hindered advertisers from creating or editing ads.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "On Wall Street, Meta experienced a rocky start to the trading week as shares shed 0.8 percent shortly after markets opened on Monday.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Tech industry analyst Paolo Pescatore stated that the incident highlights how society cannot afford to put all digital eggs in one basket and needs alternative ways to communicate and conduct business.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Meta did not clarify what caused the technical issue within its internal system.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Andy Stone, Meta's vice president of communications, stated that the incident was not a cyberattack.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Downdetector",
+       "definition": "A web-based platform that provides real-time status information and outage reports for various digital services."
+      },
+      {
+       "term": "Cloud computing",
+       "definition": "The delivery of computing services over the internet, including data storage, servers, databases, and networking."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 11,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "Muse is introduced as an AI tool but was never mentioned as a Meta product before."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+       "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+       "kind": "reporting",
+       "published": "2026-12-14T12:53:07+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
+       "link": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
+       "excerpt": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms.",
+       "kind": "reporting",
+       "published": "2026-12-14T19:00:56+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 11,
+  "items": 378,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped g20, trump, miami: no report squarely about it",
+   "dropped israeli, israelis, eisenkot: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
