@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T15:50:39.267451+00:00",
+ "candidates": 172,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "a832f99f55e3",
+   "title": "Can you trust Hugging Face downloads as a metric of success?",
+   "link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+   "source": "Interconnects",
+   "authors": [
+    "Nathan Lambert"
+   ],
+   "published": "2026-12-15T12:02:51+00:00",
+   "bucket": "ai",
+   "excerpt": "This is part of my new series researching the open model economy & ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover. So-called “downloads” of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 839,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.455,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "f86816ae2308",
+   "title": "AI Exposure and the Rise of Labor Market Pessimism",
+   "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/",
+   "source": "Liberty Street Economics",
+   "authors": [],
+   "published": "2026-12-16T15:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "There is growing evidence that artificial intelligence (AI) is changing the labor market. AI is reshaping the tasks workers perform, and recent studies point to weaker hiring of early-career workers in more AI-exposed occupations as an example of this transformation. But what do workers themselves expect for the future of their own jobs and the broader labor market? …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1499,
+   "access": "free",
+   "lang": "en",
+   "score": 4.739,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "a9e2d669e0f2",
+   "title": "How to become dirtbag rich",
+   "link": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+   "source": "Psyche",
+   "authors": [
+    "Blake Boles"
+   ],
+   "published": "2026-12-16T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.46,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "6421f75127bf",
+   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+   "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Robin George Andrews"
+   ],
+   "published": "2026-12-16T14:55:43+00:00",
+   "bucket": "discovery",
+   "excerpt": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 5.039,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "379b1fa4d874",
+   "title": "Ask HN: How do I stop getting dumber",
+   "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-15T15:58:40+00:00",
+   "bucket": "ai",
+   "excerpt": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.741,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "1500a4b07e9f",
+   "title": "Kind of about the founding of Slough CND (but really about my friend).",
+   "link": "https://crookedtimber.org/2026/12/15/kind-of-about-the-founding-of-slough-cnd-but-really-about-my-friend/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Harry"
+   ],
+   "published": "2026-12-15T15:12:10+00:00",
+   "bucket": "mind",
+   "excerpt": "I’ve been treating you to a series of vignettes about my distant youth, prompted by one of our graduate students, herself a fiction writer, who had read a couple of memoir-ish CT posts and suggested that I write more of them. I created a substack to keep them organized, where I just posted the most …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1601,
+   "access": "free",
+   "lang": "en",
+   "score": 4.036,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "4f2b7baaa49c",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "authors": [
+    "BrianKrebs"
+   ],
+   "published": "2026-12-16T03:00:29+00:00",
+   "bucket": "ai",
+   "excerpt": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1894,
+   "access": "free",
+   "lang": "en",
+   "score": 4.355,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "70f8129c60",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "russia",
+     "russia-ukraine",
+     "belarus",
+     "ukraine"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-16T14:22:58+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 838,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+      "published": "2026-12-16T14:04:07+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 944,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+      "link": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-16T11:26:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1216,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+       "link": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.",
+       "kind": "reporting",
+       "published": "2026-12-16T11:26:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "27b46249f2",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "afd",
+     "saxony-anhalt",
+     "siegmund",
+     "germany"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Germany news: AfD, Saxony-Anhalt votes to scrap public broadcast deal",
+      "link": "https://www.dw.com/en/germany-news-afd-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-16T07:45:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1711,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Breite Kritik an Siegmunds Regierungserklärung",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html",
+      "published": "2026-12-15T20:31:04+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 857,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-15T17:02:38+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 614,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
+      "link": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-15T09:34:00+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
+      "link": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-15T09:11:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Germany news: AfD, Saxony-Anhalt votes to scrap public broadcast deal",
+       "link": "https://www.dw.com/en/germany-news-afd-saxony-anhalt-votes-to-scrap-public-broadcast-deal/live-80235752?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The new AfD government in Saxony-Anhalt has got its first vote through the state parliament. It plans to scrap the state's contracts with the public broadcast system when they expire at the end of 2029. DW has more.",
+       "kind": "reporting",
+       "published": "2026-12-16T07:45:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "model step failed: RuntimeError: gemini unavailable after five attempts"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "c8b5be57e7",
+    "significance": 2,
+    "outlets": [
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "court",
+     "trump",
+     "carroll",
+     "prize"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "International Criminal Court receives EU's Sakharov Prize",
+      "link": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-15T13:14:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 504,
+      "id": "S1"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-16T15:24:44+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "error": "only 191 words readable"
+     }
+    ],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+       "kind": "reporting",
+       "published": "2026-12-16T15:24:44+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "International Criminal Court receives EU's Sakharov Prize",
+       "link": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The European Parliament has presented the award to this year's winner of its Sakharov Prize for freedom of thought. The International Criminal Court, under fire from the Trump administration, is the 2026 winner.",
+       "kind": "reporting",
+       "published": "2026-12-15T13:14:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "only 1 readable report(s)"
+   }
+  ],
+  "clusters_found": 11,
+  "items": 391,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped indian, india, modi: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}

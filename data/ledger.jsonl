@@ -602,3 +602,6 @@
 {"at": "2026-12-14T22:02:51.388984+00:00", "label": "world:judge", "model": "gemini-3.1-flash-lite", "input": 2614, "output": 1123, "usd": 0.0, "paid_equivalent": 0.002338, "free_tier": true, "secs": 5.1, "status": "ok"}
 {"at": "2026-12-14T22:02:54.726254+00:00", "label": "world:terms", "model": "gemini-3.1-flash-lite", "input": 138, "output": 79, "usd": 0.0, "paid_equivalent": 0.000153, "free_tier": true, "secs": 3.3, "status": "ok"}
 {"at": "2026-12-14T22:02:55.742875+00:00", "label": "world:coherence", "model": "gemini-3.1-flash-lite", "input": 425, "output": 39, "usd": 0.0, "paid_equivalent": 0.000165, "free_tier": true, "secs": 1.0, "status": "ok"}
+{"at": "2026-12-16T16:05:18.862613+00:00", "label": "world:draft", "model": "gemini-3.5-flash-lite", "input": 3355, "output": 1516, "usd": 0.0, "paid_equivalent": 0.004797, "free_tier": true, "secs": 167.7, "status": "ok"}
+{"at": "2026-12-16T16:05:21.838881+00:00", "label": "world:judge", "model": "gemini-3.1-flash-lite", "input": 2858, "output": 1049, "usd": 0.0, "paid_equivalent": 0.002288, "free_tier": true, "secs": 3.0, "status": "ok"}
+{"at": "2026-12-16T16:05:22.545273+00:00", "label": "world:terms", "model": "gemini-3.1-flash-lite", "input": 120, "output": 80, "usd": 0.0, "paid_equivalent": 0.00015, "free_tier": true, "secs": 0.7, "status": "ok"}
