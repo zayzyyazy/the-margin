@@ -1,0 +1,896 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T11:29:05.123538+00:00",
+ "candidates": 171,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "3664dc635b87",
+   "title": "A Framework for Anonymizing Unstructured Data",
+   "link": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+   "source": "Engineering at Meta",
+   "authors": [],
+   "published": "2026-12-17T00:30:37+00:00",
+   "bucket": "ai",
+   "excerpt": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 5508,
+   "access": "free",
+   "lang": "en",
+   "score": 4.839,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "5ae6df191b5d",
+   "title": "Rethinking the economy – 2026 events",
+   "link": "https://crookedtimber.org/2026/12/17/rethinking-the-economy-2026-events/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Ingrid Robeyns"
+   ],
+   "published": "2026-12-17T09:48:38+00:00",
+   "bucket": "economy",
+   "excerpt": "In 2026, I’ve been to four major international ‘rethinking the economy’ events. While some were more academic, some more political and policy-oriented, and some more civil-society-focused, all four brought these different groups together. Might 2026 be the year in which transdisciplinary initiatives seeking to move beyond the current form of global capitalism are finally gaining …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 2037,
+   "access": "free",
+   "lang": "en",
+   "score": 4.6,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "4a2a6877038f",
+   "title": "Why catharsis isn’t the answer to anger",
+   "link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+   "source": "Psyche",
+   "authors": [
+    "Amy Arthur"
+   ],
+   "published": "2026-12-16T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.455,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "5b54ec032907",
+   "title": "Cyberdeck Hides Inside Polly Pocket",
+   "link": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
+   "source": "Hackaday",
+   "authors": [
+    "Bryan Cockfield"
+   ],
+   "published": "2026-12-16T18:00:00+00:00",
+   "bucket": "discovery",
+   "excerpt": "The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.7,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "88f4e90bab67",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-16T23:54:15+00:00",
+   "bucket": "ai",
+   "excerpt": "Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube, datasette, enrichments, datasette-agent",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.16,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b192813b734c",
+   "title": "A Novel Way to Recover the Equity Term Structure",
+   "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/a-novel-way-to-recover-the-equity-term-structure/",
+   "source": "Liberty Street Economics",
+   "authors": [],
+   "published": "2026-12-15T12:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "What is the connection between maturity and risk compensation in equity markets? It is a central question in asset pricing, shedding light on investor preferences, expectations, and risks in the economy. However, the direct measurement of maturity-specific expected returns is a great challenge. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1167,
+   "access": "free",
+   "lang": "en",
+   "score": 3.995,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "532fd0523be5",
+   "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+   "link": "https://theconversation.com/ai-is-helping-solve-famous-millennium-math-problems-but-what-are-these-problems-and-why-do-they-matter-293923",
+   "source": "The Conversation · Global",
+   "authors": [
+    "Garrett Mitchener, Professor of Mathematics, College of Charleston"
+   ],
+   "published": "2026-12-16T13:42:01+00:00",
+   "bucket": "ai",
+   "excerpt": "Solving a Millennium Prize Problem isn’t just about writing up a proof and calling it a day – each solution will lead to new questions, applications and areas of mathematics.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1429,
+   "access": "free",
+   "lang": "en",
+   "score": 4.121,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "093d96f64e",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "syria",
+     "israeli",
+     "nepalese",
+     "nepal"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+      "published": "2026-12-17T10:07:29+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1121,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T04:43:02+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 728,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+      "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "published": "2026-12-16T20:19:39+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 672,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+      "link": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-16T16:30:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 589,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+      "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-17T08:35:06+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria",
+     "parts": {
+      "happened": [
+       {
+        "text": "An Israeli artillery shell struck a United Nations position in southern Syria, killing four Nepalese peacekeepers and wounding 15 others.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Israeli military stated that the incident was an accident caused by a shell that veered off its intended target during a military exercise.",
+        "kind": "fact",
+        "cites": [
+         "S1",
+         "S2"
+        ]
+       },
+       {
+        "text": "Israel's Prime Minister Gadi Eisenkot expressed deep regret and ordered an investigation into the strike.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The peacekeepers belonged to the United Nations Disengagement Observer Force, a peacekeeping mission established in 1974 to monitor the ceasefire and demilitarised separation zone between Israel and Syria.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Nepal is the largest contributor of personnel to the peacekeeping force, providing hundreds of troops.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Samy Akil stated that the new Israeli government arrived with less political baggage and that the strike placed Israel at a disadvantage in potential security talks.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Akil also warned that if Israeli incursions continue, similar incidents are very likely to happen in the near to medium future.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains to be decided whether Israeli soldiers will withdraw from the buffer zone or whether the United Nations peacekeeping mandate will be extended without changes.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Observers and officials debate whether territorial concessions or larger UN presences will form part of any future security arrangements between Israel and Damascus.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Buffer zone",
+       "definition": "A neutral area established between rival nations or forces to prevent military conflict."
+      },
+      {
+       "term": "UNDOF",
+       "definition": "A United Nations military unit deployed to monitor ceasefires and separation agreements between warring states."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.1",
+        "text": "Following the fall of former Syrian President Bashar al-Assad in December 2024, Israeli troops moved into the buffer zone and established several military positions on the Syrian side.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Syrian officials and analysts said the strike was a direct result of Israel's military presence and incursions into Syrian territory over the past two years.",
+        "why": [
+         "quote not found in S1"
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+       "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+       "excerpt": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+       "kind": "reporting",
+       "published": "2026-12-17T08:35:06+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+       "link": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the \"unintended hit\" that it says killed four people. Syria has called the strike a \"blatant attack.\"",
+       "kind": "reporting",
+       "published": "2026-12-16T16:30:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "americas",
+     "adjustments": []
+    },
+    "id": "1bcab82297",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "lutnick",
+     "nvidia",
+     "senate",
+     "fitzgerald"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+      "published": "2026-12-17T11:00:40+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1067,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T02:23:09+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 917,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+      "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+      "published": "2026-12-17T10:10:11+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 893,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US Commerce Secretary Lutnick Faces Senate Hearing Over Chip Exports",
+     "parts": {
+      "happened": [
+       {
+        "text": "Howard Lutnick, the United States commerce secretary, faces a Senate banking committee hearing on Thursday concerning advanced artificial intelligence chip exports to China and his family connections to financial firms.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Lawmakers are examining why the Department of Commerce delayed blacklisting the Singaporean cloud firm Megaspeed until November, despite an investigation that began in 2024.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Senators are also questioning Lutnick about his past leadership of Cantor Fitzgerald, a financial services firm holding significant investments in semiconductor giant Nvidia.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The controversy follows an alleged espionage scandal involving Nvidia chief executive Jensen Huang and Alice Huang, a former Megaspeed executive suspected by some US officials of having ties to Chinese intelligence.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Since 2022, the United States has enforced regulations aimed at preventing Chinese entities from purchasing advanced computer chips from American companies.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Members of the Senate banking committee warned that they are prepared to escalate their confrontation and use subpoenas to compel testimony if necessary.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The scrutiny highlights broader concerns among legislators regarding the integrity of export enforcement and potential conflicts of interest within the cabinet.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Beijing has denied allegations that Alice Huang maintains ties with Chinese intelligence.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Artificial intelligence chip",
+       "definition": "A specialized computer processor designed to quickly compute the massive datasets required to build and run artificial intelligence systems."
+      },
+      {
+       "term": "Equity swap",
+       "definition": "A financial derivative contract allowing investors to exchange cash flows based on the return of a stock to hedge against potential market losses."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.0",
+        "text": "It remains disputed whether Lutnick intentionally delayed export restrictions or whether his former firm's financial ties influenced official policy decisions.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Howard Lutnick is a billionaire and a key ally of President Donald Trump who previously led the investment firm Cantor Fitzgerald before transferring its control to his sons.",
+        "why": [
+         "partial",
+         "Evidence confirms his role but does not mention his sons hold control."
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "Lawmakers and ethics advocates state that the commerce department's delayed actions allowed advanced chips to reach Chinese military assets and helped benefit firms linked to Lutnick's family.",
+        "why": [
+         "unsupported",
+         "The evidence does not confirm military assets specifically; the claim lacks clear attribution."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "Sources note that authorities are still investigating exactly when the Commerce Department first became aware that Nvidia chips were being successfully diverted into China.",
+        "why": [
+         "partial",
+         "The claim uses 'first' which is not supported by the evidence."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
+       "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+       "excerpt": "Hearing follows a report alleging Howard Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons, whose clients have financial ties to the chipmaker Howard Lutnick, the US commerce secretary and a key ally of Donald Trump, faces a combative Senate hearing on Thursday over how China gained access to advanced artificial intelligence (AI) chips and whether he made policy decisions that benefited his own family. …",
+       "kind": "reporting",
+       "published": "2026-12-17T11:00:40+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+       "kind": "reporting",
+       "published": "2026-12-17T02:23:09+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "a67f528bd4",
+    "significance": 2,
+    "outlets": [
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "ukraine",
+     "russia",
+     "trump",
+     "ukrainian"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T10:58:14+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 555,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "‘Life’s victory over death’: the IVF children born after their fathers died in Ukraine war",
+      "link": "https://www.theguardian.com/world/2026/dec/17/lifes-victory-over-death-the-ivf-children-born-after-their-fathers-died-in-ukraine-war",
+      "published": "2026-12-17T05:00:07+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1180,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange",
+      "link": "https://www.theguardian.com/world/2026/dec/17/ukraine-war-briefing-us-envoys-witkoff-and-kushner-travel-to-belarus-to-witness-prisoner-exchange",
+      "kind": "reporting",
+      "published": "2026-12-17T00:33:57+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump’s team cosies up to Russia – is there any end in sight to the war in Ukraine? – The Latest",
+      "link": "https://www.theguardian.com/news/audio/2026/dec/16/trump-russia-any-end-in-sight-war-ukraine-the-latest",
+      "kind": "reporting",
+      "published": "2026-12-16T18:01:35+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Posthumous IVF brings new life amid Ukraine war",
+     "parts": {
+      "happened": [
+       {
+        "text": "Ukrainian women whose partners died in combat have given birth to children conceived through posthumous in-vitro fertilisation.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Dr Kseniia Khazhylenko stated that she is aware of seven cases where babies have been born through posthumous IVF.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Ukraine's population has dropped since Russia launched its full-scale invasion in February 2022, compounding an already low birthrate.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Soldiers in Ukraine are permitted to freeze their eggs and sperm free of charge for up to three years following their death, allowing partners to use them for posthumous reproduction.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Olha Chernysh expressed hope that bureaucracy around registering the fathers of children born through posthumous reproduction will be eased.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The demographic crisis and ongoing conflict have brought renewed attention to Ukraine's reproductive policies.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Legal questions remain regarding the official registration of fathers and inheritance rights for children born after a parent's death.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Posthumous IVF",
+       "definition": "A fertility treatment procedure using stored genetic material from a partner who has died."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.1",
+        "text": "It is yet to be determined how the civil register office requirements will adapt for births occurring beyond ten months after a father's death.",
+        "why": [
+         "partial",
+         "The claim states this as a factual situation, ignoring that it is an reported observation."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump’s team cosies up to Russia – is there any end in sight to the war in Ukraine? – The Latest",
+       "link": "https://www.theguardian.com/news/audio/2026/dec/16/trump-russia-any-end-in-sight-war-ukraine-the-latest",
+       "excerpt": "Pictures showing Russian foreign minister Sergei Lavrov rubbing shoulders with White House top brass including JD Vance and Marco Rubio have drawn a fierce backlash. The images, captured at Mar-a-Lago after Monday’s G20 dinner, have provoked criticism of a summit after which a 3,000-word declaration was published. It made no mention of Ukraine, or Russia’s ongoing invasion of the country. …",
+       "kind": "reporting",
+       "published": "2026-12-16T18:01:35+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+       "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+       "kind": "reporting",
+       "published": "2026-12-17T10:58:14+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "47914514c7",
+    "significance": 2,
+    "outlets": [
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "britain",
+     "burnham",
+     "hope"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Burnham promises to ‘build a more hopeful Britain’ by investing in young people",
+      "link": "https://www.theguardian.com/politics/2026/dec/17/burnham-promises-to-build-a-more-hopeful-britain-by-investing-in-young-people",
+      "published": "2026-12-17T11:17:07+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 735,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "UK's Andy Burnham unveils 10-year 'Hope for Britain' plan",
+      "link": "https://www.dw.com/en/uk-s-andy-burnham-unveils-10-year-hope-for-britain-plan/a-80247438?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-17T10:37:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 492,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Andy Burnham Unveils 10-Year Hope for Britain Plan",
+     "parts": {
+      "happened": [
+       {
+        "text": "Andy Burnham, British Prime Minister, unveiled a 10-year plan titled Hope for Britain during a speech in east London.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The proposals include funding for council housing, price caps on train and bus fares, and the potential renationalisation of failing water companies.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The prime minister also committed to offering permanent accommodation to all rough sleepers before Christmas.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Andy Burnham took office as prime minister in July after replacing Keir Starmer.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "In his speech, Burnham traced Britain's current economic struggles back four decades to the era of Conservative Prime Minister Margaret Thatcher.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Conservative opposition leader Kemi Badenoch dismissed the proposals as an expensive and time-consuming socialist wish list.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains uncertain how the reforms will be fully funded while economic growth is sluggish and inflation is close to twice the central bank target.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Sources note that the proposed spending cuts to pay for the reforms could put the prime minister at odds with lawmakers in his own party.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Renationalisation",
+       "definition": "The process of taking privately owned assets or companies back into state ownership."
+      },
+      {
+       "term": "G20",
+       "definition": "An international forum for the governments and central bank governors from major advanced and emerging economies."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.0",
+        "text": "Andy Burnham stated that the reforms would rewire the country from top to bottom and lay the platform for a vibrant, growing economy.",
+        "why": [
+         "partial",
+         "The evidence does not mention the phrase 'rewire the country from top to bottom'."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "UK's Andy Burnham unveils 10-year 'Hope for Britain' plan",
+       "link": "https://www.dw.com/en/uk-s-andy-burnham-unveils-10-year-hope-for-britain-plan/a-80247438?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Closer ties with the EU are part of Prime Minister Andy Burnham's 10-year plan for Britain. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.",
+       "kind": "reporting",
+       "published": "2026-12-17T10:37:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Burnham promises to ‘build a more hopeful Britain’ by investing in young people",
+       "link": "https://www.theguardian.com/politics/2026/dec/17/burnham-promises-to-build-a-more-hopeful-britain-by-investing-in-young-people",
+       "excerpt": "Prime minister says his 10-year plan aims to ‘take back control’ of country after decades of privatisation left people to struggle • UK politics live – latest updates Andy Burnham has promised young people “we are backing you as a country” as he set out his stall for an overhaul of the state which he has billed as a turning point in British politics. …",
+       "kind": "reporting",
+       "published": "2026-12-17T11:17:07+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 12,
+  "items": 382,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
