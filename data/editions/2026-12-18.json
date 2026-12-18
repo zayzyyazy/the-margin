@@ -1,0 +1,980 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T10:57:41.643752+00:00",
+ "candidates": 169,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "cdb4f5ec1888",
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "link": "https://hamel.dev/blog/posts/benchmarks/",
+   "source": "Hamel's Blog",
+   "authors": [
+    "Hamel Husain",
+    "Antaripa Saha"
+   ],
+   "published": "2026-12-17T08:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbitrary weights. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.892,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "73b1f3ed1543",
+   "title": "Creating Tokenized Money",
+   "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/",
+   "source": "Liberty Street Economics",
+   "authors": [],
+   "published": "2026-12-17T12:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "Discussions of stablecoins and other forms of tokenized money often focus on the novel uses they enable, including fast settlement, 24/7 operation, and programmable payments. But these new instruments must also pass traditional tests if they are to serve effectively as money. In a two-part series, I compare stablecoins and tokenized bank deposits from a monetary design perspective. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1359,
+   "access": "free",
+   "lang": "en",
+   "score": 4.689,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "1e42ae6d7b2c",
+   "title": "UN secretary general: why the deadlock over the top job matters for the world",
+   "link": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
+   "source": "The Conversation · Global",
+   "authors": [
+    "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global"
+   ],
+   "published": "2026-12-17T15:07:11+00:00",
+   "bucket": "mind",
+   "excerpt": "In the corridors of the United Nations a year-long process to select the replacement for António Guterres, the current secretary general, is in a state of deadlock. With the ten-year term of António Guterres due to expire on December 31, after 11 straw polls, the UN security council has failed to agree on a candidate. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 1099,
+   "access": "free",
+   "lang": "en",
+   "score": 3.921,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "e496a4b87b7b",
+   "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+   "link": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Kathy Pretz"
+   ],
+   "published": "2026-12-16T19:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge, which debuted this year. It sought hands-on, accessible, interactive learning resources designed for children ages 5 to 17. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.323,
+   "why": [
+    "about the publisher"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "305a48956ac3",
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-17T21:14:21+00:00",
+   "bucket": "ai",
+   "excerpt": "Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper. This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.688,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "d7207cf732ed",
+   "title": "Top of the Charts: our most popular work in 2026",
+   "link": "https://ourworldindata.org/top-of-the-charts-2026",
+   "source": "Our World in Data",
+   "authors": [
+    "Our World in Data team"
+   ],
+   "published": "2026-12-18T00:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "A look back at our most popular charts, articles, data insights, and more this year.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.355,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "144ef6e70fed",
+   "title": "Why is the world so worried about China’s control of rare earths?",
+   "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Casey Crownhart"
+   ],
+   "published": "2026-12-17T11:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 680,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.388,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "eaed056993",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "lords",
+     "house",
+     "burnham",
+     "palace"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "UK PM Burnham says half-size senate to replace House of Lords",
+      "link": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-18T10:53:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 299,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
+      "published": "2026-12-18T10:10:17+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1380,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T20:47:12+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1302,
+      "id": "S3"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Premier Burnham will britisches Parlament reformieren",
+      "link": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
+      "published": "2026-12-17T14:42:50+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 455,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "UK Prime Minister Burnham proposes abolishing House of Lords",
+     "parts": {
+      "happened": [
+       {
+        "text": "British Prime Minister Andy Burnham announced a plan to abolish the House of Lords and replace it with an elected Senate of the Nations and Regions.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The Labour Party has sought to reform or limit the powers of the unelected upper chamber since the 1960s and earlier.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Lord Forsyth of Drumlean claimed that the Senate plan would act as a constitutional distraction, increase operational costs, and cause US-style gridlock between two competing elected chambers.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Analysts suggest that the issue has been a low priority for voters who remain focused on broader economic and transport reforms instead.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Exact details regarding how independent crossbench peers will be incorporated into a candidate list system run by political parties remain to be finalized.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The precise future relationship between the two houses and the practical preservation of upper chamber legislative scrutiny are currently under discussion with Buckingham Palace.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "House of Lords",
+       "definition": "The upper chamber of the United Kingdom parliament composed mostly of appointed members."
+      },
+      {
+       "term": "Buckingham Palace",
+       "definition": "The official London residence and administrative headquarters of the British monarch."
+      },
+      {
+       "term": "Hereditary peers",
+       "definition": "Members of the upper house who formerly held seats by virtue of inherited noble titles."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The proposed Senate would be roughly half the size of the existing 792-member upper chamber and populated via party candidate lists during a general election.",
+        "why": [
+         "number(s) not in evidence: 792"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "The House of Lords is the upper chamber of the United Kingdom parliament, based in the Palace of Westminster, with roots dating back to the fourteenth century.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "Buckingham Palace issued a rare public statement noting it was discussing the practicalities and legislative scrutiny safeguards of the proposed reforms with the government.",
+        "why": [
+         "partial",
+         "The palace statement mentioned practicalities but not specifically legislative scrutiny safeguards in that exact phrasing."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Andy Burnham is the British Prime Minister who took power in July without a leadership contest and unveiled his ten-year manifesto on Thursday.",
+        "why": [
+         "partial",
+         "Evidence confirms he took power in July without a contest, but mentions the manifesto reveal on Thursday."
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "Conservative leader Kemi Badenoch dismissed the proposal as constitutional vandalism and a Christmas wish list designed to run the country on vibes.",
+        "why": [
+         "partial",
+         "The evidence links the vandalism quote to the Conservatives but does not mention the vibes remark."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+       "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+       "kind": "reporting",
+       "published": "2026-12-17T20:47:12+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "UK PM Burnham says half-size senate to replace House of Lords",
+       "link": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "British Prime Minister Andy Burnham on Friday said he would replace the roughly 800-member House of Lords with a chamber at least 50% smaller, whose makeup would reflect general election results.",
+       "kind": "reporting",
+       "published": "2026-12-18T10:53:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "americas",
+     "adjustments": []
+    },
+    "id": "dc11cb572d",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "epstein",
+     "trump",
+     "congress",
+     "republican"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T10:44:25+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 952,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+      "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
+      "published": "2026-12-17T19:22:08+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 890,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "US Congress overrides Trump's veto of Epstein files bill",
+      "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-17T19:15:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 822,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Expert picks apart Trump’s defence of Epstein files veto",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-18T07:54:49+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "kind": "analysis",
+      "published": "2026-12-18T02:38:57+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+      "error": "only 45 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "US Congress overrides Trump's veto on Epstein transparency bill",
+     "parts": {
+      "happened": [
+       {
+        "text": "The United States Congress overrode President Donald Trump's veto of the Epstein Files Transparency Act II, enacting the legislation into law.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The House of Representatives voted 415 to five against the president, while the Senate voted 98 to one to override the veto.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Following the override, Donald Trump stated that he had nothing to hide and was protecting the Constitution.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "An earlier law passed in 2025 required the Department of Justice to publish government-held material related to Epstein, but many documents were withheld or redacted.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Donald Trump vetoed the new transparency bill just before a midnight deadline, arguing it put victims' privacy at risk and opened officials to legal attacks.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The newly enacted law allows victims, members of Congress and individual states to sue the Department of Justice over documents believed to be unlawfully withheld.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Attorney General Todd Blanche warned that justice department staff may be pulled off other work to deal with widespread lawsuits.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Retiring Senator Thom Tillis stated that the president's veto showed a disconnect between popular opinion and the administration's stance.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Attorney General Todd Blanche signalled that legal challenges could be mounted to block the implementation of parts of the new statute.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Exact details of which specific court battles will occur depend on what is demanded in individual lawsuits filed by survivors.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Veto",
+       "definition": "A constitutional right by which a chief executive refuses to approve a bill passed by a legislature."
+      },
+      {
+       "term": "Attorney General",
+       "definition": "The principal legal officer and head of a government department of justice."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Donald Trump is the president of the United States, and Jeffrey Epstein was a late sex offender and financier who died by suicide in prison in 2019.",
+        "why": [
+         "number(s) not in evidence: 2019"
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+       "kind": "reporting",
+       "published": "2026-12-18T10:44:25+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "US Congress overrides Trump's veto of Epstein files bill",
+       "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The vote in the Senate completes the bipartisan Congressional rebuke of President Donald Trump, after the House voted to override his veto. The votes are a clear sign of Trump's diminished influence in Washington.",
+       "kind": "reporting",
+       "published": "2026-12-17T19:15:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.5,
+     "region": "russia-ukraine",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "6b19ddf7c9",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "ukraine",
+     "russia",
+     "crimea",
+     "ukrainian"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+      "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-18T10:39:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 323,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+      "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+      "published": "2026-12-18T10:34:43+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 363,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-17T00:30:57+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1146,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-18T10:55:10+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+      "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "kind": "reporting",
+      "published": "2026-12-18T10:34:15+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Insults hurled by Boris Johnson at Andy Burham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia",
+      "kind": "opinion",
+      "published": "2026-12-18T10:00:05+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "error": "only 246 words readable"
+     },
+     {
+      "outlet": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "error": "only 245 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ukraine strikes Kerch Bridge as temporary holiday ceasefires loom",
+     "parts": {
+      "happened": [
+       {
+        "text": "Ukraine launched a drone attack on the Kerch Bridge linking Russia and Crimea, suspending traffic across the crossing according to Russian-appointed officials.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Russian Defence Ministry stated that air defences intercepted hundreds of Ukrainian drones over Crimea and other territories.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Separate Ukrainian strikes on Russian-controlled regions resulted in several deaths and injuries.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The 19-kilometre bridge has repeatedly been targeted by Ukraine since Moscow launched its full-scale invasion of Ukraine in 2022.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The bridge carries both road and rail traffic and serves as a major military supply route for Moscow.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The attacks occur shortly before temporary holiday ceasefires brokered by the United States are due to take effect.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Ukraine President Volodymyr Zelenskyy stated that Russia is not ready for genuine de-escalation or a lasting ceasefire.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The exact extent of the damage to the Kerch Bridge following the latest strike was not immediately clear.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Kyiv did not immediately issue a claim of responsibility for the latest attack on the bridge.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Federal Security Service",
+       "definition": "The principal security agency of the Russian Federation."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 9,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "The text mentions holiday ceasefires brokered by the United States that were never introduced or explained.",
+        "The explanation implies these ceasefires exist as settled facts despite being unprecedented in this conflict."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+       "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The Kerch Bridge is a key supply road between Russia and the peninsula, which it illegally annexed in 2014.",
+       "kind": "reporting",
+       "published": "2026-12-18T10:39:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+       "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+       "excerpt": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+       "kind": "reporting",
+       "published": "2026-12-18T10:34:43+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "c950fcd513",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "peace",
+     "board",
+     "gaza",
+     "hamas"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+      "published": "2026-12-18T07:30:34+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1220,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-18T02:02:10+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 537,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "published": "2026-12-17T21:58:47+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 439,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Egypt and Board of Peace sign deal to train Gaza police",
+     "parts": {
+      "happened": [
+       {
+        "text": "Egypt signed an agreement on Thursday with Donald Trump's Board of Peace and a US-backed Palestinian administration to train a new civilian police force for Gaza.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Israel's new Defence Minister Avigdor Lieberman is scheduled to meet the Board of Peace’s High Representative for Gaza, Nickolay Mladenov, in Israel on Friday.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "US President Donald Trump launched the international Board of Peace in January to oversee the administration, security, and reconstruction of Gaza following the war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Subsequent Israeli military campaigns killed tens of thousands of people in Gaza before a nominal ceasefire began in October last year.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Nickolay Mladenov stated that building the police force is an important step because demilitarization and the restoration of law and order must go hand in hand.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Dr Ali Shaath, the Chief Commissioner of the NCAG, said the agreement brings the region closer to rebuilding professional Palestinian institutions and upholding the rule of law.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Observers broadly expect that Israel’s new government under Prime Minister Gadi Eisenkot will be more willing to implement the stalled peace plan than the previous administration.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The board's statement did not specify when the new civilian police force will be deployed in Gaza or exactly how the broader transition away from Hamas rule will occur.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Questions regarding who will serve in the police force, how it will operate, and what role Hamas might retain have complicated efforts to put the plan into effect.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "It remains unclear whether there will be movement on the broader disarmament and troop withdrawal impasse, as Eisenkot has repeatedly opposed Palestinian statehood.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Hamas",
+       "definition": "A Palestinian political and militant organisation that has governed the Gaza Strip."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The Board of Peace stated that the programme will focus on community-based policing, human rights, accountability, professional ethics, and de-escalation.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "The conflict began after a Hamas-led attack on Israel on 7 October 2023, which killed about 1,200 people and resulted in 251 hostages being taken.",
+        "why": [
+         "number(s) not in evidence: 7"
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+       "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+       "kind": "reporting",
+       "published": "2026-12-18T02:02:10+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+       "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+       "excerpt": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. …",
+       "kind": "reporting",
+       "published": "2026-12-17T21:58:47+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 8,
+  "items": 366,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
