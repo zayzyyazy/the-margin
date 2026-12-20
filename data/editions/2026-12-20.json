@@ -1,0 +1,918 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T10:37:17.387233+00:00",
+ "candidates": 170,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "64141e8cecdc",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "link": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "source": "Ahead of AI",
+   "authors": [
+    "Sebastian Raschka, PhD"
+   ],
+   "published": "2026-12-19T12:51:30+00:00",
+   "bucket": "ai",
+   "excerpt": "In between my longer Ahead of AI articles, I often post shorter write-ups on Substack Notes and other platforms discussing or sharing relatively timely LLM- and AI-related developments. I’ve collected a few of them here, including new open-weight LLM releases and some interesting developments on the proprietary LLM front. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 5753,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.923,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "c68a1af9a3d3",
+   "title": "Reading List 12/19/26",
+   "link": "https://www.construction-physics.com/p/reading-list-121926",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-19T13:02:24+00:00",
+   "bucket": "economy",
+   "excerpt": "US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 585,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.423,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "6cf6f0c749f5",
+   "title": "ACX Survey Results 2026",
+   "link": "https://www.astralcodexten.com/p/acx-survey-results-2026",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-18T22:13:43+00:00",
+   "bucket": "mind",
+   "excerpt": "Thanks to the 4,579 people who took the 2026 Astral Codex Ten survey. See the questions for the ACX survey See the results from the ACX Survey (click “see previous responses” on that page 1) I’ll be publishing more complicated analyses over the course of the next year. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 809,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 3.46,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "e39aa2eec448",
+   "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+   "link": "https://spectrum.ieee.org/california-deepfake-law",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Lucas Laursen"
+   ],
+   "published": "2026-12-19T14:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.643,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b7825ebee0a1",
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "source": "Interconnects",
+   "authors": [
+    "Nathan Lambert"
+   ],
+   "published": "2026-12-19T14:24:43+00:00",
+   "bucket": "ai",
+   "excerpt": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 2560,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.294,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "9c5e17254688",
+   "title": "One big reason why crime rates are falling",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Tyler Cowen"
+   ],
+   "published": "2026-12-19T05:41:17+00:00",
+   "bucket": "economy",
+   "excerpt": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting technology, the size of police departments, the end of lead pollution or the rise of abortion. It’s not really about anything we’ve …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 386,
+   "access": "free",
+   "lang": "en",
+   "score": 3.688,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "e7118ed468fe",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-19T23:56:01+00:00",
+   "bucket": "ai",
+   "excerpt": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.655,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "504d33fa6f",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "eisenkot",
+     "netanyahu",
+     "aviv",
+     "israel"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T09:24:29+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 539,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+      "link": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "published": "2026-12-20T08:58:49+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 795,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+      "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-20T03:30:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 368,
+      "id": "S3"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "published": "2026-12-20T02:36:21+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 355,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "link": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "kind": "reporting",
+      "published": "2026-12-19T22:46:48+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Clashes erupt in Tel Aviv as Netanyahu supporters protest Israeli government",
+     "parts": {
+      "happened": [
+       {
+        "text": "Thousands of right-wing protesters took to the streets of Tel Aviv on Saturday in demonstrations called by former Prime Minister Benjamin Netanyahu against the new government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Police deployed water cannon and tear gas to disperse the crowds, resulting in dozens of arrests and injuries to police officers.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Gadi Eisenkot ousted Benjamin Netanyahu as prime minister about a week prior by forming a broad left-to-right coalition government.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Recent weeks have also seen repeated assaults by rioters targeting innocent Arab citizens and motorists with racist chants.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Prime Minister Gadi Eisenkot warned that words have meaning and urged opposition leaders to act responsibly to prevent further injuries.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Benjamin Netanyahu stated in a video address that his supporters would fight in the Knesset, in the streets, and everywhere for their identity and existence.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Internal Security Minister Yair Golan accused Benjamin Netanyahu of fanning hatred and attempting to drag Israel into a civil war.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains to be seen whether opposition leaders will heed calls from Prime Minister Gadi Eisenkot to ease political tensions.",
+        "kind": "interp",
+        "cites": []
+       },
+       {
+        "text": "Sources do not specify how long the nationwide demonstrations called by Benjamin Netanyahu to bring down the government will continue.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral national legislature of Israel."
+      },
+      {
+       "term": "Ra'am",
+       "definition": "An Arab political party in Israel."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The protests turned violent as demonstrators threw rocks, fired pyrotechnic devices, and clashed with police officers.",
+        "why": [
+         "quote not found in S3"
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Because Eisenkot's minority government relies on parliamentary support from parties representing Israel's Arab minority, Netanyahu has painted the administration as lacking legitimacy.",
+        "why": [
+         "partial",
+         "Evidence states Netanyahu calls the government supporters of terrorism, not specifically lacking legitimacy."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+       "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
+       "kind": "reporting",
+       "published": "2026-12-20T03:30:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "tagesschau",
+       "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+       "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+       "excerpt": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+       "kind": "reporting",
+       "published": "2026-12-20T02:36:21+00:00",
+       "lang": "de"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "c485d7df38",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "russia",
+     "ukraine",
+     "romania",
+     "sea"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+      "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "published": "2026-12-20T02:20:41+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 599,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+      "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-19T20:47:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1040,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-19T17:22:40+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 942,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+      "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-19T16:48:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Black Sea drone attacks test Romania and Nato",
+     "parts": {
+      "happened": [
+       {
+        "text": "Romania accused Russia of launching drone attacks that struck three merchant ships near the port of Sulina.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Separately, the Romanian defence ministry stated that a Romanian F-16 warplane shot down another drone entering the country's airspace.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Moscow denies targeting merchant shipping in the critical sea corridor used to export grain and agricultural oils.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "European Union leaders António Costa and Ursula von der Leyen stated that the strikes directly threatened freedom of navigation in the Black Sea.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Foreign ministers from eight nations called for an immediate ceasefire against marine traffic carrying grain exports to guarantee that agricultural products reach global markets.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "President Nicușor Dan noted that Romania remains in permanent political and military contact with Nato as it deals with these territorial incursions.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Russia has rejected European and American calls for a naval ceasefire in the region while accusing Ukraine of launching attacks on Russian merchant ships.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Black Sea",
+       "definition": "A major inland sea bounded by Europe, Anatolia and the Caucasus, serving as a vital shipping corridor."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Romania is a member of Nato and shares a land border with Ukraine, which has been fighting a full-scale Russian invasion since February 2022.",
+        "why": [
+         "number(s) not in evidence: 2022"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "The strikes left one oil and chemical tanker ablaze and caused the captain of one vessel to go missing.",
+        "why": [
+         "partial",
+         "Evidence attributes the missing captain and ship fire to officials, not as absolute fact."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "President Nicușor Dan stated that scientific evidence from examining drone debris proved the attacks originated from Russian-occupied Crimea.",
+        "why": [
+         "unsupported",
+         "Evidence does not mention debris confirming the origin was Russian-occupied Crimea."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "The exact whereabouts of the missing Turkish ship captain remain unverified beyond reports that he jumped overboard during the initial blaze.",
+        "why": [
+         "partial",
+         "The claim omits that these details are based on reports."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+       "link": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+       "excerpt": "European leaders accuse Moscow of ‘escalation’ after merchant vessels hit on Friday; two people killed in Ukraine’s Zaporizhzhia. What we know on day 1,761 Romania’s president on Saturday accused Russia of launching drone attacks in the Black Sea that struck three merchant ships on Friday, leaving one ablaze. …",
+       "kind": "reporting",
+       "published": "2026-12-20T02:20:41+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+       "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.",
+       "kind": "reporting",
+       "published": "2026-12-19T16:48:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "16b32733d2",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "vance",
+     "kirk",
+     "americafest",
+     "turning"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T04:15:07+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 475,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "link": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "published": "2026-12-19T22:38:37+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 893,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "JD Vance booed and heckled at conservative conference in Arizona",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-20T10:34:46+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+      "error": "only 46 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "JD Vance faces hecklers and boos during conservative speech",
+     "parts": {
+      "happened": [
+       {
+        "text": "US Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Security staff later escorted the protesters out of the venue, while event organisers boosted applause using pre-recorded audio.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Turning Point USA was previously run by Charlie Kirk, who was shot and killed in 2025, and is now helmed by his widow Erika Kirk.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The sources describe the speech as an audition to court Republican voters following massive losses in the midterm elections.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Vance's spokesperson described the jeers to NBC News as a coordinated effort by white supremacist streamer Nick Fuentes and his followers.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Vance has not yet stated whether he will run for president in the 2028 election.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Secretary of State Marco Rubio has declined to discuss the 2028 election or dismiss the possibility of entering the race against Vance.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Turning Point USA",
+       "definition": "An American conservative organisation that advocates for conservative politics on high school and college campuses."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "Protesters interrupted the address with chants opposing the war in Iran and calling out names such as John McEntee.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "JD Vance is the United States Vice-President and is considered a top contender for the Republican presidential nomination in 2028.",
+        "why": [
+         "number(s) not in evidence: 2028"
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "The speech took place at AmericaFest, an annual convention put on by Turning Point USA, an influential conservative student organisation.",
+        "why": [
+         "partial",
+         "Evidence mentions a convention, but does not explicitly label it an annual convention."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+       "link": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+       "excerpt": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. …",
+       "kind": "reporting",
+       "published": "2026-12-19T22:38:37+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "8e7b432bac",
+    "significance": 2,
+    "outlets": [
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "france",
+     "christmas",
+     "paris",
+     "french"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+      "published": "2026-12-19T19:19:10+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 664,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+      "link": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-19T18:44:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 566,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "French police crack down on pre-Christmas cost-of-living protests",
+     "parts": {
+      "happened": [
+       {
+        "text": "French police using teargas and batons clashed with protesters on Saturday as authorities deployed a mass security force to prevent unrest before Christmas.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Courts banned protests in city centres across Paris, Bordeaux and other cities, forcing demonstrators into authorised stationary rallies.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Interior Minister Laurent Nuñez declared the operation successful after evening press conferences.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "France has experienced successive weeks of mass street protests over the rising cost of living, building on high school student demonstrations that began in September.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The government remained particularly concerned after protests on 17 October spiralled into riots with widespread looting and attacks on city halls.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "President Emmanuel Macron, leader of France, convened an emergency security meeting on Friday following intelligence failures during the October unrest.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The protests also drew in the Yellow Vests movement, a grassroots group that gained prominence eight years ago with demonstrations against fuel-tax hikes.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Traders complained of a disastrous impact on sales as shops boarded up their windows ahead of one of the busiest shopping days of the year.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Analysts expect the drop in tourist numbers following global circulation of October's unrest images to hurt sales at French luxury goods companies such as LVMH, Kering and Hermes.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Thierry Cotillard, head of the Mousquetaires/Intermarché supermarket group, stated that state protection was insufficient, forcing retail outlets to equip themselves with private security.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Authorities remained cautious about potential overnight unrest, with police pledging to stay extremely vigilant throughout Saturday night.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Student union activists called for the mobilisation to continue after the holidays, leaving future protest timelines open.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The precise legal and disciplinary consequences of dozens of internal investigations into police brutality remain unresolved.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Interior Ministry",
+       "definition": "A government department responsible for internal security, domestic law enforcement and public administration."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The interior ministry said that 70,000 police officers were deployed nationwide and that 370 people had been apprehended.",
+        "why": [
+         "number(s) not in evidence: 70000"
+        ]
+       }
+      ],
+      "checked": 13,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+       "link": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.",
+       "kind": "reporting",
+       "published": "2026-12-19T18:44:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 12,
+  "items": 365,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
