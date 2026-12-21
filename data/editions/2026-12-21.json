@@ -1,0 +1,910 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T12:41:47.204239+00:00",
+ "candidates": 151,
+ "sources_active": 52,
+ "sources_ok": 48,
+ "sources_failed": [
+  "Import AI",
+  "Econbrowser",
+  "Crooked Timber",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "f12ac7673a59",
+   "title": "Powering Progress With Renewable Energy",
+   "link": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Joanna Goodrich"
+   ],
+   "published": "2026-12-18T19:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.208,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "56ed7bbe02ee",
+   "title": "The six worst technologies of 2026",
+   "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Antonio Regalado"
+   ],
+   "published": "2026-12-21T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1753,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.088,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "5e01c32348e0",
+   "title": "The Lucas Museum of Narrative Art, Los Angeles",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Tyler Cowen"
+   ],
+   "published": "2026-12-21T06:00:30+00:00",
+   "bucket": "economy",
+   "excerpt": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 811,
+   "access": "free",
+   "lang": "en",
+   "score": 3.639,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "903055ff7778",
+   "title": "Afterimages",
+   "link": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+   "source": "Psyche",
+   "authors": [
+    "Bongani Kona"
+   ],
+   "published": "2026-12-21T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.823,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "41400a6d37ec",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-20T22:50:17+00:00",
+   "bucket": "ai",
+   "excerpt": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.071,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "9e1e18efe5ce",
+   "title": "When a tariff is not a tariff: How refund expectations muted the 2025 US tariff shock",
+   "link": "https://cepr.org/voxeu/columns/when-tariff-not-tariff-how-refund-expectations-muted-2025-us-tariff-shock",
+   "source": "VoxEU (CEPR)",
+   "authors": [
+    "Shafaat Yar Khan, Armen Khederlarian, Kim Ruhl, Joseph Steinberg"
+   ],
+   "published": "2026-12-21T00:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "The 2025 US tariffs were implemented using two distinct legal authorities that differed sharply in their perceived legality. Tariffs implemented using the International Emergency Economic Powers Act were intensely debated and ultimately overturned in February 2026, while national security (Section 232) tariffs stood on settled legal ground. This column shows that importers anticipated that the IEEPA tariffs would likely be overturned and refunded. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.566,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "663a0495f97a",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "link": "https://latent.space/p/databricks-unity-ontology/",
+   "source": "Latent Space",
+   "authors": [
+    "Richard MacManus"
+   ],
+   "published": "2026-12-18T17:59:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1106,
+   "access": "free",
+   "lang": "en",
+   "score": 3.61,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "ee41bd81c9",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "hezbollah",
+     "beirut",
+     "lebanese",
+     "lebanon"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+      "published": "2026-12-21T11:59:08+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 737,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T03:20:39+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 770,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+      "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "published": "2026-12-21T02:00:16+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 586,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+      "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-20T15:40:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 373,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-21T10:51:04+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-20T16:23:27+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Hezbollah Holds Mass Beirut Protest As Stand-Off With Government Intensifies",
+     "parts": {
+      "happened": [
+       {
+        "text": "Tens of thousands of supporters of the Lebanese Shia armed group Hezbollah gathered in central Beirut on Sunday to protest against government efforts to disarm the group.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "During the demonstration, Hezbollah chief Naim Qassem declared that there were no limits to the mobilisation until the group's goals were achieved.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "As the crowds dispersed following the rally, gunfire broke out and one person was killed.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The military later announced that a suspect had been arrested in connection with the shooting.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Hezbollah is an Iran-backed political and armed group created in the 1980s during Israel's occupation of Lebanon in the Lebanese civil war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The current confrontation escalated after the government referred the seizure of smuggled Hezbollah explosives to the country's highest security court and banned the group's military activities.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The authorities have vowed to disarm the militia following a framework agreement backed by the United States and Israel.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Some individuals in Lebanon feared that the shooting incident could trigger wider sectarian tensions.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Hezbollah stated that it would not be pulled into sedition or allow criminals to achieve their goals.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The sources note that it was not immediately clear what sparked the fatal shooting near the Sunni-majority district.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Authorities have not publicly identified the individual arrested for the shooting.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Amal Movement",
+       "definition": "A prominent political and paramilitary organisation representing Lebanon's Shia community."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.0",
+        "text": "Prime Minister Nawaf Salam warned that citizens must unite to prevent further bloodshed and stated that the government would not back down from its decisions.",
+        "why": [
+         "partial",
+         "The evidence records the call for unity, but lacks the government's refusal to back down."
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+       "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+       "excerpt": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+       "kind": "reporting",
+       "published": "2026-12-20T16:23:27+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+       "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
+       "kind": "reporting",
+       "published": "2026-12-20T15:40:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "1f0ca4442a",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "valli",
+     "seasons",
+     "you",
+     "boys"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+      "link": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+      "published": "2026-12-21T09:03:43+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1137,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Soundtrack für Generationen - Four-Seasons-Sänger Frankie Valli gestorben",
+      "link": "https://www.tagesschau.de/kultur/saenger-frank-valli-tot-four-seasons-100.html",
+      "published": "2026-12-21T07:33:35+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 379,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+      "link": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T06:02:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 377,
+      "id": "S3"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T05:35:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 538,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-21T12:31:25+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "error": "only 113 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Frankie Valli, Four Seasons Frontman, Dies Aged 92",
+     "parts": {
+      "happened": [
+       {
+        "text": "Earlier in the month, Valli had been admitted to a Los Angeles hospital for treatment of undisclosed health issues.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "After early iterations with the Variety Trio and the Four Lovers, Valli formed the Four Seasons alongside members including keyboarder Bob Gaudio.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The group achieved widespread fame with numerous hit records defined by Valli's distinctive falsetto voice, inspiring the hit Broadway musical Jersey Boys.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Family members and bandmates paid tribute to Valli's unique musical legacy, with Bob Gaudio stating that he had lost an irreplaceable partner and friend.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Four Seasons established a lasting global presence, selling an estimated 100 million records worldwide and gaining induction into both the Rock and Roll Hall of Fame and the New Jersey Hall of Fame.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "According to the sources, the family has not officially confirmed the specific cause of death.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Falsetto",
+       "definition": "A vocal singing method that allows a singer to produce notes higher than their natural modal voice range."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Born Francis Stephen Castelluccio in New Jersey in 1934, Valli grew up in an Italian family in a housing project and initially worked in construction and the floral industry before pursuing music.",
+        "why": [
+         "number(s) not in evidence: 1934"
+        ]
+       },
+       {
+        "id": "happened.0",
+        "text": "Frankie Valli, the frontman of the vocal pop group the Four Seasons, died at the age of 92 at his home.",
+        "why": [
+         "partial",
+         "Evidence mentions he died, but does not explicitly state he died at his home."
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "The news was announced by the Valli family and the Four Seasons Organization on Sunday 20 December, noting that he passed away surrounded by his family and closest friends.",
+        "why": [
+         "partial",
+         "Evidence does not mention that he passed away surrounded by family and friends."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+       "link": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+       "excerpt": "Leader of band whose chart-topping story became a smash musical and a Clint Eastwood-directed film was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedelia, disco … …",
+       "kind": "reporting",
+       "published": "2026-12-21T09:03:43+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+       "link": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.",
+       "kind": "reporting",
+       "published": "2026-12-21T06:02:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2.8,
+     "region": "mena",
+     "adjustments": [
+      "same region as 1 chosen"
+     ]
+    },
+    "id": "81278ca7ef",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "eisenkot",
+     "netanyahu",
+     "israeli",
+     "arab"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+      "link": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+      "published": "2026-12-21T11:25:43+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 989,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+      "link": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-20T15:15:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 611,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "link": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "published": "2026-12-20T14:31:02+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 990,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Mass Protests Shake Israel Following Change of Government",
+     "parts": {
+      "happened": [
+       {
+        "text": "Violent protests organised by former Prime Minister Benjamin Netanyahu erupted in Tel Aviv and other Israeli cities, leaving 43 police officers injured and resulting in dozens of arrests.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Prime Minister Gadi Eisenkot condemned the unrest and vowed not to surrender to the violence.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Gadi Eisenkot, the new Israeli prime minister and former military chief, formed a coalition government that relies on parliamentary support from parties representing Israel's Arab minority.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Benjamin Netanyahu, Eisenkot's predecessor, has called for nationwide demonstrations to challenge the new administration's legitimacy.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Arab citizens make up 20 percent of Israel's population.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Analysts suggest that Netanyahu aims to make the government's parliamentary alliance appear politically toxic in order to force defections and trigger new elections.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Observers warn that the ongoing street chaos creates a perilous environment that could spark further conflict.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Experts question whether Prime Minister Eisenkot possesses the political will and leadership required to navigate the crisis.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral legislature and national parliament of Israel."
+      },
+      {
+       "term": "Ra'am",
+       "definition": "A political party representing Palestinian citizens of Israel within the Israeli parliament."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.0",
+        "text": "It remains unclear whether Netanyahu can secure enough parliamentary defections to dissolve the legislature.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "Demonstrators blocked major highways, set fires, hurled rocks and pyrotechnics, and targeted Palestinian citizens of Israel with violence.",
+        "why": [
+         "partial",
+         "Evidence confirms the actions, but the claim presents these as facts instead of attributed reports."
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "Public security minister Yair Golan accused Netanyahu of dragging the country toward civil war.",
+        "why": [
+         "partial",
+         "Golan said Netanyahu is dragging Israel toward civil war; the claim omits the attribution."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+       "link": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+       "excerpt": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’ The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in. …",
+       "kind": "reporting",
+       "published": "2026-12-20T14:31:02+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "0512edd1c5",
+    "significance": 2,
+    "outlets": [
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "weidel",
+     "china",
+     "chinese"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "AfD's Alice Weidel maintains questionable China contacts — report",
+      "link": "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-21T11:27:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 515,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+      "link": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
+      "published": "2026-12-21T04:00:14+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 1027,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Alice Weidel faces questions over long-term Chinese intelligence contacts",
+     "parts": {
+      "happened": [
+       {
+        "text": "Bavarian public broadcaster Bayerischer Rundfunk published a report detailing how Alice Weidel maintained contacts with a Chinese citizen over a decade.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The broadcaster obtained emails showing a Chinese citizen trying to arrange political exchanges and a long-term relationship with the German politician.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The correspondence began in February 2016 when Alice Weidel was a member of the national leadership of the Alternative for Germany, which had not yet gained seats in the federal parliament.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The contact person used his official email address from the German Chambers of Commerce Abroad, where he worked as an employee.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Experts cited by the broadcaster stated that the language used in the emails is typically deployed in espionage when a spy attempts to establish ties with a potential source.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Green Party parliamentarian Konstantin von Notz criticised Weidel's stance as naivety, gross ignorance or a defensive assertion, stating that there is a need for clarification.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "While Weidel's representative stated that there was no evidence of intelligence agency influence at any time, the Center for German Studies denied ever inviting Weidel to visit Beijing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The German Chambers of Commerce Abroad stated it is looking into the allegations that it may have employed a spy, noting that the man has not worked for them since 2023.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Alternative for Germany",
+       "definition": "A right-wing populist and nationalist political party in Germany."
+      },
+      {
+       "term": "German Chambers of Commerce Abroad",
+       "definition": "An organisation representing German business interests internationally to promote foreign trade."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 8,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "The text mentions the Center for German Studies without previously introducing what it is.",
+        "The phrase 'the allegations' in the final section refers to specific claims never explicitly summarized."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "AfD's Alice Weidel maintains questionable China contacts — report",
+       "link": "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Bavaria's public broadcaster has reviewed years of e-mails between Weidel and a man believed to have ties to Chinese intelligence. Weidel has denied that the correspondence is problematic.",
+       "kind": "reporting",
+       "published": "2026-12-21T11:27:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 8,
+  "items": 366,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}

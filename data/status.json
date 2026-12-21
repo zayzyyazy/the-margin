@@ -1,6 +1,6 @@
 {
  "feeds": {
-  "checked_at": "2026-12-20T10:37:17.387233+00:00",
+  "checked_at": "2026-12-21T12:41:47.204239+00:00",
   "reports": [
    {
     "name": "Bruegel",
@@ -11,6 +11,26 @@
     "items": 0,
     "newest": null,
     "error": "HTTP 403"
+   },
+   {
+    "name": "Crooked Timber",
+    "feed": "https://crookedtimber.org/feed/",
+    "bucket": "mind",
+    "ok": false,
+    "status": null,
+    "items": 0,
+    "newest": null,
+    "error": "<urlopen error timed out>"
+   },
+   {
+    "name": "Econbrowser",
+    "feed": "https://econbrowser.com/feed",
+    "bucket": "economy",
+    "ok": false,
+    "status": null,
+    "items": 0,
+    "newest": null,
+    "error": "<urlopen error timed out>"
    },
    {
     "name": "Import AI",
@@ -39,7 +59,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-18T11:00:00+00:00",
+    "newest": "2026-12-21T11:01:00+00:00",
     "error": null
    },
    {
@@ -69,7 +89,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-19T21:46:30+00:00",
+    "newest": "2026-12-21T12:00:51+00:00",
     "error": null
    },
    {
@@ -89,7 +109,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-18T22:13:43+00:00",
+    "newest": "2026-12-21T02:17:52+00:00",
     "error": null
    },
    {
@@ -133,23 +153,13 @@
     "error": null
    },
    {
-    "name": "Crooked Timber",
-    "feed": "https://crookedtimber.org/feed/",
-    "bucket": "mind",
-    "ok": true,
-    "status": 200,
-    "items": 15,
-    "newest": "2026-12-20T09:30:23+00:00",
-    "error": null
-   },
-   {
     "name": "Daily Nous",
     "feed": "https://dailynous.com/feed/",
     "bucket": "mind",
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-18T19:24:20+00:00",
+    "newest": "2026-12-21T11:30:00+00:00",
     "error": null
    },
    {
@@ -160,16 +170,6 @@
     "status": 200,
     "items": 10,
     "newest": "2026-12-11T09:00:00+00:00",
-    "error": null
-   },
-   {
-    "name": "Econbrowser",
-    "feed": "https://econbrowser.com/feed",
-    "bucket": "economy",
-    "ok": true,
-    "status": 200,
-    "items": 10,
-    "newest": "2026-12-20T00:06:26+00:00",
     "error": null
    },
    {
@@ -219,7 +219,7 @@
     "ok": true,
     "status": 200,
     "items": 7,
-    "newest": "2026-12-20T09:00:26+00:00",
+    "newest": "2026-12-21T12:00:24+00:00",
     "error": null
    },
    {
@@ -229,7 +229,7 @@
     "ok": true,
     "status": 200,
     "items": 25,
-    "newest": "2026-12-19T16:36:37+00:00",
+    "newest": "2026-12-20T19:41:31+00:00",
     "error": null
    },
    {
@@ -329,7 +329,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-18T13:10:00+00:00",
+    "newest": "2026-12-21T10:00:00+00:00",
     "error": null
    },
    {
@@ -349,7 +349,7 @@
     "ok": true,
     "status": 200,
     "items": 15,
-    "newest": "2026-12-20T08:41:46+00:00",
+    "newest": "2026-12-21T09:57:30+00:00",
     "error": null
    },
    {
@@ -369,7 +369,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-19T15:00:00+00:00",
+    "newest": "2026-12-20T15:00:00+00:00",
     "error": null
    },
    {
@@ -379,7 +379,7 @@
     "ok": true,
     "status": 301,
     "items": 10,
-    "newest": "2026-12-20T08:00:00+00:00",
+    "newest": "2026-12-21T11:00:00+00:00",
     "error": null
    },
    {
@@ -419,7 +419,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-18T11:01:00+00:00",
+    "newest": "2026-12-21T11:00:00+00:00",
     "error": null
    },
    {
@@ -439,7 +439,7 @@
     "ok": true,
     "status": 200,
     "items": 12,
-    "newest": "2026-12-17T11:00:00+00:00",
+    "newest": "2026-12-21T11:00:00+00:00",
     "error": null
    },
    {
@@ -459,7 +459,7 @@
     "ok": true,
     "status": 200,
     "items": 50,
-    "newest": "2026-12-19T14:00:00+00:00",
+    "newest": "2026-12-21T12:00:00+00:00",
     "error": null
    },
    {
@@ -469,7 +469,7 @@
     "ok": true,
     "status": 200,
     "items": 30,
-    "newest": "2026-12-19T23:56:01+00:00",
+    "newest": "2026-12-20T22:50:17+00:00",
     "error": null
    },
    {
@@ -479,7 +479,7 @@
     "ok": true,
     "status": 200,
     "items": 50,
-    "newest": "2026-12-18T15:27:52+00:00",
+    "newest": "2026-12-21T12:38:26+00:00",
     "error": null
    },
    {
@@ -509,7 +509,7 @@
     "ok": true,
     "status": 200,
     "items": 50,
-    "newest": "2026-12-20T00:00:00+00:00",
+    "newest": "2026-12-21T00:00:00+00:00",
     "error": null
    },
    {
@@ -518,25 +518,25 @@
     "bucket": "economy",
     "ok": true,
     "status": 200,
-    "items": 67,
-    "newest": "2026-12-20T10:22:20+00:00",
+    "items": 62,
+    "newest": "2026-12-21T12:26:40+00:00",
     "error": null
    }
   ]
  },
  "last_attempt": {
-  "at": "2026-12-20T10:37:17.387233+00:00",
-  "edition_date": "2026-12-20",
+  "at": "2026-12-21T12:41:47.204239+00:00",
+  "edition_date": "2026-12-21",
   "sources_active": 52,
-  "sources_ok": 50,
-  "items_fetched": 1344,
-  "candidates": 170,
+  "sources_ok": 48,
+  "items_fetched": 1314,
+  "candidates": 151,
   "result": "ok",
   "reason": null
  },
  "last_success": {
-  "at": "2026-12-20T10:37:17.387233+00:00",
-  "edition_date": "2026-12-20",
+  "at": "2026-12-21T12:41:47.204239+00:00",
+  "edition_date": "2026-12-21",
   "articles": 7
  }
 }
