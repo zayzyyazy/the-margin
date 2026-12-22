@@ -1,0 +1,939 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T12:27:41.003125+00:00",
+ "candidates": 171,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "3c07b3fd139c",
+   "title": "Machines I Built in My Sleep",
+   "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "source": "One Useful Thing",
+   "authors": [
+    "Ethan Mollick"
+   ],
+   "published": "2026-12-21T19:38:51+00:00",
+   "bucket": "ai",
+   "excerpt": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: “Figure out what I am typing. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 2808,
+   "access": "free",
+   "lang": "en",
+   "score": 4.923,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "a2b8f7e5c6c0",
+   "title": "Companies Race to Make Their Cochlear Implants Invisible",
+   "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Edd Gent"
+   ],
+   "published": "2026-12-21T14:00:01+00:00",
+   "bucket": "economy",
+   "excerpt": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.6,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "907433624ccf",
+   "title": "There is a transformative power in learning how to pause",
+   "link": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+   "source": "Psyche",
+   "authors": [
+    "Maya Peretzman"
+   ],
+   "published": "2026-12-22T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other - by Maya Peretzman …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.423,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "64abc8ab808c",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Erica Klarreich"
+   ],
+   "published": "2026-12-21T16:25:56+00:00",
+   "bucket": "discovery",
+   "excerpt": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.294,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "fbe9b9c0b02e",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "authors": [
+    "BrianKrebs"
+   ],
+   "published": "2026-12-21T23:05:56+00:00",
+   "bucket": "ai",
+   "excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 2225,
+   "access": "free",
+   "lang": "en",
+   "score": 4.855,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "f7a28fc897d5",
+   "title": "How to fight fascism, in the 1930s and today?",
+   "link": "https://crookedtimber.org/2026/12/21/how-to-fight-fascism-in-the-1930s-and-today/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Lisa Herzog"
+   ],
+   "published": "2026-12-21T09:53:36+00:00",
+   "bucket": "mind",
+   "excerpt": "The autumn of 2026 has been a roller-coaster for those of us following international politics – extreme right-wing and fascist forces* gaining ground in some places, their opponents in others, with no clear trend in sight. So when a book came out with the title “anti-fascist economics,” by German-American economist Isabella Weber, I urgently wanted …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 998,
+   "access": "free",
+   "lang": "en",
+   "score": 4.362,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "28ec343ac382",
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+   "source": "Ahead of AI",
+   "authors": [
+    "Sebastian Raschka, PhD"
+   ],
+   "published": "2026-12-21T23:10:40+00:00",
+   "bucket": "ai",
+   "excerpt": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.494,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "9e3baeed2d",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "israel",
+     "eisenkot",
+     "israeli",
+     "trump"
+    ],
+    "sources": [
+     {
+      "outlet": "tagesschau",
+      "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+      "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+      "published": "2026-12-22T11:47:00+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 511,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+      "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+      "published": "2026-12-22T07:02:18+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 980,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T22:44:35+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 938,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+      "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-22T05:30:27+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-22T05:00:41+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Palestinian man saves puppy after Israeli demolition",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-22T03:58:42+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
+      "kind": "opinion",
+      "published": "2026-12-22T11:41:12+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israel's Prime Minister Eisenkot meets Trump in Florida",
+     "parts": {
+      "happened": [
+       {
+        "text": "Israeli Prime Minister Gadi Eisenkot travelled to Mar-a-Lago in Florida for his first personal meeting with United States President Donald Trump.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Concurrently, Israeli military strikes in Gaza killed at least seven Palestinians, according to first responders and health officials.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Domestic opponents, led by Mr Netanyahu, have campaigned against the new government, holding protests and alleging plans to repeal the Nation-State Law and shutter right-wing media outlets.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Mr Eisenkot has vowed to end Hamas rule in Gaza within eighteen months, using either President Trump's peace plan or military measures.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "According to US Senator Chris Coons, unconditional support for Israel is eroding among Democrats in Washington, pointing towards a new normality in bilateral relations.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The sources report that how Washington and Jerusalem intend to proceed in Gaza remains open.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Chief of the General Staff",
+       "definition": "The professional head of the armed forces of a nation."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "Ahead of the visit, Mr Eisenkot stated that the encounter would be a very brief meeting with a tight schedule aimed at advancing Israel's national and security interests.",
+        "why": [
+         "partial",
+         "Evidence does not confirm the goal to advance interests was part of the brief meeting statement."
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Mr Eisenkot, a former Israeli chief of the general staff, succeeded former Prime Minister Benjamin Netanyahu after a period of turbulent relations between the United States and Israel.",
+        "why": [
+         "partial",
+         "The evidence does not confirm he succeeded Netanyahu."
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "The wider conflict in Gaza was triggered by a Hamas-led attack on southern Israel on 7 October 2023, resulting in widespread casualties and displacement.",
+        "why": [
+         "partial",
+         "Claim lacks the 'about' hedge when stating the number of deaths."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Analyst Chuck Freilich stated that the most important goal of the meeting is to build a personal relationship, and noted that President Trump may seek a change in West Bank policy to help revive normalization talks with Saudi Arabia.",
+        "why": [
+         "partial",
+         "Evidence does not mention the analyst linking the meeting to revival of Saudi normalization talks."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "The implementation details and the exact diplomatic path for resolving the stalled peace plan remain subject to ongoing discussions between Israeli officials and international representatives.",
+        "why": [
+         "unsupported",
+         "The evidence does not confirm ongoing discussions on these specific path details."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+       "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+       "excerpt": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+       "kind": "reporting",
+       "published": "2026-12-22T05:00:41+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+       "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+       "kind": "reporting",
+       "published": "2026-12-21T22:44:35+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "5aa6712924",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "alexander",
+     "great",
+     "greece",
+     "archaeologists"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "published": "2026-12-22T11:19:18+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 554,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Rare, massive mosaic unearthed at Alexander the Great's school",
+      "link": "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-22T09:21:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 303,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-21T17:59:27+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 304,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Massive ancient mosaic discovered at school of Aristotle",
+     "parts": {
+      "happened": [
+       {
+        "text": "Archaeologists in northern Greece have unearthed a 150 square metre mosaic floor made from thousands of tiny natural pebbles at the site of the ancient Royal Gymnasium of Mieza.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Greece's Culture Minister Lina Mendoni described the fourth century BC find as one of the finest surviving classical artworks.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "King Philip II of Macedon established the school in 343 BC and recruited the philosopher Aristotle to tutor his 13-year-old son Alexander along with other noble youths.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Roman army ransacked and destroyed the Mieza gymnasium in 148 BC, and the resulting debris sealed the mosaic for over two millennia.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Alexander later built a vast empire stretching from Greece to India before dying in Babylon in 323 BC at the age of 32.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [],
+      "uncertain": [
+       {
+        "text": "The remaining half of the mosaic is scheduled to be excavated during the next phase of the dig.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Andron",
+       "definition": "A formal men's banquet hall in an ancient Greek home or building."
+      },
+      {
+       "term": "Gymnasium",
+       "definition": "An ancient Greek institution that served as a centre for both physical athletics and academic learning."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.1",
+        "text": "Mendoni stated that the find enriches our knowledge of the art, architecture and educational function of the building.",
+        "why": [
+         "quote not found in S3"
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "Conservators have so far cleared roughly half of the ancient floor.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "The artwork, which features a central white flower and golden nymphs, was found buried beneath a protective layer of soil, ash and salts.",
+        "why": [
+         "unsupported",
+         "Evidence mentions a central white flower and nymphs, but not their color or material."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "According to the Greek culture ministry, the discovery sheds new light on the architecture, artistic standards and educational activities of the royal gymnasium.",
+        "why": [
+         "contradicted",
+         "The source attributes this information to the Greek daily Kathimerini, not the ministry."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+       "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+       "excerpt": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era. …",
+       "kind": "reporting",
+       "published": "2026-12-22T11:19:18+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Rare, massive mosaic unearthed at Alexander the Great's school",
+       "link": "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.",
+       "kind": "reporting",
+       "published": "2026-12-22T09:21:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2.8,
+     "region": "mena",
+     "adjustments": [
+      "same region as 1 chosen"
+     ]
+    },
+    "id": "2d013abb9a",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "iran",
+     "iranians",
+     "iraqi",
+     "iraq"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+      "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+      "published": "2026-12-22T10:54:11+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 640,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Iran vows revenge over 'assassinations' in Iraq",
+      "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-22T10:48:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 386,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T06:00:17+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1390,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Iran Blames US for Iraq Strike Killing Four",
+     "parts": {
+      "happened": [
+       {
+        "text": "A drone attack on a civilian vehicle in southern Iraq killed four people, including three Iranians and a commander in the Iraqi armed group Kataib Hezbollah.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Iran's Ministry of Foreign Affairs accused the United States of carrying out a terrorist attack and a blatant violation of Iraq's sovereignty.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, promised painful revenge against the country's enemies.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "US officials speaking anonymously told the news website Axios that US forces carried out the strike.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Iraq is home to many armed militias, several of which grew to prominence in 2014 to fight the Islamic State group.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Ali al-Zaidi took office as Iraqi prime minister in May and has faced pressure from the Trump administration to rein in Iran-backed Shiite militias.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Al Jazeera journalist Rania Qassemi reported that the attack could signal a return to a shadow war fought through assassinations rather than full confrontation.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Political analyst Bassam al-Qazwini stated that the presence of high-value targets gives foreign powers a pretext for strikes, undermining Iraqi sovereignty.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Iranian Foreign Ministry warned that it will use all available means to defend its rights and interests against the United States.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "These developments highlight Iraq's difficult position in balancing its diplomatic relations between the United States and Iran.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Kataib Hezbollah listed four names of those killed without specifying their nationalities.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Kataib Hezbollah",
+       "definition": "An armed political and military organisation operating within Iraq."
+      },
+      {
+       "term": "Supreme National Security Council",
+       "definition": "An Iranian state body responsible for formulating national security and defence policies."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.3",
+        "text": "The latest strike occurred amid ongoing tensions between the Iraqi government and armed factions over disarmament and airspace control.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "Kataib Hezbollah is a pro-Iran faction operating within Iraq.",
+        "why": [
+         "partial",
+         "The claim is stated as a fact but lacks the necessary attribution as required by the prompt."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "Authorities are still working to definitively establish the exact cause of the vehicle explosion and confirm all victims' identities.",
+        "why": [
+         "partial",
+         "Evidence does not confirm they are working to confirm 'all' victims' identities as stated."
+        ]
+       },
+       {
+        "id": "uncertain.2",
+        "text": "The Badr parliamentary bloc noted that the killed Iranians were advisers without specifying their exact identity, reporting lines or precise nature of work.",
+        "why": [
+         "partial",
+         "The claim states the bloc noted something as fact, but lacks attribution to the reporter/source."
+        ]
+       },
+       {
+        "id": "uncertain.3",
+        "text": "It remains unclear how Tehran will choose to respond to the strike or whether it will act within the same grey zone.",
+        "why": [
+         "partial",
+         "This is stated as fact rather than an attributed summary of the reporter's questions."
+        ]
+       }
+      ],
+      "checked": 15,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+       "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+       "excerpt": "Tehran accuses US of carrying out attack on a vehicle in Dhi Qar as Iraq's prime minister orders an investigation.",
+       "kind": "reporting",
+       "published": "2026-12-22T10:54:11+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Iran vows revenge over 'assassinations' in Iraq",
+       "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
+       "kind": "reporting",
+       "published": "2026-12-22T10:48:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "dfffaa343f",
+    "significance": 2,
+    "outlets": [
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "china",
+     "congress",
+     "ministry",
+     "nvidia"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T11:42:30+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1096,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "US Congress approves restrictions on AI chip exports",
+      "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-22T06:45:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 620,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US Congress Passes Strict New Export Laws for Advanced AI Chips",
+     "parts": {
+      "happened": [
+       {
+        "text": "The United States House of Representatives passed legislation on Monday in a 331-0 vote to restrict sales of advanced artificial intelligence chips overseas.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The legislation follows a scandal involving Nvidia, an artificial intelligence chip giant whose chief executive Jensen Huang revealed he had an affair with a businesswoman suspected of being a Chinese spy.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Lawmakers from both the Republican and Democratic parties backed the controls amid concerns that advanced technology is being illegally diverted to China.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "ASML stated that the rules could further disrupt global supply chains for chips, exacerbate shortages and negatively impact economies.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "President Donald Trump has not indicated whether he will sign the bill into law.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Artificial Intelligence chip",
+       "definition": "A specialised microchip designed to process the heavy computational workloads required for machine learning and artificial intelligence systems."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The package requires businesses to track products to stop smuggling and forces allies to align chipmaking equipment restrictions with the United States.",
+        "why": [
+         "partial",
+         "The evidence confirms tracking requirements but does not mention forcing allies to align equipment restrictions."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "The European Commission and European Council warned that the laws would harm European economies, with Bernd Lange stating the legislation threatens the existence of some European companies.",
+        "why": [
+         "partial",
+         "Evidence attributes these statements to Bernd Lange, not the European Commission or Council."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "It remains to be seen whether the European Union and the United Kingdom will successfully secure a carveout from the new rules.",
+        "why": [
+         "partial",
+         "The claim states this as fact, but it is an opinion attributed to a policy consultant."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+       "kind": "reporting",
+       "published": "2026-12-22T11:42:30+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 11,
+  "items": 370,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
