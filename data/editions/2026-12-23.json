@@ -1,0 +1,902 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T12:01:25.850752+00:00",
+ "candidates": 173,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "99a85a265caf",
+   "title": "AI’s Next New Thing Could Be an Old Idea",
+   "link": "https://spectrum.ieee.org/recurrent-neural-network",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Matthew Hutson"
+   ],
+   "published": "2026-12-22T14:00:01+00:00",
+   "bucket": "ai",
+   "excerpt": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recently, something surprising has happened. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.56,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "66d8c4f08bfa",
+   "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+   "link": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/",
+   "source": "Liberty Street Economics",
+   "authors": [
+    "Anna Snider"
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "In 2026, the most-read posts on Liberty Street Economics shared a common theme: who bears the costs, and who reaps the rewards, in a changing U.S. economy? Two of our top posts examined the tariffs introduced in 2025-26 and found that U.S. importers and consumers, not foreign exporters, were paying about 90 percent of the cost, with the effects passing through to consumer prices. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1035,
+   "access": "free",
+   "lang": "en",
+   "score": 4.239,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "71a0bd373091",
+   "title": "The Terrible Two",
+   "link": "https://www.astralcodexten.com/p/the-terrible-two",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-22T21:45:26+00:00",
+   "bucket": "mind",
+   "excerpt": "Previously: In The Long Run, We’re All Dad, The Mistakes Are All Waiting To Be Made, The Innocent And The Beautiful Have No Enemy But Time, The Twins Join The Linguistic-Symbolic Order, The Permanent Emergency, Chip Off The Old Block I. My twins celebrated their third birthday last week. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 2572,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.089,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "d1855f50d8f2",
+   "title": "Kai: a voice companion for making sense of hormonal transitions",
+   "link": "https://blog.arduino.cc/2026/12/22/kai-a-voice-companion-for-making-sense-of-hormonal-transitions/",
+   "source": "Arduino Blog",
+   "authors": [
+    "Arduino Team"
+   ],
+   "published": "2026-12-22T12:50:03+00:00",
+   "bucket": "discovery",
+   "excerpt": "A symptom you cannot name is hard to bring to a doctor. For people going through a hormonal transition, whether gender-affirming therapy, a change in contraception, PMOS, endometriosis or menopause, the gap between feeling something and being able to describe it can last for years. Kai is a small, voice-based companion designed to help close …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1353,
+   "access": "free",
+   "lang": "en",
+   "score": 3.7,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "069c7c60f2bd",
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "source": "Latent Space",
+   "authors": [
+    "Basil Chatha"
+   ],
+   "published": "2026-12-21T19:58:55+00:00",
+   "bucket": "ai",
+   "excerpt": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 16648,
+   "access": "free",
+   "lang": "en",
+   "score": 4.357,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "18ddc40c2c9b",
+   "title": "The last heresy",
+   "link": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+   "source": "Psyche",
+   "authors": [
+    "Olivia Richter"
+   ],
+   "published": "2026-12-23T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem - by Olivia Richter …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.823,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "f8c40d55d91e",
+   "title": "This astrophysicist’s techniques could reveal the very first stars",
+   "link": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Jonathan O'Callaghan"
+   ],
+   "published": "2026-12-23T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoctoral …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1394,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.088,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "f95682efb0",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "ukraine",
+     "russian",
+     "kyiv",
+     "russia"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "published": "2026-12-23T10:50:06+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 524,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T10:15:38+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 774,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+      "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-23T06:21:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 478,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-23T09:22:23+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-23T06:02:00+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
+      "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-23T04:04:00+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "link": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+      "kind": "reporting",
+      "published": "2026-12-23T02:16:54+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine claims first successful use of its own ballistic missile",
+      "link": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-22T19:58:00+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "kind": "analysis",
+      "published": "2026-12-22T20:04:03+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "error": "only 49 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Russian Strikes Hit Ukrainian Cities Ahead of Christmas Truce",
+     "parts": {
+      "happened": [
+       {
+        "text": "In the capital city of Kyiv, residential buildings and infrastructure sites were hit by ballistic missiles following an initial wave of jet-powered drones.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Strikes in the southern city of Zaporizhzhia killed seven people, including a mother and her two daughters.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Moscow launched its full-scale invasion of Ukraine in 2022, and Russian forces have repeatedly targeted energy grids and civilian infrastructure during the winter months.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ukrainian President Volodymyr Zelenskyy said that the agreed ceasefires offer a potential path to stop the war permanently and negotiate peace.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Ukrainian officials stated that the systematic bombardment of power supplies is intended to force a mass civilian exodus over the winter.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unclear whether the temporary truces will hold, as previous ceasefires during the conflict have frequently seen reported violations from both sides.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The broader impact of Ukraine's domestically produced ballistic missile remains open, depending entirely on how quickly Kyiv can scale up manufacturing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ballistic missile",
+       "definition": "A powered projectile that follows a parabolic trajectory to deliver a payload over a target."
+      },
+      {
+       "term": "Ceasefire",
+       "definition": "A temporary suspension of fighting agreed upon by opposing military forces."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.0",
+        "text": "Russian missile and drone strikes killed at least 10 people across Ukraine and left hundreds of thousands of households without power hours before a scheduled Christmas truce.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "The latest attacks occurred ahead of the first of three short ceasefires brokered by the United States to coincide with Christmas, the new year and Russian Orthodox Christmas.",
+        "why": [
+         "partial",
+         "Evidence mentions the ceasefires were agreed by Moscow and Kyiv, not brokered by the United States."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+       "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a \"massive strike.\"",
+       "kind": "reporting",
+       "published": "2026-12-23T06:21:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+       "link": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+       "excerpt": "Ukrainian president hails ‘100% effective strike’ using domestically produced missile, IMF says current debt levels ‘unsustainable’. What we know on day 1,764 Ukraine has struck a Russian military target with a locally manufactured ballistic missile for the first time, Ukrainian president Volodymyr Zelenskyy said Tuesday. Ukraine has raced to develop its capabilities since Russia’s full-scale invasion nearly five years ago. …",
+       "kind": "reporting",
+       "published": "2026-12-23T02:16:54+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.5,
+     "region": "mena",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "2632b6e6ef",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "iran",
+     "eisenkot",
+     "trump",
+     "israel"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
+      "published": "2026-12-23T10:07:28+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 973,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+      "published": "2026-12-23T01:22:53+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 402,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "published": "2026-12-23T00:57:38+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 723,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+      "link": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-22T22:22:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 607,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "tagesschau",
+      "title": "Bei Treffen mit Israels Premier Eisenkot bekräftigt US-Präsident Trump das Ende der Militärhilfe für Israel",
+      "link": "https://www.tagesschau.de/video/video-1706056.html",
+      "kind": "reporting",
+      "published": "2026-12-23T11:16:26+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+      "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-23T10:06:54+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+      "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-23T08:42:43+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-23T07:55:25+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-22T22:17:03+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+      "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+      "kind": "reporting",
+      "published": "2026-12-22T18:01:51+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "tagesschau",
+      "link": "https://www.tagesschau.de/video/video-1706056.html",
+      "error": "only 26 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Trump and Eisenkot discuss Iran strategy at Mar-a-Lago",
+     "parts": {
+      "happened": [
+       {
+        "text": "United States President Donald Trump and Israel's new Prime Minister Gadi Eisenkot held their first face-to-face meeting at Trump's Mar-a-Lago estate in Florida.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Trump stated that Washington had no immediate plans for further military action against Iran, noting that the country was severely weakened.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Eisenkot distanced himself from his predecessor's approach by telling reporters that an aerial campaign cannot bring down the Iranian regime.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Gadi Eisenkot took office as Israel's prime minister on December 10, following an election defeat that unseated Benjamin Netanyahu.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "The United States and Israel launched a war against Iran nearly ten months prior to the meeting, which inflicted extensive damage and killed thousands of people.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Benjamin Netanyahu has since stoked protests against the new government and recently claimed that an Israeli strike against Iran had been prepared on his last day in office.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Analyst Luciano Zaccara told Al Jazeera that both governments appeared reluctant to engage in another large-scale military confrontation due to the difficulties of containing a war.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Analyst Serhan Afacan told Al Jazeera that Washington's interest in alternative pressure reflects President Trump's desire to accelerate the process and prevent Tehran from buying time.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The shift in leadership may allow Washington greater latitude to pursue economic coercion and targeted operations against Iran's leadership and strategic capabilities.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Responsibility for a recent car bombing in Safadasht has yet to be established.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Analysts state there is no guarantee that Tehran's response to covert operations would remain limited given previous warnings.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Whether Benjamin Netanyahu is deliberately trying to sabotage the new government remains a point of political discussion.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Islamic Revolutionary Guard Corps",
+       "definition": "A multi-service paramilitary branch of the Iranian armed forces tasked with internal security and defence."
+      },
+      {
+       "term": "Hamas",
+       "definition": "A Palestinian Sunni-Islamic fundamentalist, militant and nationalist organization."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.3",
+        "text": "During the discussions, Trump also urged Eisenkot to withdraw Israeli soldiers from Syria and discussed the implementation of his 20-point plan for Gaza.",
+        "why": [
+         "number(s) not in evidence: 20"
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+       "excerpt": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+       "kind": "reporting",
+       "published": "2026-12-23T07:55:25+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+       "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+       "excerpt": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. …",
+       "kind": "reporting",
+       "published": "2026-12-23T00:57:38+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "63d179c732",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "serbia",
+     "dejan",
+     "list",
+     "serbian"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Serbia's Student List nominates economics professor as prime minister",
+      "link": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-23T11:56:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 262,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "link": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "published": "2026-12-23T09:41:01+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 497,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:03:46+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 891,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Serbia's Student Movement Nominates Dejan Soskic for Prime Minister",
+     "parts": {
+      "happened": [
+       {
+        "text": "Serbia's Student List has nominated Dejan Soskic, an economics professor at the University of Belgrade and former central bank governor, to be the next prime minister.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Soskic will now present his government programme and cabinet lineup to parliament for an endorsement vote, which is expected to pass comfortably given the movement controls 140 seats.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [],
+      "matters": [
+       {
+        "text": "Soskic argues that prudent public finances will create a stable foundation for the economy and for a permanent increase in wages and pensions.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The cause of the fatal blast at the Prva Iskra explosives factory remains unclear, though authorities have not ruled out sabotage.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "While US intelligence reportedly assessed that Russia's GRU military intelligence directorate was behind the factory explosion, the Kremlin has categorically denied any involvement.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "National Bank of Serbia",
+       "definition": "The central bank responsible for monetary policy and currency stability in the country."
+      },
+      {
+       "term": "GRU",
+       "definition": "The foreign military intelligence agency of the Russian Federation."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.1",
+        "text": "Military analyst Aleksandar Radić stated that at least 75 percent of staff at Serbia's domestic and military intelligence agencies should be sacked to clear out Russian and foreign influence.",
+        "why": [
+         "quote not found in S3"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "The student movement voted for the nominee in the early hours of Wednesday following nearly two months of discussions after their October election victory.",
+        "why": [
+         "partial",
+         "Evidence mentions two years of rallies, not nearly two months of discussions."
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "The grassroots, leaderless Student List won a decisive majority in October's parliamentary elections, capping nearly two years of anti-corruption rallies that overhauled a political system dominated for over a decade by Aleksandar Vucic.",
+        "why": [
+         "partial",
+         "Evidence mentions the victory but does not explicitly state it capped two years of rallies."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Dejan Soskic served as governor of the National Bank of Serbia from 2010 until his resignation in August 2012 in protest at legislative amendments that he argued compromised the institution's independence.",
+        "why": [
+         "partial",
+         "Evidence states he resigned in 2012 but does not include the details about legislative amendments."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Serbia's Student List nominates economics professor as prime minister",
+       "link": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.",
+       "kind": "reporting",
+       "published": "2026-12-23T11:56:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "africa",
+     "adjustments": []
+    },
+    "id": "8473362c7b",
+    "significance": 2,
+    "outlets": [
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "ebola",
+     "kenya",
+     "congo",
+     "o'hara"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T11:09:01+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 481,
+      "id": "S1"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Kenya: Ebola outbreak over, says Health Ministry",
+      "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-23T06:32:00+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-22T07:35:32+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "DW",
+      "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+      "error": "only 175 words readable"
+     }
+    ],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+       "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+       "kind": "reporting",
+       "published": "2026-12-23T11:09:01+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Kenya: Ebola outbreak over, says Health Ministry",
+       "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.",
+       "kind": "reporting",
+       "published": "2026-12-23T06:32:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "only 1 readable report(s)"
+   }
+  ],
+  "clusters_found": 11,
+  "items": 371,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
