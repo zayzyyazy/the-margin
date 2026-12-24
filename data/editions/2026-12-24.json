@@ -1,0 +1,753 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T12:10:48.314018+00:00",
+ "candidates": 164,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "bb740777bfff",
+   "title": "Guarding the Planet from Solar Storms",
+   "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Tereza Pultarova"
+   ],
+   "published": "2026-12-23T14:00:01+00:00",
+   "bucket": "discovery",
+   "excerpt": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.523,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b8e71322cdd9",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-24T08:09:05+00:00",
+   "bucket": "ai",
+   "excerpt": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage). OpenAI says the incident prompted a new requirement. Every research job involving inference now needs an approved safety case. Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 9248,
+   "access": "free",
+   "lang": "en",
+   "score": 4.424,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "883d8217b3f1",
+   "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+   "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-23T14:03:49+00:00",
+   "bucket": "economy",
+   "excerpt": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 2946,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.355,
+   "why": [
+    "long-form",
+    "about the publisher"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "ffb5cb0ebc16",
+   "title": "What does it take to see the world with a skater’s eye?",
+   "link": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+   "source": "Psyche",
+   "authors": [
+    "Andrei A Buckareff & Brian Glenney"
+   ],
+   "published": "2026-12-24T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.023,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "120545a604a3",
+   "title": "The problem with crop-based jet fuel",
+   "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Casey Crownhart"
+   ],
+   "published": "2026-12-23T17:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 781,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.188,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "6d0ff4e0acc2",
+   "title": "The Year Mathematics Changed Forever",
+   "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "source": "Quanta Magazine",
+   "authors": [
+    "Emily Buder"
+   ],
+   "published": "2026-12-23T15:18:59+00:00",
+   "bucket": "discovery",
+   "excerpt": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.294,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "580cdb98d94d",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-23T23:55:15+00:00",
+   "bucket": "ai",
+   "excerpt": "Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.16,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "6791e9cbc2",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "israeli",
+     "gaza",
+     "israel",
+     "kitchen"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+      "published": "2026-12-24T10:46:42+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 304,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+      "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "published": "2026-12-23T16:12:28+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 673,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T15:26:37+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1091,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "World Central Kitchen Chef Pressures Israel on Gaza Restrictions",
+     "parts": {
+      "happened": [
+       {
+        "text": "José Andrés, the chef who leads World Central Kitchen, pressed Israel's new government to loosen import restrictions that he says are worsening living conditions in Gaza.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The aid group now produces slightly more than 300,000 meals a day and employs local staff, but cost has forced it to close some kitchens.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "World Central Kitchen lost seven workers to Israeli airstrikes in 2024.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "A new Israeli government under Gadi Eisenkot has recently taken office.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The humanitarian crisis in Gaza unfolds against a backdrop of prolonged conflict and strict border controls.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "matters": [
+       {
+        "text": "José Andrés stated that import restrictions make life in Gaza scarce and super expensive, noting that a single lighter could cost up to $20.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "These logistical strains threaten the viability of humanitarian operations in the territory.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "José Andrés said he heard no firm commitment or timeline from the Israeli government regarding the easing of restrictions, although more hands-on talks with the military aid coordination agency Cogat had been offered.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Israel's new government has made Hamas disarmament a condition for progress on reconstruction, leaving it unclear whether any easing of supplies could come first.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "World Central Kitchen",
+       "definition": "A non-profit organization that provides meals in the wake of natural disasters and conflicts."
+      },
+      {
+       "term": "Cogat",
+       "definition": "An Israeli military agency coordinating civilian activities and aid in the Palestinian territories."
+      },
+      {
+       "term": "Hamas",
+       "definition": "A Palestinian Islamist political and militant organization that governs the Gaza Strip."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "Meanwhile, an Israeli strike on a house in the Khan Younis refugee camp killed a Palestinian man and his wife while wounding their children.",
+        "why": [
+         "supported",
+         "This claim is accurate but is not related to the World Central Kitchen development."
+        ]
+       },
+       {
+        "id": "happened.3",
+        "text": "At al-Rantisi Specialised Hospital for Children, the second main generator stopped operating because of a lack of oil and filters for routine maintenance.",
+        "why": [
+         "supported",
+         "The statement matches the source, though it is unrelated to the main topic of WCK."
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "The power failure at al-Rantisi Specialised Hospital has shut an oxygen station supplying both al-Rantisi and the Gaza Eye Hospital, severely affecting incubators, intensive care, children's dialysis and emergency services.",
+        "why": [
+         "partial",
+         "The claim omits the evidence's hedge that effects are expected, stating them as certain occurrences."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+       "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+       "excerpt": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. …",
+       "kind": "reporting",
+       "published": "2026-12-23T16:12:28+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+       "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+       "excerpt": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+       "kind": "reporting",
+       "published": "2026-12-24T10:46:42+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "ac3770907e",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "serbia",
+     "list",
+     "soskic",
+     "belgrade"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+      "published": "2026-12-24T05:21:14+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 524,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Serbia's Student List nominates economics professor as prime minister",
+      "link": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-23T11:56:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 262,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-23T08:03:46+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 891,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Serbia's student movement nominates Dejan Soskic as prime minister",
+     "parts": {
+      "happened": [
+       {
+        "text": "Serbia's parliament speaker has asked former central bank Governor Dejan Soskic to form a government after the student movement chose him as its candidate.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Before taking office, Soskic still needs parliament to approve his Cabinet, though approval is widely expected because the Student List holds a comfortable majority of seats.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The Student List won a landslide victory on 25 October after nearly two years of anticorruption protests that ended more than a decade of political dominance by Aleksandar Vucic.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Dejan Soskic previously led the National Bank of Serbia from 2010 to 2012 before resigning in protest over legislative changes that he stated compromised its independence.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The student movement has stated that the new government will focus on rooting out corruption and restoring the rule of law and democracy.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Among the most urgent challenges facing the new administration is managing the aftermath of a major factory blast outside Belgrade that killed 20 people and forced thousands to evacuate.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The cause of the recent explosion at the explosives plant remains unclear, and authorities have not ruled out sabotage.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "National Bank of Serbia",
+       "definition": "The central monetary authority responsible for the nation's currency and financial stability."
+      },
+      {
+       "term": "Eurojust",
+       "definition": "An agency of the European Union for judicial cooperation in criminal matters."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The 59-year-old economics professor was nominated in the early hours of Wednesday following months of discussions.",
+        "why": [
+         "partial",
+         "The evidence mentions the nomination time but not 'following months of discussions'."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "Russia has denied any involvement in the incident, while separate reports and military analysts offer differing perspectives on foreign influence and security agency vetting.",
+        "why": [
+         "partial",
+         "The evidence lacks confirmation of military analysts offering perspectives on security agency vetting."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+       "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+       "excerpt": "Student movement that won October's election names Soskic its prime minister designate.",
+       "kind": "reporting",
+       "published": "2026-12-24T05:21:14+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Serbia's Student List nominates economics professor as prime minister",
+       "link": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.",
+       "kind": "reporting",
+       "published": "2026-12-23T11:56:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.5,
+     "region": "russia-ukraine",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "d0ac5549af",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "ukraine",
+     "russia",
+     "christmas",
+     "kyiv"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T10:53:36+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 615,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "published": "2026-12-24T10:10:38+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 656,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+      "link": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-24T09:50:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1631,
+      "id": "S3"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+      "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+      "published": "2026-12-24T08:25:13+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1357,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-24T05:45:04+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
+      "link": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect",
+      "kind": "reporting",
+      "published": "2026-12-24T02:24:07+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "kind": "reporting",
+      "published": "2026-12-23T17:21:09+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-23T13:17:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ukraine and allies press for extended holiday truce with Russia",
+     "parts": {
+      "happened": [
+       {
+        "text": "Ukraine and several European allies have called for a current 48-hour Christmas ceasefire with Russia to be extended across the festive period.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Ukrainian President Volodymyr Zelenskyy proposed making three separate two-day truces between now and Orthodox Christmas in January into one continuous break.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The three short holiday ceasefires, timed to coincide with Christmas, New Year and Orthodox Christmas, were brokered earlier in the month by the United States.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The UK, France, Germany, Italy, Poland and the European Commission stated that the holiday pause represents a unique opportunity to move towards a more permanent peace.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "US President Donald Trump expressed hope that the temporary breaks would allow both sides to build on progress and ultimately bring the war to an end.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": []
+     },
+     "terms": [
+      {
+       "term": "Kremlin",
+       "definition": "The fortified complex in Moscow that serves as the official seat of the Russian government and presidency."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The initial 48-hour pause in fighting began late on Wednesday following a heavy Russian aerial bombardment that killed dozens of people and damaged infrastructure.",
+        "why": [
+         "number(s) not in evidence: 48"
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Russia's full-scale invasion of Ukraine began in 2022, with successive winters marked by repeated Russian attacks against Ukrainian energy infrastructure.",
+        "why": [
+         "partial",
+         "Evidence confirms the invasion began in 2022 but does not mention winter infrastructure attacks."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "The Kremlin stated through its spokesman Dmitry Peskov that it had not discussed prolonging the truce beyond the three agreed periods.",
+        "why": [
+         "partial",
+         "Evidence mentions the Kremlin's stance but does not name Peskov as the speaker for this specific claim."
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "Both Kyiv and Moscow accused one another of violating the agreements, and regional officials reported casualties from ongoing drone strikes.",
+        "why": [
+         "partial",
+         "Evidence supports accusations of previous violations but does not confirm mutual violations during the current truce."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+       "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+       "excerpt": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks despite claims from Moscow that Kyiv broke the first 48-hour truce by launching hundreds of drone and artillery attacks. …",
+       "kind": "reporting",
+       "published": "2026-12-24T10:10:38+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+       "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+       "excerpt": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+       "kind": "reporting",
+       "published": "2026-12-24T05:45:04+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 10,
+  "items": 371,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped china, trump, beijing: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
