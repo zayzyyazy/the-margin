@@ -1,0 +1,943 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T11:58:24.807874+00:00",
+ "candidates": 152,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "d47f67edf316",
+   "title": "Humanoid Robots Take a Step Back From Legs",
+   "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Evan Ackerman"
+   ],
+   "published": "2026-12-24T14:00:03+00:00",
+   "bucket": "discovery",
+   "excerpt": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.488,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "2798b29d405d",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-24T22:58:15+00:00",
+   "bucket": "ai",
+   "excerpt": "dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.221,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a25826d801cf",
+   "title": "[AINews] The $100M market for your company's data",
+   "link": "https://latent.space/p/ainews-openhands-micro1/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-23T07:44:11+00:00",
+   "bucket": "economy",
+   "excerpt": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 8410,
+   "access": "free",
+   "lang": "en",
+   "score": 3.694,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "2a4a0ea3e3fa",
+   "title": "What Child Is This",
+   "link": "https://www.astralcodexten.com/p/what-child-is-this",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-24T20:48:59+00:00",
+   "bucket": "mind",
+   "excerpt": "I. In the Silmarillion, the archangel Aule went off-script and created a race of living beings without God’s authorization. By the usual logic of such things, this should have been somewhere between impossible and accursed. But God had mercy on Aule, breathed true souls into his creations, and they became the Dwarves, who loved goodness and beauty just like any other living creature. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 3885,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.089,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "a10cc4225107",
+   "title": "AI is giving people an extreme case of future shock",
+   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Lee Vinsel"
+   ],
+   "published": "2026-12-24T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 2495,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.067,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "98dedca5daf6",
+   "title": "The Well-Rounded Grad Student (guest post)",
+   "link": "https://dailynous.com/2026/12/23/the-well-rounded-grad-student-guest-post/",
+   "source": "Daily Nous",
+   "authors": [
+    "Justin Weinberg"
+   ],
+   "published": "2026-12-23T11:30:00+00:00",
+   "bucket": "mind",
+   "excerpt": "“Grad school is a real part of your life, not just a holding pen while you wait for real life to start.” As the end …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1302,
+   "access": "free",
+   "lang": "en",
+   "score": 3.533,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "475207ced326",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "source": "AWS Machine Learning Blog",
+   "authors": [
+    "Ritesh Chaman"
+   ],
+   "published": "2026-12-23T23:54:25+00:00",
+   "bucket": "ai",
+   "excerpt": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 2330,
+   "access": "free",
+   "lang": "en",
+   "score": 3.795,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "4b9fcccea4",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "china",
+     "trump",
+     "beijing",
+     "nvidia"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "published": "2026-12-25T08:54:51+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 709,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+      "published": "2026-12-25T07:40:55+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 282,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T14:25:11+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 748,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "US, China extend trade truce by six months amid AI chip tensions",
+      "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-24T03:37:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 387,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US and China extend trade truce amid new artificial intelligence chip export curbs",
+     "parts": {
+      "happened": [
+       {
+        "text": "United States President Donald Trump announced he will sign a bipartisan bill passed by Congress that tightens export controls on advanced artificial intelligence chips and chipmaking equipment.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "At the same time, Washington and Beijing agreed to extend their existing trade truce by six months to prevent further economic escalation.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "China strongly criticised the new chip legislation and threatened to take resolute countermeasures to protect Chinese companies.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The United States and China have been engaged in a major tussle for dominance in artificial intelligence and advanced semiconductor manufacturing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The two countries previously agreed to a trade pact in South Korea after an intense tariff war drove duties into triple digits.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Donald Trump and Chinese President Xi Jinping have held multiple high-level meetings this year to discuss economic ties.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The legislation requires chipmakers to implement strict tracking mechanisms and continually report location data to United States authorities.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The new rules could strain relations with American allies in Japan and Europe whose equipment manufacturers supply the semiconductor industry.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Donald Trump initially warned that signing the bill could disrupt the United States stock market and spark a large-scale trade war.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The specific nature of the countermeasures that Beijing will deploy in response to the United States legislation has not been detailed.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Semiconductor",
+       "definition": "A solid material whose electrical conductivity lies between that of a conductor and an insulator, vital for microchips."
+      },
+      {
+       "term": "Tariff",
+       "definition": "A tax imposed by a government on imported goods and services from other countries."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.0",
+        "text": "Analysts and former trade officials note it remains unknown whether the two nations can make substantive progress beyond the current truce status quo.",
+        "why": [
+         "partial",
+         "Claim states this as fact, but evidence reports it as an analyst's view."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+       "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+       "excerpt": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+       "kind": "reporting",
+       "published": "2026-12-25T08:54:51+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "tagesschau",
+       "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+       "link": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+       "excerpt": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+       "kind": "reporting",
+       "published": "2026-12-25T07:40:55+00:00",
+       "lang": "de"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.5,
+     "region": "russia-ukraine",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "c13d79609f",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "christmas",
+     "ukraine",
+     "russia",
+     "kyiv"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Georgia's surrogacy industry is booming, but at what cost?",
+      "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-25T10:51:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1064,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T09:57:25+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 757,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "published": "2026-12-25T07:26:31+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 957,
+      "id": "S3"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "published": "2026-12-25T02:59:32+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 871,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+      "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-25T10:03:00+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace",
+      "link": "https://www.theguardian.com/world/gallery/2026/dec/25/kyiv-christmas-ceasefire-ukrainians-war",
+      "kind": "reporting",
+      "published": "2026-12-25T05:00:46+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "The Guardian",
+      "link": "https://www.theguardian.com/world/gallery/2026/dec/25/kyiv-christmas-ceasefire-ukrainians-war",
+      "error": "only 73 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ukraine and Russia observe holiday truce amid conflicting claims",
+     "parts": {
+      "happened": [
+       {
+        "text": "A 48-hour ceasefire between Ukraine and Russia came into effect on Wednesday night, holding largely on Christmas Day ahead of its scheduled expiry.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Before the truce began, Russia launched large air attacks on Kyiv and other cities using dozens of missiles and hundreds of drones.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Russia launched its full-scale invasion of Ukraine in February 2022, and Moscow currently controls about 20% of Ukrainian territory.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Three short ceasefires timed around Christmas, New Year and the Orthodox Christmas on 7 January were brokered by the United States earlier in December.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The conflict has involved extensive fighting across multiple regions, with recent territorial counterattacks and long-range strikes reported by both nations.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ukrainian President Volodymyr Zelenskyy said that a ceasefire matters to many people and saves lives, proposing an extension across the holiday period.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "United States President Donald Trump stated that he expected both sides to fully honour their commitments to build on the progress.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The Kremlin stated that it had not discussed prolonging the current ceasefire and received no other requests related to the truces.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Russian President Vladimir Putin remarked that they would see what happens next regarding the continuity of the truce.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Residents in Kyiv expressed scepticism over whether the short reprieve would usher in a longer period of peace or halt the war soon.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ceasefire",
+       "definition": "A temporary stoppage of a war in which each side agrees with the other to suspend aggressive actions."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.1",
+        "text": "European leaders stated that the holiday breaks represent a unique opportunity to move towards a more permanent peace.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "Both sides accused each other of violating the agreement repeatedly through smaller drone strikes, shelling and gunfire once the ceasefire started.",
+        "why": [
+         "partial",
+         "The claim presents these accusations as fact rather than reported statements."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+       "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+       "kind": "reporting",
+       "published": "2026-12-25T09:57:25+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+       "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
+       "kind": "reporting",
+       "published": "2026-12-25T10:03:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "eb62994502",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "meta",
+     "netherlands",
+     "dutch",
+     "ai-powered"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T16:40:54+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 554,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-24T15:06:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 299,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "published": "2026-12-24T14:01:14+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 696,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Dutch court bans sales of Meta smart glasses",
+     "parts": {
+      "happened": [
+       {
+        "text": "A court in the Netherlands ordered Meta to immediately stop selling its smart glasses in the country.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The Amsterdam District Court stated that the artificial intelligence-powered devices, which feature built-in cameras, lack sufficiently effective safeguards to protect the privacy of others and could lead to large-scale privacy breaches.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The ruling also barred Meta from using videos of people living in the Netherlands to train artificial intelligence models.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The legal case against Meta was brought to the court by the Dutch consumer association Consumentenbond alongside rights groups Offlimits and The Firewall.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Meta is a United States technology company, also known as the company behind Facebook, WhatsApp and Instagram.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Tom Ffiske, editor of the smart glasses newsletter The Immersive Wire, stated that the ruling represents a growing public sentiment against smart glasses from a privacy standpoint.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Tom Ffiske added that he is curious to see how the Dutch ban affects places beyond the Netherlands.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Meta announced that it would appeal against the interim decision, stating it was based on an incorrect assessment of its products and privacy protections.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It is not currently thought that the usage of previously purchased pairs of smart glasses has been made illegal.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Smart glasses",
+       "definition": "Eyewear equipped with built-in electronic technology, such as cameras and artificial intelligence capabilities."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.3",
+        "text": "From 18 January, Meta could face daily fines of 100,000 euros for non-compliance, up to a maximum cap of 10 million euros.",
+        "why": [
+         "partial",
+         "Claim states a fact, but the evidence reports it as a figure mentioned by Reuters."
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "The Meta Ray-Ban smart glasses were rolled out in 2021 and have grown in popularity worldwide, with more than seven million of the devices sold last year.",
+        "why": [
+         "partial",
+         "The evidence uses 'more than 7m' rather than exactly seven million, and includes 'around' globally."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Robbert Hoving, an executive director at Offlimits, called the ruling fantastic news because it makes clear that technology companies are not above the law.",
+        "why": [
+         "partial",
+         "The evidence does not explicitly attribute the causal link between the ruling and corporate compliance."
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Sale of Meta smart glasses banned in Netherlands",
+       "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+       "kind": "reporting",
+       "published": "2026-12-24T16:40:54+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+       "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.",
+       "kind": "reporting",
+       "published": "2026-12-24T15:06:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 1.8,
+     "region": "asia-pacific",
+     "adjustments": [
+      "same region as 1 chosen"
+     ]
+    },
+    "id": "a087f82cba",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "christmas",
+     "wales",
+     "australian",
+     "day"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "published": "2026-12-25T08:50:57+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 449,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-24T23:45:25+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 262,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Sydney records coldest Christmas in 14 years",
+      "link": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-25T11:05:00+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "DW",
+      "link": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf",
+      "error": "only 203 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Rare Christmas snow falls in parts of mainland Australia",
+     "parts": {
+      "happened": [
+       {
+        "text": "Snow fell briefly but heavily in parts of Australia's Snowy Mountains in New South Wales on Thursday after a summer heatwave.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Over the higher ground of New South Wales, temperatures fell below zero on the morning of Christmas Eve, turning rain to snow above about 1,700 metres.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Because Australia is situated in the southern hemisphere, December falls during its summertime.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Mainland Australia last experienced significant Christmas Day snow in the year 2006.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Sydney was forecast to reach just 21 degrees Celsius on Friday, marking what could be its coolest Christmas Day for more than a decade.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The Guardian reports that strengthening and increasingly easterly winds are likely to bring less cold maritime air to the highest ground, which could reduce the chances of further snow.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Antarctic air",
+       "definition": "Cold air masses originating from the polar region surrounding the South Pole."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.1",
+        "text": "High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent, sweeping away heatwave conditions.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "The unusual cold front brought temperatures in parts of New South Wales that are expected to be colder than London this Christmas.",
+        "why": [
+         "partial",
+         "The claim states this as fact, whereas the evidence reports it as a meteorologist's comment."
+        ]
+       }
+      ],
+      "checked": 7,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Australian mainland set for first white Christmas in 20 years",
+       "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+       "kind": "reporting",
+       "published": "2026-12-24T23:45:25+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 7,
+  "items": 367,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
