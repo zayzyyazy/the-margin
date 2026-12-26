@@ -1,0 +1,922 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T11:29:28.994540+00:00",
+ "candidates": 142,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "249a4e868a54",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-26T05:10:47+00:00",
+   "bucket": "ai",
+   "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.289,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "2bdad938c497",
+   "title": "Mr. Trump’s Gifts to the (International) Economics Profession",
+   "link": "https://econbrowser.com/archives/2026/12/mr-trumps-gifts-to-the-international-economics-profession",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-25T22:35:18+00:00",
+   "bucket": "economy",
+   "excerpt": "Terms we’ve had to run down since 2016 (and required me to revise lecture notes!): Sec 232 Sec 338 Sec 122 Bureau of Industrial Security (BIS) Reciprocal tariffs “fake data” Structural excess capacity The Deal – Phase 1 Border Adjustment Tax Destination Based Cash Flow Tax “repatriation tax” Section 232, the BIS, Section 338, …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 308,
+   "access": "free",
+   "lang": "en",
+   "score": 3.643,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "e5d0d0f12dae",
+   "title": "Dinosaurs: the best of 2026 research",
+   "link": "https://theconversation.com/dinosaurs-the-best-of-2026-research-299109",
+   "source": "The Conversation · Global",
+   "authors": [
+    "Richard Butler, Professor of Palaeobiology, University of Birmingham"
+   ],
+   "published": "2026-12-23T12:25:47+00:00",
+   "bucket": "mind",
+   "excerpt": "As I write, 47 new types of dinosaur have been identified in 2026, slightly more than in 2025, among many hundreds of scientific papers on the lives and deaths of these fabulous and terrible extinct creatures. From dinosaur blood to Velociraptor, let’s unpick some of the key trends in 2026 dinosaur research. Spinosaurus talk Tyrannosaurus rex may still be the iconic extinct predator. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 922,
+   "access": "free",
+   "lang": "en",
+   "score": 3.253,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a68b40749381",
+   "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+   "link": "https://spectrum.ieee.org/chinese-memory-industry",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Matthew S. Smith"
+   ],
+   "published": "2026-12-21T15:00:02+00:00",
+   "bucket": "discovery",
+   "excerpt": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone, which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the global memory market. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.559,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "e57f0255c17a",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Lillian Perlmutter, James O'Donnell"
+   ],
+   "published": "2026-12-23T17:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 3392,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 3.645,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "60a0c786383f",
+   "title": "How central bank communication can affect bond yields amid geopolitical uncertainty",
+   "link": "https://cepr.org/voxeu/columns/how-central-bank-communication-can-affect-bond-yields-amid-geopolitical-uncertainty",
+   "source": "VoxEU (CEPR)",
+   "authors": [
+    "Jagjit S Chadha, Corrado Macchiarelli, Satyam Goel, Arno Hantzsche, Sathya Mellina"
+   ],
+   "published": "2026-12-24T00:00:00+00:00",
+   "bucket": "economy",
+   "excerpt": "Geopolitical shocks can spread to financial markets by making the outlook for the economy and monetary policy uncertain, and by raising the compensation investors require for bearing risk. In an environment of geopolitical uncertainty, the question of central bank communication has yet again come to the fore. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.318,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "f6caa9d0ccf9",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "link": "https://latent.space/p/openai-agentic-modes/",
+   "source": "Latent Space",
+   "authors": [
+    "Richard MacManus"
+   ],
+   "published": "2026-12-23T15:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1527,
+   "access": "free",
+   "lang": "en",
+   "score": 3.637,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4.4,
+     "region": "africa",
+     "adjustments": []
+    },
+    "id": "883ad65975",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "haram",
+     "chad",
+     "niger",
+     "chadian"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+      "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T09:45:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 293,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+      "published": "2026-12-26T09:08:28+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 441,
+      "id": "S2"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+      "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+      "published": "2026-12-26T08:38:19+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 263,
+      "id": "S3"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T08:34:20+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 411,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "kind": "reporting",
+      "published": "2026-12-26T07:15:27+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Boko Haram attack kills 56 Chadian soldiers",
+     "parts": {
+      "happened": [
+       {
+        "text": "Army spokesman General Chanane Issakha Acheikh stated on national television that four senior leaders and more than 200 members of the armed group were also killed.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Countries surrounding the lake created a Multinational Joint Task Force in 2015 to combat these armed groups, though Niger later withdrew from the initiative.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Regional violence has surged recently with frequent raids on outposts and kidnappings carried out by the Jama'at Ahl al-Sunna li-Da'wa wal-Jihad faction.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "French President Emmanuel Macron condemned the attack and expressed solidarity with the bereaved families and the injured Chadian people.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The long-term stability of regional security efforts is unclear following recent shifts in military partnerships and cross-border withdrawals.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Boko Haram",
+       "definition": "An Islamist militant group operating primarily in West Africa."
+      },
+      {
+       "term": "Islamic State West Africa Province",
+       "definition": "A regional offshoot and rival faction of an international militant organisation."
+      },
+      {
+       "term": "Multinational Joint Task Force",
+       "definition": "A combined military coalition formed by countries bordering the Lake Chad basin to fight armed groups."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.0",
+        "text": "The precise total number of casualties remains difficult to verify independently as figures are sourced primarily from official military statements.",
+        "why": [
+         "interpretation attributes a view to someone"
+        ]
+       },
+       {
+        "id": "happened.0",
+        "text": "Militants from Boko Haram killed 56 Chadian soldiers and wounded 145 others during a five-hour clash on Thursday in the Lake Chad region.",
+        "why": [
+         "partial",
+         "Claim presents report as fact; evidence attributes it to the Chadian army."
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "The fighting occurred near the border with Niger while a military patrol was out in the area.",
+        "why": [
+         "partial",
+         "Claim omits source attribution for the statement about the military patrol."
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "Boko Haram is a Nigeria-based armed group that has operated alongside its breakaway faction, the Islamic State West Africa Province, in the marshy Lake Chad basin since 2009.",
+        "why": [
+         "partial",
+         "Evidence does not confirm the group has operated continuously since 2009 in that specific location."
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Mahmoud Ali Youssouf, the president of the African Union Commission, called for a coordinated regional response and increased international support to contain the violence.",
+        "why": [
+         "partial",
+         "Claim presents statement as fact; evidence attributes it to Youssouf."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+       "kind": "reporting",
+       "published": "2026-12-26T08:34:20+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+       "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.",
+       "kind": "reporting",
+       "published": "2026-12-26T09:45:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "e8afb4d248",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "bangladesh",
+     "hasina",
+     "thousands",
+     "molotov"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "published": "2026-12-26T10:25:09+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 462,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
+      "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T07:09:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 320,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-25T00:22:28+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 681,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-25T13:34:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ousted Leader Sheikh Hasina Plans Return to Bangladesh Amid Unrest",
+     "parts": {
+      "happened": [
+       {
+        "text": "Thousands of supporters of ousted prime minister Sheikh Hasina demonstrated ahead of her planned return to Bangladesh from exile in India.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Police reported that about 15,000 people gathered in Faridpur district, where supporters threw Molotov cocktails, set tyres on fire, and vandalised toll booths.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Security forces have been deployed in large numbers, and opponents have gathered at border crossings to counter pro-Hasina protesters.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "A Bangladeshi court subsequently sentenced her in absentia to death by hanging after finding her guilty of crimes against humanity over a deadly crackdown on protesters.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Her political vehicle is the Awami League, a party that has now been banned.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Analysts point out that reaching a deal over how Hasina can return and what to do about the Awami League ban is one way to avoid further tensions.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Clashes between rival political factions have already killed at least 26 people since November.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The return of the exiled leader threatens to add another layer of political instability while the government struggles with economic pressures.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "There is no complete clarity on the exact timing of her homecoming because her plans have shifted and aides have sought to avoid sabotage.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Many citizens remain sceptical about whether she will actually return at all.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Officials also dispute the legal mechanism of her return, with Bangladesh stating she can only return via extradition, while India has stated the issue of a citizen's return is a matter for them and their government.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Extradition",
+       "definition": "The formal process where one country surrenders a person accused or convicted of a crime to another jurisdiction."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Sheikh Hasina is the 79-year-old former prime minister of Bangladesh who led her country before being deposed in August 2024 following a student-led uprising.",
+        "why": [
+         "number(s) not in evidence: 79"
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+       "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+       "excerpt": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+       "kind": "reporting",
+       "published": "2026-12-26T10:25:09+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
+       "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
+       "kind": "reporting",
+       "published": "2026-12-26T07:09:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "ab71705b9b",
+    "significance": 2,
+    "outlets": [
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "finland",
+     "russian",
+     "nato",
+     "gulf"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
+      "link": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+      "published": "2026-12-26T03:14:49+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 487,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "Finland downed suspected Russian cruise missile, Stubb says",
+      "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-25T13:45:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 441,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "kind": "reporting",
+      "published": "2026-12-25T22:54:57+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Finland reports new suspected airspace violation by Russian military plane",
+     "parts": {
+      "happened": [
+       {
+        "text": "Finland detected a new suspected airspace violation by a Russian military plane over the Gulf of Finland near Porvoo.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Finnish air force previously shot down an object over central Finland that officials said was likely a Russian explosive-carrying missile.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Foreign Minister Elina Valtonen summoned Russia's ambassador to demand an explanation regarding the airspace violation.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Alexander Stubb serves as the President of Finland.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Antti Hakkanen holds the office of Finland's Defense Minister.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Mark Rutte leads the North Atlantic Treaty Organization as its chief.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "President Alexander Stubb stated that the incident was very serious and exceptional.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "North Atlantic Treaty Organization chief Mark Rutte described the event as yet another dangerous incident resulting from Russia's war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "European Union Commission President Ursula von der Leyen stated that these provocations only reinforce European unity and strengthen resolve.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "President Alexander Stubb noted there was no reason to believe the downed object was a deliberate act against Finland.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Kremlin spokesman Dmitry Peskov declined to comment on the matter until a proper investigation has been conducted.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Finnish authorities announced that investigations into both the downed missile and the subsequent airspace violation are under way.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "North Atlantic Treaty Organization",
+       "definition": "A military alliance of European and North American nations established for collective security."
+      },
+      {
+       "term": "European Union",
+       "definition": "An economic and political partnership involving European countries."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 12,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "The background section fails to explain why these individuals are relevant to the incident.",
+        "The text mentions a downed missile that was not introduced in the What happened section."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+       "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+       "excerpt": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. …",
+       "kind": "reporting",
+       "published": "2026-12-25T22:54:57+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Finland downed suspected Russian cruise missile, Stubb says",
+       "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a \"serious and exceptional\" breach of airspace.",
+       "kind": "reporting",
+       "published": "2026-12-25T13:45:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "9b0f8e7058",
+    "significance": 2,
+    "outlets": [
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "european",
+     "europe",
+     "italian",
+     "peru"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Far right in power: How Europe's parties compare to AfD",
+      "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-26T10:58:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1178,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "published": "2026-12-25T14:00:56+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 797,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Italian town votes on granting legal rights to bees",
+     "parts": {
+      "happened": [
+       {
+        "text": "The mayor of Sant’Angelo Limosano signed an official notice convening the municipal council to vote on the resolution concerning the ecological rights of bees.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The proposed ordinance would recognise the sentience of bees and mandate measures such as the protection of natural habitats and the creation of ecological corridors.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Campaigners are taking this unprecedented step to shift the legal status of pollinators.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "background": [
+       {
+        "text": "Sant’Angelo Limosano is a small commune in southern Italy with a population of just a few hundred people.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The Italian initiative follows similar legislation in Peru, where four municipalities passed laws to protect Amazonian indigenous stingless bees over the past year.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Campaigners and researchers like Alejandro Hernández of BuzzNature and Rosa Vásquez Espinoza have spearheaded these global efforts.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Campaigners hope that the move by Sant’Angelo Limosano will act as a catalyst for similar laws protecting bees across Europe and the rest of the world.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Campaigners are still exploring whether to expand protection campaigns to a regional level, such as the European Union and the Andean Parliament.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ecological corridor",
+       "definition": "An area of habitat connecting wildlife populations separated by human activities or structures."
+      },
+      {
+       "term": "Pollinator",
+       "definition": "An animal that moves pollen from the male anther of a flower to the female stigma of a flower."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.0",
+        "text": "Sant’Angelo Limosano is on the brink of becoming the first municipality in Europe to assign rights to bees.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "The initiative aims to change humanity's understanding of its relationship with nature by granting bees intrinsic value beyond their usefulness to humans.",
+        "why": [
+         "partial",
+         "The evidence describes the intent to change relationships but does not use the term 'intrinsic value'."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Italian town votes on granting rights to bees as sentient beings in European first",
+       "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+       "excerpt": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world. …",
+       "kind": "reporting",
+       "published": "2026-12-25T14:00:56+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 12,
+  "items": 358,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
