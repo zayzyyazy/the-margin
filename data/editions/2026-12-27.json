@@ -1,0 +1,860 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T11:37:58.935989+00:00",
+ "candidates": 136,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "fa7cd1d33f3f",
+   "title": "Pelican brass band Christmas carols",
+   "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-25T15:45:33+00:00",
+   "bucket": "ai",
+   "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.106,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "06fc5780b34a",
+   "title": "Why Are We Conscious?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Tyler Cowen"
+   ],
+   "published": "2026-12-26T17:19:03+00:00",
+   "bucket": "economy",
+   "excerpt": "From the QJE yet!: Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural selection. Our theory provides such an account by turning away from the study of the neuroanatomy of individuals and toward the …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.939,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "bc9aa37c405b",
+   "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
+   "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-23T21:17:16+00:00",
+   "bucket": "mind",
+   "excerpt": "The “hard problem of consciousness” is how inert matter somehow becomes a conscious brain full of qualia and someoneness and moral value. People either think it’s the universe’s greatest mystery, so anomalous that it single-handedly puts the lie to the entire materialist edifice - or think it’s a nothingburger. It’s all just computation, right? …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 933,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 2.99,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "defeef5d7fb9",
+   "title": "Hiding DOOM Inside a.GIF of DOOM is Pretty Dope",
+   "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+   "source": "Hackaday",
+   "authors": [
+    "Tyler August"
+   ],
+   "published": "2026-12-26T15:00:40+00:00",
+   "bucket": "discovery",
+   "excerpt": "Once upon a time, bestselling games fit on a floppy disk or two — now we regularly share images that’d need half a box of floppies. [ProgrammingAllar] may have been …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.7,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "0a0a25d16821",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "link": "https://latent.space/p/goodfire-2/",
+   "source": "Latent Space",
+   "authors": [
+    "Latent.Space"
+   ],
+   "published": "2026-12-26T23:44:20+00:00",
+   "bucket": "ai",
+   "excerpt": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 623,
+   "access": "free",
+   "lang": "en",
+   "score": 3.56,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "3fbd8770e48e",
+   "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+   "link": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-26T13:37:13+00:00",
+   "bucket": "economy",
+   "excerpt": "Construction Physics is taking a brief holiday break from the normal reading list this week. Instead, I thought I’d share the top five most popular Construction Physics posts of the last year, and give folks a chance to catch up on some of the bests posts that they might have missed. At number five, Helium is Hard to Replace. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 3.655,
+   "why": [
+    "about the publisher"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "bdb5be34fb16",
+   "title": "2026 Year in Review",
+   "link": "https://eugeneyan.com/writing/2026-review",
+   "source": "Eugene Yan",
+   "authors": [],
+   "published": "2026-12-26T00:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.302,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 6.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "1235e4c964",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "hezbollah",
+     "issa",
+     "beirut",
+     "israel"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-27T10:53:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 382,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+      "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+      "published": "2026-12-27T10:11:58+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 513,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T09:18:03+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 630,
+      "id": "S3"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+      "published": "2026-12-27T09:15:20+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1007,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+      "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-27T06:17:00+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "kind": "reporting",
+      "published": "2026-12-27T05:40:00+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-27T03:21:40+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-27T03:11:59+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-27T01:53:44+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-26T23:28:00+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israel kills Hezbollah commander as protests disrupt Beirut airport",
+     "parts": {
+      "happened": [
+       {
+        "text": "The strike coincided with weeks of anti-government protests by Hezbollah supporters over state efforts to disarm the group, which had blocked roads to Beirut's international airport and briefly halted flights.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Israel also conducted airstrikes in the eastern Bekaa Valley following evacuation warnings to local residents.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Hezbollah is an Iran-backed Lebanese armed group and political actor that has fought multiple conflicts with Israel and maintains that it holds the right to bear weapons as a resistance force.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Lebanese President Joseph Aoun described the weekend strikes as a dangerous escalation and a flagrant violation of Lebanon's sovereignty and territorial integrity.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Geopolitical analyst Joe Macaron stated that the killing of the Hezbollah commander adds pressure to Lebanon's internal politics and will likely complicate the government's task of disarming the group.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Macaron also stated that the strike represents an attempt by the new Israeli prime minister to prove his ability and show that Israel remains on the offensive.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unclear whether the assassination will shatter the fragile status quo that had been in place for months following previous ceasefires.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Observers fear that ongoing domestic unrest and military escalation might deteriorate beyond the point of return before political compromises can be reached.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Hezbollah announced it was temporarily suspending its roadblocks for a funeral but has yet to clarify its full future programme of action.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Hezbollah",
+       "definition": "A major political and military Shia Islamist organisation based in Lebanon."
+      },
+      {
+       "term": "Bekaa Valley",
+       "definition": "A fertile valley in eastern Lebanon that serves as an agricultural and political heartland."
+      },
+      {
+       "term": "Israel Defense Forces",
+       "definition": "The national military forces of the State of Israel."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.0",
+        "text": "An Israeli airstrike in the Dawhat al-Hoss area south of Beirut killed Bilal Abu Issa, the chief of staff of the Iran-backed Hezbollah militia.",
+        "why": [
+         "partial",
+         "The evidence does not specify the Dawhat al-Hoss area as the location of the strike."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Tensions between the Lebanese government and Hezbollah escalated after authorities moved to disarm the group and referred a seizure of explosives to a national security court.",
+        "why": [
+         "partial",
+         "The evidence confirms a move to disarm the group but does not mention a national security court."
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "The latest military actions mark the first strikes under the new Israeli leadership of Prime Minister Gadi Eisenkot, following a ceasefire agreed between Israel and Hezbollah in June.",
+        "why": [
+         "partial",
+         "The evidence does not label these as the first strikes under the new leadership."
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+       "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.",
+       "kind": "reporting",
+       "published": "2026-12-27T06:17:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+       "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+       "excerpt": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+       "kind": "reporting",
+       "published": "2026-12-27T09:15:20+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "d71fa9378d",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "hasina",
+     "bangladesh",
+     "india",
+     "league"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "published": "2026-12-27T07:15:17+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 435,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T16:14:23+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 413,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "link": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+      "published": "2026-12-27T07:17:03+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 1061,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Ousted Bangladesh Prime Minister Sheikh Hasina Plans Return Amid Arrest Warnings",
+     "parts": {
+      "happened": [
+       {
+        "text": "Ousted former Bangladeshi Prime Minister Sheikh Hasina plans to return to Bangladesh from exile in India on Monday through the Benapole border crossing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Chief prosecutor Aminul Islam warned that Hasina faces immediate arrest and transfer to Dhaka if she is spotted at the border.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Thousands of supporters of her banned Awami League party have blocked roads and erected barricades, cutting off more than 20 districts from the capital.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Sheikh Hasina served as prime minister for 20 years before resigning in 2024 following a student-led mass uprising.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The United Nations estimated that up to 1,400 people may have been killed during the violent crackdown on those protests.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Al Jazeera's analysis indicates that Hasina's return could worsen political tensions as the government tries to restore stability following the 2024 uprising.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Clashes between rival political factions have killed at least 26 people across Bangladesh since November, according to police and rights groups.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Sources note that Hasina's precise game plan and her actual motivations for returning remain unclear.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Analysts have questioned whether she genuinely intends to return to face the law or is merely using the promise to revive her political fortunes.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "International Crimes Tribunal",
+       "definition": "A domestic war crimes tribunal in Bangladesh established to investigate and prosecute violations committed during historical and political conflicts."
+      },
+      {
+       "term": "Bangladesh Nationalist Party",
+       "definition": "A major political party in Bangladesh and a primary political rival of the Awami League."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.2",
+        "text": "A tribunal in Bangladesh subsequently found Hasina guilty of crimes against humanity in absentia and sentenced her to death.",
+        "why": [
+         "quote not found in S1"
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+       "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+       "excerpt": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. …",
+       "kind": "reporting",
+       "published": "2026-12-27T07:15:17+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+       "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+       "kind": "reporting",
+       "published": "2026-12-26T16:14:23+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.8,
+     "region": "mena",
+     "adjustments": [
+      "same region as 1 chosen"
+     ]
+    },
+    "id": "afca51b992",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "aviv",
+     "israeli",
+     "israel",
+     "netanyahu"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+      "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "published": "2026-12-27T09:45:53+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 756,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T09:13:58+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 573,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-27T08:44:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 484,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-27T01:37:04+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "error": "only 47 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Clashes erupt in Tel Aviv as pro-Netanyahu protesters block highway",
+     "parts": {
+      "happened": [
+       {
+        "text": "Supporters of former Prime Minister Benjamin Netanyahu clashed with police and blocked a major highway in Tel Aviv during a protest on Saturday.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Police stated that 31 officers were wounded and about 100 people were arrested before order was restored.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Demonstrators hurled projectiles, set off fireworks, and lit bonfires while security forces deployed water cannons and stun grenades.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Benjamin Netanyahu lost power following an inconclusive election in October and has called for protests to oust the new government led by Gadi Eisenkot.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Benjamin Netanyahu has denounced the governing coalition as illegitimate because it received outside support from Arab-led parties in a Knesset vote of confidence.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Gadi Eisenkot warned that threats against elected officials and plots involving murder constitute a direct and immediate threat to the stability of Israeli society.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Israel's national security minister, Yair Golan, arranged an emergency meeting with the prime minister to address the escalation in violent incidents and attempted lynchings across the country.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "According to the sources, it was not clear how many people attended the demonstration in Tel Aviv on Saturday.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Knesset",
+       "definition": "The unicameral legislature and national parliament of Israel."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.1",
+        "text": "Gadi Eisenkot is a former chief of staff of Israel's military who leads the centrist Yashar party and formed a minority government.",
+        "why": [
+         "partial",
+         "Evidence says the government is a broad coalition, not a minority government."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+       "link": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+       "kind": "reporting",
+       "published": "2026-12-27T08:44:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2.4,
+     "region": "africa",
+     "adjustments": []
+    },
+    "id": "19cfc4dd36",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "christmas",
+     "nigeria",
+     "bauchi"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-26T20:45:16+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 656,
+      "id": "S1"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-27T08:36:45+00:00"
+     },
+     {
+      "outlet": "DW",
+      "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+      "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-26T19:00:00+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "error": "only 43 words readable"
+     },
+     {
+      "outlet": "DW",
+      "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+      "error": "only 213 words readable"
+     }
+    ],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+       "excerpt": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+       "kind": "reporting",
+       "published": "2026-12-27T08:36:45+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+       "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+       "kind": "reporting",
+       "published": "2026-12-26T20:45:16+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "only 1 readable report(s)"
+   }
+  ],
+  "clusters_found": 13,
+  "items": 362,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
