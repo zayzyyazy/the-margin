@@ -1,6 +1,6 @@
 {
  "feeds": {
-  "checked_at": "2026-12-27T11:37:58.935989+00:00",
+  "checked_at": "2026-12-28T13:57:24.426813+00:00",
   "reports": [
    {
     "name": "Bruegel",
@@ -69,7 +69,7 @@
     "ok": true,
     "status": 200,
     "items": 20,
-    "newest": "2026-12-25T11:00:28+00:00",
+    "newest": "2026-12-28T13:00:38+00:00",
     "error": null
    },
    {
@@ -209,7 +209,7 @@
     "ok": true,
     "status": 200,
     "items": 25,
-    "newest": "2027-11-02T13:00:00+00:00",
+    "newest": "2026-12-01T15:52:00+00:00",
     "error": null
    },
    {
@@ -219,7 +219,7 @@
     "ok": true,
     "status": 200,
     "items": 7,
-    "newest": "2026-12-27T09:10:16+00:00",
+    "newest": "2026-12-28T12:00:44+00:00",
     "error": null
    },
    {
@@ -229,7 +229,7 @@
     "ok": true,
     "status": 200,
     "items": 25,
-    "newest": "2026-12-27T00:20:49+00:00",
+    "newest": "2026-12-28T13:37:33+00:00",
     "error": null
    },
    {
@@ -259,7 +259,7 @@
     "ok": true,
     "status": 200,
     "items": 30,
-    "newest": "2026-12-24T19:00:03+00:00",
+    "newest": "2026-12-27T15:00:02+00:00",
     "error": null
    },
    {
@@ -329,7 +329,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-25T10:00:00+00:00",
+    "newest": "2026-12-28T10:00:00+00:00",
     "error": null
    },
    {
@@ -349,7 +349,7 @@
     "ok": true,
     "status": 200,
     "items": 15,
-    "newest": "2026-12-27T08:08:10+00:00",
+    "newest": "2026-12-28T12:17:24+00:00",
     "error": null
    },
    {
@@ -369,7 +369,7 @@
     "ok": true,
     "status": 200,
     "items": 10,
-    "newest": "2026-12-26T13:00:00+00:00",
+    "newest": "2026-12-27T13:00:00+00:00",
     "error": null
    },
    {
@@ -379,7 +379,7 @@
     "ok": true,
     "status": 301,
     "items": 10,
-    "newest": "2026-12-27T08:00:00+00:00",
+    "newest": "2026-12-28T12:00:00+00:00",
     "error": null
    },
    {
@@ -439,7 +439,7 @@
     "ok": true,
     "status": 200,
     "items": 12,
-    "newest": "2026-12-23T11:00:00+00:00",
+    "newest": "2026-12-28T11:00:06+00:00",
     "error": null
    },
    {
@@ -459,7 +459,7 @@
     "ok": true,
     "status": 200,
     "items": 50,
-    "newest": "2026-12-27T11:00:00+00:00",
+    "newest": "2026-12-28T13:00:00+00:00",
     "error": null
    },
    {
@@ -469,7 +469,7 @@
     "ok": true,
     "status": 200,
     "items": 30,
-    "newest": "2026-12-26T05:10:47+00:00",
+    "newest": "2026-12-27T12:25:25+00:00",
     "error": null
    },
    {
@@ -509,7 +509,7 @@
     "ok": true,
     "status": 200,
     "items": 50,
-    "newest": "2026-12-25T00:00:00+00:00",
+    "newest": "2026-12-28T00:00:00+00:00",
     "error": null
    },
    {
@@ -518,25 +518,25 @@
     "bucket": "economy",
     "ok": true,
     "status": 200,
-    "items": 65,
-    "newest": "2026-12-27T11:02:27+00:00",
+    "items": 68,
+    "newest": "2026-12-28T13:45:40+00:00",
     "error": null
    }
   ]
  },
  "last_attempt": {
-  "at": "2026-12-27T11:37:58.935989+00:00",
-  "edition_date": "2026-12-27",
+  "at": "2026-12-28T13:57:24.426813+00:00",
+  "edition_date": "2026-12-28",
   "sources_active": 52,
   "sources_ok": 50,
-  "items_fetched": 1343,
-  "candidates": 136,
+  "items_fetched": 1346,
+  "candidates": 128,
   "result": "ok",
   "reason": null
  },
  "last_success": {
-  "at": "2026-12-27T11:37:58.935989+00:00",
-  "edition_date": "2026-12-27",
+  "at": "2026-12-28T13:57:24.426813+00:00",
+  "edition_date": "2026-12-28",
   "articles": 7
  }
 }

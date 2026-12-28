@@ -1,0 +1,741 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T13:57:24.426813+00:00",
+ "candidates": 128,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "45763de5963d",
+   "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+   "link": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Willie D. Jones"
+   ],
+   "published": "2026-12-27T15:00:02+00:00",
+   "bucket": "discovery",
+   "excerpt": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero, a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1, by the end of 2027. Jet1 is a proof of concept for a future passenger plane. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.488,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "dab4133c70da",
+   "title": "Publishing Git repos with a static site generator",
+   "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-27T12:25:25+00:00",
+   "bucket": "ai",
+   "excerpt": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git, open-source",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.273,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a6a3c777f803",
+   "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Tyler Cowen"
+   ],
+   "published": "2026-12-28T06:17:56+00:00",
+   "bucket": "economy",
+   "excerpt": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic particles, particles can exist in a superposition of multiple states simultaneously, collapsing into a definite state only when …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 746,
+   "access": "free",
+   "lang": "en",
+   "score": 4.239,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "7d751319646f",
+   "title": "What is a non-foolish risk?",
+   "link": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+   "source": "Aeon",
+   "authors": [
+    "Duncan Pritchard"
+   ],
+   "published": "2026-12-24T11:00:00+00:00",
+   "bucket": "mind",
+   "excerpt": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 2.458,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "71235b1cb8c0",
+   "title": "This invisible light could make indoor air safer",
+   "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Niba"
+   ],
+   "published": "2026-12-28T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 791,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 3.588,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b1c0b50d19f8",
+   "title": "How Computers Align 3D Scans With Iterative Closest Point",
+   "link": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
+   "source": "Hackaday",
+   "authors": [
+    "Maya Posch"
+   ],
+   "published": "2026-12-27T18:00:20+00:00",
+   "bucket": "discovery",
+   "excerpt": "When you have multiple scans that you wish to stitch together into a single 2D or 3D scan you have to somehow align these scans with each other. A common …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.7,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "1c5851170faf",
+   "title": "Drift in Truflation Price Indices",
+   "link": "https://econbrowser.com/archives/2026/12/drift-in-truflation-price-indices",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-26T18:24:03+00:00",
+   "bucket": "economy",
+   "excerpt": "Truflation has been touted as being more accurate than the BLS measures of the CPI. This might or might not be true (see discussion here); regardless, I find it of interest to consider how the BLS index and the implied level of the Truflation index move over time. Figure 1: BLS CPI (blue), cumulative Truflation, …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.439,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "0f0abf3b51",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "israel",
+     "israeli",
+     "hezbollah",
+     "lebanon"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+      "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "published": "2026-12-28T13:02:52+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 612,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-27T17:51:10+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 976,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-27T10:53:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 452,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Israeli air strike interrupts live report in eastern Lebanon",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2026-12-28T07:12:14+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "kind": "reporting",
+      "published": "2026-12-27T18:18:58+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "kind": "reporting",
+      "published": "2026-12-27T17:13:32+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-27T16:40:24+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "error": "only 48 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Israel strikes Lebanon after killing top Hezbollah commander",
+     "parts": {
+      "happened": [
+       {
+        "text": "Crowds gathered in Beirut for the funeral of Bilal Abu Issa, Hezbollah's top military commander who was killed in an Israeli air strike.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Israel conducted subsequent airstrikes in eastern Lebanon after issuing an evacuation order to residents in the Bekaa Valley.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Hezbollah is an Iran-backed Shia Islamist group that began firing at Israeli positions in October 2023 in support of Palestinians in Gaza.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The Israel Defense Forces said the strike hit a hideout in the Mount Lebanon area to remove an immediate threat.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ali Damous warned that the killing opens a new phase marked by US-Israeli escalation with dangerous consequences for the region.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Dr Randa Slim stated that the assassination could have regional implications.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Dr Randa Slim noted that it remains unknown if Iran will follow up on past vows to react to attacks targeting senior Hezbollah figures.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Hezbollah",
+       "definition": "A political and military organisation based in Lebanon."
+      },
+      {
+       "term": "Israel Defense Forces",
+       "definition": "The national military forces of Israel."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 7,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "Ali Damous is introduced without any context explaining who he is.",
+        "Bilal Abu Issa is described as a top commander, but his identity and death lack broader context.",
+        "The explanation fails to define the specific relationship between the commander and the current regional tension."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+       "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+       "excerpt": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. …",
+       "kind": "reporting",
+       "published": "2026-12-27T18:18:58+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+       "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+       "kind": "reporting",
+       "published": "2026-12-27T10:53:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "americas",
+     "adjustments": []
+    },
+    "id": "a3fa0283bc",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "washington",
+     "cuba",
+     "trump",
+     "caribbean"
+    ],
+    "sources": [
+     {
+      "outlet": "tagesschau",
+      "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+      "published": "2026-12-28T12:20:38+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 365,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "US launches ‘precision strike’ against Cuba, Trump says",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "published": "2026-12-28T10:49:45+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1095,
+      "id": "S2"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+      "published": "2026-12-28T09:50:18+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 911,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "United States military launches precision air strikes against Cuba",
+     "parts": {
+      "happened": [
+       {
+        "text": "United States President Donald Trump said the United States military launched precision air strikes on Cuba to eliminate the country's drone and missile programme.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The United States and Cuba have experienced hostile relations since Fidel Castro's forces overthrew a Washington-backed dictator in nineteen fifty-nine.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "In the months preceding the military strikes, the United States imposed an oil blockade and new economic sanctions that severely crippled the Caribbean island's economy and public services.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Donald Trump warned that any offensive retaliation by the Cuban government would be met with a significantly more powerful military response.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Defence secretary Pete Hegseth warned that any counter-attacks from Cuba would be answered with overwhelming force by the United States.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "United States officials reported finding and destroying attack drones, but reports from the sources left the true operational capability and exact size of Cuba's drone arsenal unclear.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It remains undetermined how the Cuban government will choose to respond to the bombing raids and whether further military escalations will follow.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The early morning attacks targeted a military base and a naval shipyard in the port of Havana, dropping 32 bombs according to the United States administration.",
+        "why": [
+         "number(s) not in evidence: 32"
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Miguel Díaz-Canel serves as Cuba's president, succeeding Raúl Castro in twenty eighteen, while political power remains rooted in the ruling Communist Party and military-controlled conglomerates.",
+        "why": [
+         "quote not found in S3"
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "Cuba's Foreign Ministry denounced the operation as an unjustified act of aggression and a violation of the United Nations Charter.",
+        "why": [
+         "partial",
+         "The Cuban embassy made the statement, not the Foreign Ministry as a whole according to evidence."
+        ]
+       }
+      ],
+      "checked": 7,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "US launches ‘precision strike’ against Cuba, Trump says",
+       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+       "excerpt": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – latest updates Donald Trump has said the ⁠US ​military launched a precision strike on Cuba to “eliminate” the country’s drone and missile programme. …",
+       "kind": "reporting",
+       "published": "2026-12-28T10:49:45+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+       "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+       "excerpt": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+       "kind": "reporting",
+       "published": "2026-12-28T09:50:18+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "8c036fe8cf",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "trump",
+     "china",
+     "taiwan",
+     "ministry"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+      "published": "2026-12-28T09:06:26+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 340,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T08:29:23+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 953,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+      "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T04:52:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 441,
+      "id": "S3"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
+      "published": "2026-12-28T04:44:17+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 331,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US President Trump refuses to sign chip export controls bill",
+     "parts": {
+      "happened": [
+       {
+        "text": "United States President Donald Trump announced that he would not sign a newly passed congressional bill tightening export controls on artificial intelligence chips, though he chose not to veto it, allowing it to become law.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "In a post on his social media platform Truth Social, Donald Trump described the legislation as hostile and insulting to China, warning that it would harm the United States and its national security.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The legislation was passed unanimously by the United States Senate and with a vote of 331 to zero in the House of Representatives.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "During his statements, Donald Trump referred to Taiwan as part of China and warned that the export restrictions could make a Chinese attack on Taiwan inevitable.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The Export Controls Modernization Act consolidates five separate bills aimed at restricting semiconductor chip manufacturing equipment sales to China and other adversaries.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The push for stricter controls followed concerns among lawmakers after Nvidia Corporation Chief Executive Officer Jensen Huang revealed an affair with a businesswoman suspected of being a Chinese spy.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The United States does not formally recognise Taiwan as an independent state, though it maintains close ties and remains the island's primary arms supplier.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Trade and geo-economics expert Alex Capri stated that Donald Trump's refusal to sign the bill is likely driven by his fear of harming his relationship with Chinese President Xi Jinping.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "China's Ministry of Foreign Affairs warned that the law would disrupt international trade and severely impact the stability of the global semiconductor supply chain.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "ASML Holding NV warned that the legislation could further disrupt global chip supply chains and exacerbate shortages.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The full extent of the diplomatic fallout between the United States, the European Union, and Asian allies over extraterritorial export controls is still to be determined.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Semiconductor",
+       "definition": "A general definition for a solid material whose electrical conductivity lies between that of a conductor and an insulator, vital for modern electronics."
+      },
+      {
+       "term": "Artificial intelligence",
+       "definition": "A general definition for computer systems able to perform tasks normally requiring human intelligence, such as visual perception and decision-making."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.3",
+        "text": "Donald Trump asserted that the law would harm American farmers by halting Chinese purchases of agricultural products like soya beans and corn.",
+        "why": [
+         "partial",
+         "The claim states this as fact, but the evidence shows Trump used it as a warning/example."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "It remains unverified whether China will ultimately respond by restricting the export of rare earth minerals critical to global electronics production.",
+        "why": [
+         "partial",
+         "Evidence states China is 'likely' to respond; the claim omits this uncertainty."
+        ]
+       }
+      ],
+      "checked": 13,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+       "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+       "excerpt": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+       "kind": "reporting",
+       "published": "2026-12-28T09:06:26+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 10,
+  "items": 352,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped saicic, serbia, vucic: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
