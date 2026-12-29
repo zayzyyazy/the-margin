@@ -1,0 +1,785 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T13:21:02.010522+00:00",
+ "candidates": 119,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "8aedd1f6e6fd",
+   "title": "How will we know when we’ve found life beyond Earth?",
+   "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Michael Marshall"
+   ],
+   "published": "2026-12-29T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 2853,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.888,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "8c3ebf20c4bc",
+   "title": "The Top MR Comments of 2026",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026",
+   "source": "Marginal Revolution",
+   "authors": [
+    "Alex Tabarrok"
+   ],
+   "published": "2026-12-27T12:10:39+00:00",
+   "bucket": "economy",
+   "excerpt": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic Loop on sandboxing vs. “no agents” In Obama on agentic AI (Sep 21, 2026), Tyler criticized Barack Obama’s warning against “agentic …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1464,
+   "access": "free",
+   "lang": "en",
+   "score": 3.877,
+   "why": [
+    "long-form"
+   ],
+   "also_in": [
+    {
+     "source": "Marginal Revolution",
+     "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026"
+    }
+   ]
+  },
+  {
+   "id": "6dc8ea2153e9",
+   "title": "Why has the US attacked Cuba and what could happen next?",
+   "link": "https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638",
+   "source": "The Conversation · Global",
+   "authors": [
+    "Andrew Gawthorpe, Lecturer in History and International Studies, Leiden University"
+   ],
+   "published": "2026-12-28T10:39:48+00:00",
+   "bucket": "mind",
+   "excerpt": "The US has launched military strikes on Cuba, targeting what it says are drone and missile facilities in the capital, Havana. President Donald Trump said Cuba had been using these facilities to develop weapons that could threaten the US, and that the threat had to be removed. But many analysts suspect this may be only the beginning of US military action. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 875,
+   "access": "free",
+   "lang": "en",
+   "score": 4.472,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "6814cec7f4a6",
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Dina Genkina"
+   ],
+   "published": "2026-12-28T15:00:03+00:00",
+   "bucket": "discovery",
+   "excerpt": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.56,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "8f69218f6bd4",
+   "title": "Astryx: Building a Design System With the Community",
+   "link": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "source": "Engineering at Meta",
+   "authors": [],
+   "published": "2026-12-28T17:00:17+00:00",
+   "bucket": "ai",
+   "excerpt": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 962,
+   "access": "free",
+   "lang": "en",
+   "score": 4.523,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "f0d27f93202d",
+   "title": "On Wokeness and Relativism",
+   "link": "https://crookedtimber.org/2026/12/28/on-wokeness-and-relativism/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Liz Anderson"
+   ],
+   "published": "2026-12-28T15:55:30+00:00",
+   "bucket": "mind",
+   "excerpt": "You have probably heard this story before: woke activists on campus got hooked on French theorists such as Foucault, Derrida, and Lyotard, lumped together as “postmodernists,” and concluded that all knowledge-claims are relative to one’s political values and goals. This relativism establishes a license to reject any evidence and arguments that are inconvenient for one’s …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1155,
+   "access": "free",
+   "lang": "en",
+   "score": 3.823,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "c4cc3c2228b6",
+   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "link": "https://latent.space/p/ainews-declaude/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-29T06:27:20+00:00",
+   "bucket": "ai",
+   "excerpt": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 5623,
+   "access": "free",
+   "lang": "en",
+   "score": 4.1,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 6.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "3079dba9c6",
+    "significance": 5,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "putin",
+     "russian",
+     "finland",
+     "finnish"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "What ties does Cuba have to Russia and China, and could they act?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+      "published": "2026-12-29T12:46:45+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1349,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+      "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "published": "2026-12-29T12:08:45+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 696,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-28T20:03:17+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 464,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+      "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-28T19:26:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1095,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+      "kind": "reporting",
+      "published": "2026-12-29T11:09:31+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+      "link": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+      "kind": "reporting",
+      "published": "2026-12-29T01:01:16+00:00"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
+      "link": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
+      "kind": "reporting",
+      "published": "2026-12-28T14:16:50+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Putin apologises to Finland over Russian cruise missile incursion",
+     "parts": {
+      "happened": [
+       {
+        "text": "Vladimir Putin acknowledged that a Russian cruise missile violated Finnish airspace and expressed regret over the incident, which he blamed on a technical malfunction.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Finland is a nation bordering Russia that joined the North Atlantic Treaty Organisation following Moscow's full-scale invasion of Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The downing of the missile is believed to be the first time Finland has opened fire on a hostile target within its borders since the second world war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Kristi Raik, head of the International Centre for Defence and Security, stated that Putin can make himself look reasonable towards the North Atlantic Treaty Organisation and hope to restrain responses while continuing attacks on Ukraine.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Pekka Toveri, a Finnish Member of the European Parliament and retired general, said that Putin is attempting to break the unity of the North Atlantic Treaty Organisation by handling airspace violations differently.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Experts note that a technical malfunction would have required simultaneous, compounding failures across several components of the missile navigation systems.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Kh-101",
+       "definition": "A long-range cruise missile used for airborne strikes."
+      },
+      {
+       "term": "Member of the European Parliament",
+       "definition": "An elected representative who serves in the legislative body of the European Union."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The Finnish air force shot down the Kh-101 cruise missile over rural countryside near the central town of Pihtipudas.",
+        "why": [
+         "partial",
+         "The claim fails to attribute the report of the downing to the Finnish air force."
+        ]
+       },
+       {
+        "id": "happened.2",
+        "text": "During their phone call, the Russian president also admitted that a Russian military plane had briefly entered Finnish airspace over the Gulf of Finland.",
+        "why": [
+         "unsupported",
+         "The evidence does not state Putin admitted a plane entered airspace during the call with Stubb."
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Alexander Stubb is the President of Finland who initiated a rare call with Vladimir Putin in October.",
+        "why": [
+         "partial",
+         "The claim states Stubb initiated the call as fact, dropping the hedge 'likely'."
+        ]
+       },
+       {
+        "id": "matters.2",
+        "text": "The exchange is expected to bolster Alexander Stubb's standing as a potential European interlocutor with Moscow.",
+        "why": [
+         "partial",
+         "Claim states as fact what the evidence labels as 'likely'."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "It remains unclear whether the missile incursion was genuinely accidental or part of a calculated attempt to test North Atlantic Treaty Organisation resolve.",
+        "why": [
+         "partial",
+         "The claim omits hedging language present in the source material."
+        ]
+       },
+       {
+        "id": "uncertain.2",
+        "text": "Fabian Hoffmann stated that neither technical malfunction nor human error readily accounts for the missile's low cruising speed, relatively high altitude and straight flight path.",
+        "why": [
+         "partial",
+         "Claim states facts that the evidence notes as suggestions."
+        ]
+       }
+      ],
+      "checked": 12,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+       "link": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+       "excerpt": "Russian president says missile crossed Finland due to ‘technical malfunction’; Ukraine strikes Russian anti-aircraft facility and drone port. What we know on day 1,770 Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident. Putin spoke to reporters after a phone call with Finland’s Alexander Stubb and said the missile experienced a “technical malfunction”. …",
+       "kind": "reporting",
+       "published": "2026-12-29T01:01:16+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Putin admits Russian cruise missile entered Finnish airspace",
+       "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+       "kind": "reporting",
+       "published": "2026-12-28T20:03:17+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2.5,
+     "region": "asia-pacific",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "d7846a5e27",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "hasina",
+     "bangladesh",
+     "india",
+     "dhaka"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Hasina's failed return poses a dilemma for India",
+      "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T12:24:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 970,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+      "published": "2026-12-29T12:07:57+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1242,
+      "id": "S2"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T00:02:30+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1440,
+      "id": "S3"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "published": "2026-12-28T13:06:30+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 686,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+      "link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+      "kind": "reporting",
+      "published": "2026-12-28T06:27:01+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Hasina's foiled border return deepens Bangladesh-India tensions",
+     "parts": {
+      "happened": [
+       {
+        "text": "Sheikh Hasina, the ousted former prime minister of Bangladesh, travelled from New Delhi to Kolkata on a special flight and proceeded toward the border by helicopter, accompanied by Indian security personnel.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Clashes erupted near the border when security forces intercepted Awami League supporters heading to the crossing, resulting in at least seven deaths in Gopalganj.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Bangladesh subsequently summoned India's high commissioner to Dhaka to demand explanations regarding New Delhi's role in facilitating Hasina's journey to the border.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "A Bangladeshi tribunal sentenced her in absentia to death in November 2025 for crimes against humanity committed during the 2024 uprising, charges which she denies.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Michael Kugelman, a senior fellow at the Atlantic Council, stated that Hasina's continued threats to return would act as a nuisance or potential destabiliser for the government in Dhaka.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Sreeradha Datta, a specialist in India-Bangladesh relations, stated that India had handed Hasina a powerful political platform by turning an accused person into a hero.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Avinash Paliwal, a scholar of South Asian politics, warned that crackdowns against Awami League cadres risk sowing the seeds for an equally violent resistance.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unconfirmed whether Prime Minister Tarique Rahman will proceed with his proposed visit to India in January 2027.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Extradition",
+       "definition": "A formal legal process where one country surrenders a suspect to another jurisdiction for trial or punishment."
+      },
+      {
+       "term": "Crimes against humanity",
+       "definition": "Severe widespread offences directed against a civilian population, prosecuted under international or domestic criminal law."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "Sheikh Hasina is the 79-year-old leader of the Awami League party who ruled Bangladesh for 15 years before being toppled by a student-led uprising in August 2024.",
+        "why": [
+         "number(s) not in evidence: 15"
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "Sources note that it remains unknown whether India directly facilitated Hasina's travel to the border or whether New Delhi can preserve its influence without further alienating Dhaka.",
+        "why": [
+         "quote not found in S3"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "Hasina reached the Petrapole border post on the Indian side on Monday, where she was stopped and escorted back into India after Dhaka denied her travel documents and refused her entry.",
+        "why": [
+         "partial",
+         "Evidence does not mention her being specifically 'escorted back' into India after being stopped."
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "Tarique Rahman is the Prime Minister of Bangladesh whose government insists that Hasina must return solely through formal extradition proceedings under the bilateral treaty.",
+        "why": [
+         "contradicted",
+         "Tarique Rahman is an aide to the prime minister, not the prime minister himself."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+       "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+       "kind": "reporting",
+       "published": "2026-12-29T00:02:30+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+       "link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+       "excerpt": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. …",
+       "kind": "reporting",
+       "published": "2026-12-28T06:27:01+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2,
+     "region": "africa",
+     "adjustments": []
+    },
+    "id": "f83e209f0b",
+    "significance": 2,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News"
+    ],
+    "names": [
+     "sudan",
+     "ethiopia",
+     "rsf"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-29T11:22:35+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 407,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+      "published": "2026-12-29T11:55:12+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 1487,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Sudan accuses Ethiopia of supporting paramilitary forces",
+     "parts": {
+      "happened": [
+       {
+        "text": "Three people were killed in a drone attack by the Rapid Support Forces on government forces in Gallabat in eastern Sudan.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The International Organization for Migration stated that thousands of civilians have been displaced by the fighting in eastern Sudan.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Sudan recalled its ambassador to Ethiopia and declared its neighbour an aggressor state over alleged support for the paramilitary forces.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Sudan's civil war began in April 2023 following a power struggle between the country's military and the Rapid Support Forces.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Rapid Support Forces are a paramilitary group that has been fighting against the Sudanese army.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Ethiopia has denied allegations that it is supporting the paramilitary group or allowing attacks to be launched from its territory.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "United Nations Humanitarian Chief Tom Fletcher warned that the escalation risks causing a wider regional conflict.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Independent security analyst Amal Hamdan warned that Ethiopia risks drawing itself into a wider war by supporting the paramilitary group.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unclear whether the African Union will take meaningful action regarding the border clashes.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Independent verification of satellite images showing paramilitary incursions from Ethiopia has not been possible.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "International Organization for Migration",
+       "definition": "An intergovernmental agency that provides services and advice concerning migration and displaced populations."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 10,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "The first paragraph states the RSF conducted the drone attack, then later accuses Ethiopia of supporting the RSF."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+       "link": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+       "excerpt": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
+       "kind": "analysis",
+       "published": "2026-12-29T11:55:12+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 6,
+  "items": 355,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped saičić, serbia, vučić: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
