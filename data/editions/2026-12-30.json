@@ -1,0 +1,851 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T12:36:12.157252+00:00",
+ "candidates": 115,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "5f854c77390e",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "authors": [
+    "BrianKrebs"
+   ],
+   "published": "2026-12-29T23:17:21+00:00",
+   "bucket": "ai",
+   "excerpt": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026. So thank you for your readership -- long-timers, newcomers and drive-by critics alike.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1336,
+   "access": "free",
+   "lang": "en",
+   "score": 4.923,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "406a8010e4c3",
+   "title": "Granger Causality?",
+   "link": "https://econbrowser.com/archives/2026/12/granger-causality",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-30T02:14:18+00:00",
+   "bucket": "economy",
+   "excerpt": "There is a pattern in terms of significant legislation being passed and subsequent major military action, suggestive of Granger causality. HR 4405 is the Epstein Transparency Act. HR 9694/HR 185 is the Epstein Transparency Act II. Note that Epstein files were being released in increments, with the first batches on Dec 19-25, and the largest …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.8,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "c9a4291366ff",
+   "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+   "link": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+   "source": "The Conversation · Global",
+   "authors": [
+    "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College"
+   ],
+   "published": "2026-12-28T21:12:17+00:00",
+   "bucket": "mind",
+   "excerpt": "When its alliance with the Soviet Union brought sophisticated weapons to the island, Cuba – 90 miles off the Florida coast – used to be a military threat to the US. But there’s no evidence it is now.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1079,
+   "access": "free",
+   "lang": "en",
+   "score": 3.779,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "f30f8d0fd778",
+   "title": "Teen Mentors Open the Door to STEM Research",
+   "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Liz Wegerer"
+   ],
+   "published": "2026-12-29T19:00:03+00:00",
+   "bucket": "discovery",
+   "excerpt": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference. Her mentor and co-author, 10th-grader Diana Soltani, presented with her. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.56,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "7577c2f3ede2",
+   "title": "2026 Interconnects year in review",
+   "link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "source": "Interconnects",
+   "authors": [
+    "Nathan Lambert"
+   ],
+   "published": "2026-12-29T21:40:05+00:00",
+   "bucket": "ai",
+   "excerpt": "This was an unexpected transition year for me. I left Ai2, where I felt we were going from strength to strength in building great Olmo models, to my new path at Trillium Labs. This took much longer than I expected. I’ve learned many lessons on how long it takes, and how much hard work it takes, to get momentum on new impactful things. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 2086,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.723,
+   "why": [
+    "long-form",
+    "about the publisher"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "4ad64cfb686b",
+   "title": "How To Detect Microwave Popcorn Pops Reliably",
+   "link": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+   "source": "Hackaday",
+   "authors": [
+    "Donald Papp"
+   ],
+   "published": "2026-12-29T21:00:08+00:00",
+   "bucket": "discovery",
+   "excerpt": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 320,
+   "access": "free",
+   "lang": "en",
+   "score": 3.7,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "3c55896d1800",
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "link": "https://latent.space/p/ainews-gemini-4-breach/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-30T10:40:07+00:00",
+   "bucket": "ai",
+   "excerpt": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 7988,
+   "access": "free",
+   "lang": "en",
+   "score": 4.56,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "8fb64427ea",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "kyiv",
+     "ukraine",
+     "russia",
+     "year"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T11:29:11+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 430,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+      "link": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "published": "2026-12-30T09:10:03+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 479,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "‘I didn’t want to join a war’: claims of trafficking as Russian military enlists record numbers of foreign fighters",
+      "link": "https://www.theguardian.com/world/2026/dec/30/russia-war-ukraine-military-foreign-fighters-recuitment-trafficking",
+      "published": "2026-12-30T05:00:12+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1199,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+      "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-30T03:36:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 407,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+      "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+      "kind": "reporting",
+      "published": "2026-12-30T01:13:22+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Russia and Ukraine trade strikes ahead of New Year ceasefire",
+     "parts": {
+      "happened": [
+       {
+        "text": "Russia and Ukraine carried out deadly strikes against each other hours before a two-day New Year ceasefire was scheduled to begin.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "A Ukrainian strike on the border region of Kursk killed 10 people and injured 27 others in the town of Lgov, according to Russian authorities.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The current 48-hour truce is the second of three holiday ceasefires brokered by the United States during peace talks held in the United Arab Emirates.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ukrainian President Volodymyr Zelenskyy stated that the pre-ceasefire attacks deprive the results of diplomacy of any real meaning and show that Russian President Vladimir Putin wants to keep fighting.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "According to the Kyiv International Institute of Sociology, 80 percent of Ukrainians do not believe current negotiations will lead to a lasting peace.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": []
+     },
+     "terms": [
+      {
+       "term": "Ceasefire",
+       "definition": "A temporary suspension of fighting agreed upon by warring parties."
+      },
+      {
+       "term": "Prisoner of war",
+       "definition": "A person captured by a belligerent power during armed conflict."
+      },
+      {
+       "term": "Drone",
+       "definition": "An uncrewed aerial vehicle controlled remotely or autonomously."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.1",
+        "text": "Rescue operations were underway for the 223 miners trapped underground in Kryvyi Rih following a complete city blackout, with the final resolution of the transportation and energy disruptions still to be determined.",
+        "why": [
+         "number(s) not in evidence: 223"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "Russian attacks killed at least one person in Kyiv, injured several more, and knocked out power and water supplies across the capital and nine other regions.",
+        "why": [
+         "partial",
+         "Evidence mentions power outages, but does not explicitly state water supply was knocked out in ten regions."
+        ]
+       },
+       {
+        "id": "background.0",
+        "text": "The conflict began with Russia's full-scale invasion of Ukraine in February 2022, which has since led to massive military casualties and extensive recruitment of foreign fighters.",
+        "why": [
+         "partial",
+         "Claim mentions recruitment of foreign fighters which is not present in the provided evidence."
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "Ukrainian authorities did not comment on the reported strike in Lgov, and it remains unclear whether missile threats will persist throughout the day or if the temporary truces will hold.",
+        "why": [
+         "partial",
+         "Evidence confirms Ukrainian silence on Lgov, but does not confirm if ceasefire holding is uncertain."
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+       "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+       "kind": "reporting",
+       "published": "2026-12-30T11:29:11+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+       "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.",
+       "kind": "reporting",
+       "published": "2026-12-30T03:36:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "8eac71ef3f",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "cuba",
+     "trump",
+     "havana",
+     "democrats"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "What reasons are US leaders giving for Cuba strikes?",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-30T11:43:44+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1355,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+      "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+      "published": "2026-12-30T08:00:13+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 791,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "By attacking Cuba, what is Trump trying to achieve?",
+      "link": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T21:04:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1276,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-30T07:34:28+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "kind": "reporting",
+      "published": "2026-12-30T06:05:02+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "kind": "reporting",
+      "published": "2026-12-29T20:16:21+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-29T01:41:10+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US Strikes Havana Naval Shipyard and Military Facility",
+     "parts": {
+      "happened": [
+       {
+        "text": "The United States carried out a precision strike on a military facility and naval shipyard in Havana.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "According to Donald Trump, the military operation involved F-35 fighter jets dropping 32 bombs to destroy offensive drone and missile programmes.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "In response to the air strikes, Cuba announced the severance of diplomatic relations with the United States.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Donald Trump, United States president, has previously captured Venezuela's leader and taken control of its oil reserves following a brief invasion.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Cuba has been ruled by a single communist party for nearly seven decades following the 1959 takeover by Fidel Castro.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Miguel Díaz-Canel serves as Cuba's president, while Raúl Castro, the 95-year-old brother of Fidel Castro, is thought to retain significant influence behind the scenes.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Günther Maihold, a political scientist with the Institute for Latin American Studies at the Free University of Berlin, stated that the military strike serves as a continuation of previous economic strategies aimed at bringing about regime change in Cuba.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Michael Bustamante, a historian at the University of Miami, assumed Washington's main goal is to force the Cuban leadership to negotiate political reforms, leadership changes, and the opening of the economy to United States investment.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Democrats in the United States argued that the administration provided inadequate justification for the military action and vowed to rein in the president using a war powers resolution.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Experts remain divided on whether the operation was intended solely to destroy drones or formed part of a broader campaign to instigate governmental change.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The full extent of the damage caused by the air strikes remains unclear.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It is also uncertain whether Donald Trump intends the strike to be a one-off event or the opening salvo of a longer military offensive.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "War powers resolution",
+       "definition": "A legislative measure designed to limit or check a president's ability to initiate military actions abroad."
+      },
+      {
+       "term": "Regime change",
+       "definition": "The replacement of a government by an external power or through internal upheaval."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 12,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "The background mentions a fictional invasion of Venezuela that is unrelated to the Havana strikes.",
+        "The background provides irrelevant history about Fidel Castro that does not explain the current strike."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+       "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+       "kind": "reporting",
+       "published": "2026-12-29T01:41:10+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+       "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+       "excerpt": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted. …",
+       "kind": "reporting",
+       "published": "2026-12-30T08:00:13+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "c6fee92e67",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "china",
+     "dune",
+     "lama",
+     "chinese"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+      "published": "2026-12-30T08:07:37+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 365,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+      "published": "2026-12-30T05:40:44+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 356,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "DW",
+      "title": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+      "link": "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf",
+      "kind": "reporting",
+      "published": "2026-12-30T10:24:00+00:00"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+      "link": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+      "kind": "opinion",
+      "published": "2026-12-29T15:00:02+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "DW",
+      "link": "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf",
+      "error": "only 203 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "Dune movie set for China release after premiere cancellation",
+     "parts": {
+      "happened": [
+       {
+        "text": "Screenings in China of Dune: Part Three will go ahead from Thursday after an official notice and ticket platforms showed the film will begin general screening.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The release follows the recent cancellation of the film's local premiere following a controversy over remarks about the Dalai Lama.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Ticketing platforms showed viewings available from around midday on Thursday in Beijing and Shanghai.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Earlier this month, the film's costume designer was quoted saying a robe worn by lead actor Timothée Chalamet was inspired by a garment worn by the Tibetan spiritual leader.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Beijing views the exiled Dalai Lama as a separatist and condemns interactions with the Nobel Peace Prize winner.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The first two films in Denis Villeneuve's science-fiction adaptation previously earned tens of millions of dollars at the Chinese box office.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Foreign governments, companies, sports stars and filmmakers must navigate sensitive political issues in China.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Other cultural projects have faced recent setbacks in the country, including denied approvals for performances of the US musical Hamilton.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Neither Chinese authorities nor cinema operators gave a reason for the cancellation of the Dune premiere or other advance screenings.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "No specific reason was provided for the denial of performances for the musical Hamilton.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Weibo",
+       "definition": "A major Chinese microblogging social media platform."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 10,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "Dune: Part Three does not exist, as the current franchise has only released two films.",
+        "The title references a premiere cancellation for a film that has already released."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+       "link": "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The third film in the successful sci-fi series will be screened in China following a Dalai Lama controversey involving the movie's costume manager.",
+       "kind": "reporting",
+       "published": "2026-12-30T10:24:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+       "link": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+       "excerpt": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+       "kind": "reporting",
+       "published": "2026-12-30T08:07:37+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "582b889298",
+    "significance": 2,
+    "outlets": [
+     "DW",
+     "tagesschau"
+    ],
+    "names": [
+     "felipe",
+     "vox",
+     "feijoo"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Spain's King Felipe asks conservative leader Feijoo to form government",
+      "link": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-29T15:07:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 282,
+      "id": "S1"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "tagesschau",
+      "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+      "kind": "reporting",
+      "published": "2026-12-29T15:38:52+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "tagesschau",
+      "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+      "error": "only 244 words readable"
+     }
+    ],
+    "mode": "brief",
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Spain's King Felipe asks conservative leader Feijoo to form government",
+       "link": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Spain's conservative opposition leader, Alberto Nunez Feijoo, is set to become the country's next prime minister after the far-right Vox party pledged its support for him.",
+       "kind": "reporting",
+       "published": "2026-12-29T15:07:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "only 1 readable report(s)"
+   }
+  ],
+  "clusters_found": 12,
+  "items": 366,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
