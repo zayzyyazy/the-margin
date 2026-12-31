@@ -1,0 +1,737 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T12:54:18.361657+00:00",
+ "candidates": 116,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "071e9c9d43d1",
+   "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+   "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+   "source": "Ahead of AI",
+   "authors": [
+    "Sebastian Raschka, PhD"
+   ],
+   "published": "2026-12-31T12:06:14+00:00",
+   "bucket": "ai",
+   "excerpt": "I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress. As it is my yearly tradition at the end of the year, in this article, I am analyzing the major developments this year and discussing what we can expect next. I could probably write a whole book about what happened in 2026. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 11350,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.923,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "7a48f84d8e18",
+   "title": "Year-on-Year Core PCE Inflation vs. 2%",
+   "link": "https://econbrowser.com/archives/2026/12/year-on-year-core-pce-inflation-vs-2",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2026-12-30T01:22:12+00:00",
+   "bucket": "economy",
+   "excerpt": "Core PCE, Core PCE using market prices, and Truflation, all above Fed target: Figure 1: Year-on-Year Core PCE inflation (blue), Core PCE at market prices inflation (brown), and Truflation inflation (red). Daily Truflation converted to monthly averages. NBER defined peak-to-trough recession dates shaded gray. Sourcel BEA, Truflation via FRED, NBER.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 3.569,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "3b67a58857dd",
+   "title": "A Christmas Rose",
+   "link": "https://crookedtimber.org/2026/12/30/a-christmas-rose/",
+   "source": "Crooked Timber",
+   "authors": [
+    "Doug Muir"
+   ],
+   "published": "2026-12-30T15:34:55+00:00",
+   "bucket": "mind",
+   "excerpt": "Literally. Was out walking today and came across this little guy: This plant has a bunch of different names, but you may have heard of it as a “Christmas Rose”. That’s because, at least in Central and Northern Europe, it blooms around Christmas or New Year’s. This sent me down a brief rabbit hole: what’s …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 1676,
+   "access": "free",
+   "lang": "en",
+   "score": 4.255,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "3eed99b22ada",
+   "title": "11 Engineering Milestones to Expect in 2027",
+   "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Gwendolyn Rak"
+   ],
+   "published": "2026-12-30T15:00:03+00:00",
+   "bucket": "discovery",
+   "excerpt": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.488,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "24527f6383d8",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "source": "Latent Space",
+   "authors": [
+    "Basil Chatha"
+   ],
+   "published": "2026-12-30T22:45:31+00:00",
+   "bucket": "ai",
+   "excerpt": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 21545,
+   "access": "free",
+   "lang": "en",
+   "score": 4.66,
+   "why": [
+    "long-form",
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "87f3c1574ec3",
+   "title": "Vox Populi 68% Vox Dei",
+   "link": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+   "source": "Astral Codex Ten",
+   "authors": [
+    "Scott Alexander"
+   ],
+   "published": "2026-12-31T02:08:07+00:00",
+   "bucket": "mind",
+   "excerpt": "Earlier this month, I asked people to stop treating the opinion of the majority - aka the “ real Americans ” - as some sort of useful oracle. I cited Ibsen’s “the majority is always wrong” and well-known corroborating examples, like how most people opposed abolition before the Civil War. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 792,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 3.694,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "b4fdb03ade5d",
+   "title": "Quoting Helen Toner",
+   "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2026-12-30T12:44:22+00:00",
+   "bucket": "ai",
+   "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics, gemini, google, generative-ai, ai, llms",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.422,
+   "why": [],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 4,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "3e5c8229c9",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "iran",
+     "trump",
+     "foreign",
+     "iranian"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T12:33:17+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 654,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "published": "2026-12-31T11:43:09+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 855,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+      "link": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T10:23:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 433,
+      "id": "S3"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+      "published": "2026-12-31T08:39:21+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 321,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Iran warns it is ready as United States considers strikes",
+     "parts": {
+      "happened": [
+       {
+        "text": "Following the reports of potential new strikes, global oil prices jumped by more than 6% on Thursday morning.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "United States and Israeli forces launched a joint military attack on Iran in February, resulting in the death of Supreme Leader Ayatollah Ali Khamenei and spreading a war across the Middle East.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "A preliminary agreement to end the war in June collapsed within weeks after Iran resumed attacks on commercial vessels and the United States reinstated its naval blockade.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Donald Trump is the president of the United States and Abbas Araghchi serves as Iran's foreign minister.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Analyst June Goh stated that a fresh strike could provoke stronger Iranian retaliation regarding ship-to-ship activity in the Strait of Hormuz.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "The potential military escalation threatens to disrupt regional stability and vital trade routes further.",
+        "kind": "interp",
+        "cites": []
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Officials noted that Donald Trump has not yet made a final decision on whether to launch the new strikes.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Advisers remain divided on whether short combat operations would successfully persuade Iran to resume negotiations or halt attacks on shipping.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It remains unclear if the anniversary of mass anti-government protests will trigger renewed unrest or protests within Iran.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Brent crude",
+       "definition": "A major trading classification of sweet light crude oil that serves as a benchmark price for purchases of oil worldwide."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "Iranian Foreign Minister Abbas Araghchi stated that the country's armed forces are locked and loaded to confront any new aggression.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Abbas Araghchi warned that any major United States strikes would imperil the rest of the Middle East and undermine diplomatic efforts to end the war.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "happened.0",
+        "text": "United States President Donald Trump met top advisers at his Florida residence to discuss whether to resume major combat operations against Iran.",
+        "why": [
+         "partial",
+         "Claim states this as fact, but evidence identifies these as reports by media outlets."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+       "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+       "kind": "reporting",
+       "published": "2026-12-31T12:33:17+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+       "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+       "excerpt": "Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on terms acceptable to Washington. …",
+       "kind": "reporting",
+       "published": "2026-12-31T11:43:09+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "c8ba935bd5",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "ukraine",
+     "russia",
+     "trump",
+     "putin"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+      "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T12:27:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 330,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T11:25:36+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 890,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "published": "2026-12-30T23:18:16+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 812,
+      "id": "S3"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Russia and Ukraine exchange prisoners amid temporary holiday ceasefires",
+     "parts": {
+      "happened": [
+       {
+        "text": "The exchange coincided with a 48-hour New Year ceasefire brokered by the United States.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Ahead of the truce, Russian strikes targeted Ukrainian energy infrastructure while a Ukrainian drone strike hit the Russian border region of Kursk.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The conflict began with Russia's full-scale invasion of Ukraine in 2022 and approaches its fifth year.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "US President Donald Trump and Russian President Vladimir Putin held a phone call to discuss holiday ceasefires and potential peace talks in Abu Dhabi.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ukrainian President Volodymyr Zelenskyy stated that statements disguising Russian intentions do not help bring peace and only serve to divert global attention away from the war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Many Ukrainians remain sceptical about the long-term benefits of brief ceasefires that are followed by intensified attacks and ongoing power outages.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "According to the Kyiv International Institute of Sociology, eighty per cent of Ukrainians do not believe that the current negotiations will lead to a lasting peace.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Russia accused Ukraine of committing hundreds of violations during the newly implemented New Year ceasefire, allegations that did not receive an immediate comment from Kyiv.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Prisoner of war",
+       "definition": "A combatant who is held captive by an enemy power during or immediately after an armed conflict."
+      },
+      {
+       "term": "Ceasefire",
+       "definition": "A temporary stoppage of a war in which each side agrees with the other to suspend aggressive actions."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.0",
+        "text": "Russia and Ukraine carried out a prisoner exchange involving 350 personnel from each side, completing a larger swap of 1,400 individuals.",
+        "why": [
+         "number(s) not in evidence: 1400"
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+       "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
+       "kind": "reporting",
+       "published": "2026-12-31T12:27:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+       "kind": "reporting",
+       "published": "2026-12-31T11:25:36+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "asia-pacific",
+     "adjustments": []
+    },
+    "id": "28e4998172",
+    "significance": 4,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian",
+     "tagesschau"
+    ],
+    "names": [
+     "trump",
+     "chinese",
+     "china",
+     "business"
+    ],
+    "sources": [
+     {
+      "outlet": "The Guardian",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "published": "2026-12-31T10:27:05+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 637,
+      "id": "S1"
+     },
+     {
+      "outlet": "tagesschau",
+      "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+      "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+      "published": "2026-12-31T09:39:06+00:00",
+      "kind": "reporting",
+      "lang": "de",
+      "words": 287,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "US: Trump signs bill banning Chinese cars until 2042",
+      "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T08:22:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 351,
+      "id": "S3"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T07:20:23+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 523,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Donald Trump bans Chinese car sales in America until 2042",
+     "parts": {
+      "happened": [
+       {
+        "text": "Donald Trump signed legislation that bans the manufacture, import and sale of Chinese motor vehicles and related technology in the United States until at least 2042.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "On the same day, Trump also signed a proclamation to impose a 15% tariff on refined copper imports starting on 1 January, which will rise to 30% a year later.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The legislation targeting car imports was passed by Congress on 17 December with broad bipartisan support from both Republicans and Democrats.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Before the outright ban, Chinese cars were already in effect kept off the American market due to punishingly high tariffs.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Lawmakers argued that Chinese carmakers could seize a significant share of the domestic market and pose national security risks by collecting data from American drivers.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Critics argued that the legislation would keep out low-cost, high-quality electric vehicles at a time when American companies are dropping electric vehicle models.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The Alliance for Automotive Innovation stated that the move gives American companies a chance to remain competitive worldwide while protecting local manufacturing employees.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unclear what specific retaliatory measures Beijing will take to safeguard the rights and interests of Chinese companies.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The long-term effects of the ban on trade relations between Washington and Beijing remain to be seen.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Tariff",
+       "definition": "A tax imposed by a government on imported goods and services."
+      },
+      {
+       "term": "Electric Vehicle",
+       "definition": "A motor vehicle powered by one or more electric motors using energy stored in rechargeable batteries."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.1",
+        "text": "The measure, known as the Connected Vehicle Security Act of 2026, also allows the United States Department of Commerce to extend the ban indefinitely.",
+        "why": [
+         "number(s) not in evidence: 2026"
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "The Chinese foreign ministry spokesperson Mao Ning stated that the measures harm the interests of American consumers, jeopardise industrial development and disrupt global supply chains.",
+        "why": [
+         "quote not found in S1"
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+       "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+       "excerpt": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. …",
+       "kind": "reporting",
+       "published": "2026-12-31T10:27:05+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "DW",
+       "title": "US: Trump signs bill banning Chinese cars until 2042",
+       "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests.",
+       "kind": "reporting",
+       "published": "2026-12-31T08:22:00+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 13,
+  "items": 359,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [
+   "dropped cuba, havana, díaz-canel: no report squarely about it"
+  ],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
