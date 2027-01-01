@@ -1,0 +1,943 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T13:26:59.181471+00:00",
+ "candidates": 114,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "8daf7b18725e",
+   "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+   "link": "https://www.construction-physics.com/p/the-federal-government-should-do",
+   "source": "Construction Physics",
+   "authors": [
+    "Brian Potter"
+   ],
+   "published": "2026-12-31T13:02:34+00:00",
+   "bucket": "economy",
+   "excerpt": "In 2024, the National Highway Traffic Safety Administration (NHTSA) issued a new rule that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use sensors to detect if a crash is imminent and automatically hit the brakes.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1684,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 5.851,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "48170ed5203c",
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2026-12-31T06:33:49+00:00",
+   "bucket": "ai",
+   "excerpt": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 7194,
+   "access": "free",
+   "lang": "en",
+   "score": 4.451,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "75bceeb8d7c4",
+   "title": "Lifting weights may offer greater benefits than aerobic exercise for easing depression",
+   "link": "https://theconversation.com/lifting-weights-may-offer-greater-benefits-than-aerobic-exercise-for-easing-depression-297553",
+   "source": "The Conversation · Global",
+   "authors": [
+    "Darragh O'Sullivan, Assistant Professor of Exercise Psychology, University of Limerick"
+   ],
+   "published": "2026-12-30T13:55:27+00:00",
+   "bucket": "mind",
+   "excerpt": "Strength training could be particularly beneficial for people with depression, and even short sessions with light weights may help.",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 1002,
+   "access": "free",
+   "lang": "en",
+   "score": 3.094,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "62f1190951ce",
+   "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+   "link": "https://spectrum.ieee.org/computer-science-board-game",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Willie D. Jones"
+   ],
+   "published": "2026-12-31T19:00:02+00:00",
+   "bucket": "discovery",
+   "excerpt": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared. The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRADE: Member ALMA MATERS: Drexel University, Philadelphia National Technological University, Fort Collins, Colo. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.488,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "6b70f554c118",
+   "title": "Quoting Ben Collins",
+   "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2027-01-01T01:39:12+00:00",
+   "bucket": "ai",
+   "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.424,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "2c772915554e",
+   "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+   "link": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+   "source": "Hackaday",
+   "authors": [
+    "Maya Posch"
+   ],
+   "published": "2027-01-01T00:00:51+00:00",
+   "bucket": "discovery",
+   "excerpt": "With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it’s little wonder …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 316,
+   "access": "free",
+   "lang": "en",
+   "score": 3.7,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "5874efa2ee46",
+   "title": "Until breathing feels good",
+   "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+   "source": "MIT Technology Review",
+   "authors": [
+    "Rich Larson"
+   ],
+   "published": "2027-01-01T10:00:00+00:00",
+   "bucket": "ai",
+   "excerpt": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 6361,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.123,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 5.0,
+     "region": "russia-ukraine",
+     "adjustments": []
+    },
+    "id": "d250c13dce",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "ukraine",
+     "russia",
+     "ukrainian",
+     "russian"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+      "published": "2027-01-01T12:52:59+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1002,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T20:15:31+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 982,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+      "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T12:27:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 371,
+      "id": "S3"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+      "link": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+      "published": "2027-01-01T01:10:10+00:00",
+      "kind": "analysis",
+      "lang": "en",
+      "words": 659,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2027-01-01T10:43:59+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Russia and Ukraine exchange prisoners as New Year ceasefire holds",
+     "parts": {
+      "happened": [
+       {
+        "text": "Russia and Ukraine exchanged hundreds of prisoners of war on the first day of a New Year ceasefire.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The truce took effect at twenty-three hours on Wednesday and was scheduled to last until the evening of January first.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Both sides accused each other of violating the agreement while acknowledging a general decrease in the intensity of fire.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The prisoner exchanges and holiday truces are part of broader United States-led peace efforts.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Volodymyr Zelenskyy is the president of Ukraine and Vladimir Putin is the president of Russia.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The conflict began with Russia's full-scale invasion of Ukraine in twenty-twenty-two.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Ukrians experienced a rare respite from near-constant aerial strikes during the holiday pause.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       },
+       {
+        "text": "Many Ukrainians remain doubtful that short holiday ceasefires will bring them closer to ending the war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Polling indicates that a vast majority of Ukrainians do not believe current negotiations will lead to a lasting peace.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The exact number of violations committed by each side during the truces is disputed.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Ceasefire",
+       "definition": "A temporary stoppage of a war in which each side agrees with the other to suspend fighting."
+      },
+      {
+       "term": "Prisoner of war",
+       "definition": "A combatant who is held in custody by an enemy power during or immediately after an armed conflict."
+      },
+      {
+       "term": "Ballistic missile",
+       "definition": "A missile that has a guided ballistic trajectory for usually sub-orbital flight."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "uncertain.2",
+        "text": "The ultimate trajectory of the peace process and the true intentions behind the Kremlin's ceasefire agreements remain unclear to observers.",
+        "why": [
+         "interpretation attributes a view to someone"
+        ]
+       },
+       {
+        "id": "uncertain.0",
+        "text": "It remains unconfirmed whether future rounds of negotiations will successfully take place in Abu Dhabi in January.",
+        "why": [
+         "partial",
+         "Evidence states leaders discussed the meeting; it does not confirm the status of the plans."
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "Al Jazeera",
+       "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+       "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+       "excerpt": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+       "kind": "reporting",
+       "published": "2027-01-01T12:52:59+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+       "kind": "reporting",
+       "published": "2026-12-31T20:15:31+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "americas",
+     "adjustments": []
+    },
+    "id": "d8133dc79d",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "trump",
+     "washington",
+     "chinese",
+     "river"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Iran to host meeting with five regional countries: Why it matters",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+      "published": "2027-01-01T13:20:02+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1196,
+      "id": "S1"
+     },
+     {
+      "outlet": "DW",
+      "title": "US: Trump signs aviation safety bill after deadly midair collision",
+      "link": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T16:18:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 314,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "published": "2026-12-31T10:27:05+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 637,
+      "id": "S3"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T07:20:23+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 523,
+      "id": "S4"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "US bans Chinese vehicle sales until 2042",
+     "parts": {
+      "happened": [
+       {
+        "text": "Donald Trump has signed legislation that bans the sale of Chinese cars in the United States until at least 2042.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The new measure also prohibits the manufacture or import of certain automotive parts and software linked to China, Russia, Iran or North Korea.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Additionally, the legislation grants the United States Commerce Department the authority to extend the vehicle ban indefinitely.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Lawmakers argued that Chinese carmakers could seize a significant share of the American market and endanger national security by collecting data from drivers.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Chinese cars were already effectively kept off the American market due to high tariffs.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "The legislation targeting car imports is known as the Connected Vehicle Security Act.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "The outright ban threatens to escalate persistent trade tensions between the world's two largest economies.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       },
+       {
+        "text": "Critics point out that the legislation will keep out low-cost electric vehicles at a time when domestic companies are dropping electric vehicle models.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "It remains unclear how China will retaliate against the newly enacted ban.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Tariff",
+       "definition": "A tax imposed by a government on imported goods and services."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.1",
+        "text": "Beijing criticised the action as a protectionist measure that disrupts global supply chains and violates the principles of a market economy.",
+        "why": [
+         "partial",
+         "The claim states the criticism as objective fact rather than attributed to Beijing."
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+       "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+       "excerpt": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns. …",
+       "kind": "reporting",
+       "published": "2026-12-31T10:27:05+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "BBC News",
+       "title": "Trump signs legislation to ban Chinese cars from US market",
+       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+       "kind": "reporting",
+       "published": "2026-12-31T07:20:23+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "ad152e6f08",
+    "significance": 4,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "havana",
+     "cuba",
+     "cubans",
+     "bbc"
+    ],
+    "sources": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+      "published": "2027-01-01T10:37:01+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1225,
+      "id": "S1"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-31T21:12:28+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 700,
+      "id": "S2"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "published": "2026-12-31T18:24:38+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 536,
+      "id": "S3"
+     },
+     {
+      "outlet": "DW",
+      "title": "After US airstrikes, an uneasy calm in Havana",
+      "link": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf",
+      "published": "2026-12-31T15:46:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1141,
+      "id": "S4"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2027-01-01T08:12:45+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2026-12-31T21:09:02+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Uneasy Calm in Havana After United States Airstrikes",
+     "parts": {
+      "happened": [
+       {
+        "text": "Following the attack, Cuba severed its remaining diplomatic ties with the United States and expelled American diplomats from the capital.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Cuban authorities also released a prominent dissident from detention under house arrest after he was accused of incitement to commit a crime.",
+        "kind": "fact",
+        "cites": [
+         "S3"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Donald Trump is the President of the United States, and Miguel Díaz-Canel is the President of Cuba.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Marco Rubio serves as the United States Secretary of State and has been pushing for increased dominance across the Western Hemisphere.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The United States previously halted all oil shipments to Cuba following the abduction of Venezuelan President Nicolás Maduro in January 2026, creating severe energy shortages on the island.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Cuba’s deputy foreign minister stated that there is a possibility of serious and responsible dialogue between Washington and Havana.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Observers believe that Donald Trump wishes to replace Cuba's leadership with a style of governance similar to that established in Venezuela.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "An analyst at the International Crisis Group cautioned that Washington's bet that air strikes would force Havana to give in is far from certain to pay off.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Independent experts and intelligence assessments have cast doubt on whether Cuba possessed offensive drone capabilities capable of threatening the United States mainland.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Conflicting claims persist regarding whether bilateral talks are currently taking place between American and Cuban officials.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Officials note that the future stance of the United States and the immediate next steps in the diplomatic crisis remain subject to a high degree of uncertainty.",
+        "kind": "fact",
+        "cites": [
+         "S4"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Embargo",
+       "definition": "A general definition for an official government ban on trade or commercial activity with a particular country."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.0",
+        "text": "United States military forces carried out a precision strike that destroyed a military facility and naval shipyard in Havana.",
+        "why": [
+         "quote not found in S1"
+        ]
+       }
+      ],
+      "checked": 11,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+       "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+       "excerpt": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+       "kind": "reporting",
+       "published": "2026-12-31T21:12:28+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+       "link": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+       "excerpt": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
+       "kind": "reporting",
+       "published": "2027-01-01T10:37:01+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 4.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "60e1d22c84",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "trump",
+     "american",
+     "cuba",
+     "america"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T04:10:27+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 766,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+      "published": "2026-12-31T11:00:49+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 761,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+      "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+      "kind": "opinion",
+      "published": "2027-01-01T07:06:38+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Donald Trump raises tariffs on Canada amid ongoing trade disputes",
+     "parts": {
+      "happened": [
+       {
+        "text": "President Donald Trump signed a proclamation raising US tariffs on Canadian vehicles from 25% to 35%.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Canadian core automobile parts will also face a 35% levy when the measure goes into effect in a week.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Canada and the United States have been engaged in a trade war since Trump launched a tariff scheme on most US trade partners upon returning to the White House.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Canadian Prime Minister Mark Carney condemned the new levies as entirely unjustified.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Experts say the levies could result in disruptions to North America's motor industry.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Prime Minister Mark Carney stated that the tariffs will harm the entire North American automotive industry, which directly employs workers across Canada, Mexico and the United States.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The future of the free trade deal between Canada, the US and Mexico remains uncertain after the Trump administration stated it did not want to renew it in its current form.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Despite the collapse of previous talks, negotiations between the three North American countries remain ongoing.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Tariff",
+       "definition": "A tax imposed by a government on imported goods and services from other countries."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [],
+      "checked": 8,
+      "coherence": {
+       "coherent": false,
+       "problems": [
+        "Mark Carney is incorrectly identified as the Prime Minister of Canada.",
+        "The explanation refers to the collapse of talks while stating negotiations remain ongoing, which is contradictory."
+       ]
+      }
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+       "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+       "excerpt": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. …",
+       "kind": "reporting",
+       "published": "2026-12-31T11:00:49+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 14,
+  "items": 360,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
