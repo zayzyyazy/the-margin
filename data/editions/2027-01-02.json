@@ -1,0 +1,915 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T11:58:40.524453+00:00",
+ "candidates": 117,
+ "sources_active": 52,
+ "sources_ok": 50,
+ "sources_failed": [
+  "Import AI",
+  "Bruegel"
+ ],
+ "items": [
+  {
+   "id": "69888e4e9bc1",
+   "title": "My AI Predictions for 2027",
+   "link": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+   "source": "Ahead of AI",
+   "authors": [
+    "Sebastian Raschka, PhD"
+   ],
+   "published": "2027-01-02T05:12:57+00:00",
+   "bucket": "ai",
+   "excerpt": "Happy New Year! My annual State of LLMs 2026 article got a bit out of hand this time. I ended up with 12,000 words and 48 figures, and I could probably spend several hours talking about all the technical developments from last year. So, for this 20-minute episode, I thought it would be more fun to focus on the predictions. …",
+   "excerpt_origin": "opening of the feed's full text",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "partly paywalled",
+   "lang": "en",
+   "score": 4.855,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "9f2a35ce400e",
+   "title": "Guest Contribution: “The most important event of the past year”",
+   "link": "https://econbrowser.com/archives/2027/01/guest-contribution-the-most-important-event-of-the-past-year",
+   "source": "Econbrowser",
+   "authors": [
+    "Menzie Chinn"
+   ],
+   "published": "2027-01-01T22:52:26+00:00",
+   "bucket": "economy",
+   "excerpt": "Today, we present a guest post written by Jeffrey Frankel, Harpel Professor at Harvard’s Kennedy School of Government, and formerly a member of the White House Council of Economic Advisers. A shorter version was published in Project Syndicate. December 31 — Many events contend for the title of most important of 2026. Is it the AI boom, …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 943,
+   "access": "free",
+   "lang": "en",
+   "score": 4.1,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a150eb68a5d1",
+   "title": "Would you run (or walk) a mile for a glass of wine?",
+   "link": "https://crookedtimber.org/2027/01/02/would-you-run-or-walk-a-mile-for-a-glass-of-wine/",
+   "source": "Crooked Timber",
+   "authors": [
+    "John Q"
+   ],
+   "published": "2027-01-02T06:48:05+00:00",
+   "bucket": "mind",
+   "excerpt": "As is traditional on New Year’s Day, lots of us are thinking about resolutions for a healthier life. Emma Joyce in the Guardian looks at the long and daunting list of recommendations. I’d need to: drink eight glasses of water a day; eat seven servings of fruits and vegetables; consume 46g of protein (the recommended …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 745,
+   "access": "free",
+   "lang": "en",
+   "score": 3.839,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "a9f15606bb54",
+   "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+   "link": "https://spectrum.ieee.org/rd-spending",
+   "source": "IEEE Spectrum",
+   "authors": [
+    "Glenn Zorpette"
+   ],
+   "published": "2027-01-01T14:00:02+00:00",
+   "bucket": "discovery",
+   "excerpt": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you correct for purchasing power parity (PPP). …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.455,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "05a6b90f4ae6",
+   "title": "No more trivial problems",
+   "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "source": "Simon Willison's Weblog",
+   "authors": [],
+   "published": "2027-01-02T09:01:52+00:00",
+   "bucket": "ai",
+   "excerpt": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming, coding-agents",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 0,
+   "access": "free",
+   "lang": "en",
+   "score": 4.424,
+   "why": [],
+   "also_in": null
+  },
+  {
+   "id": "d494b827902b",
+   "title": "[Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space",
+   "link": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/",
+   "source": "Hackaday",
+   "authors": [
+    "Adam Fabio"
+   ],
+   "published": "2027-01-01T18:00:36+00:00",
+   "bucket": "discovery",
+   "excerpt": "[Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier transform infrared spectroscopy. He takes us from first principles …",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": true,
+   "full_words": 629,
+   "access": "free",
+   "lang": "en",
+   "score": 4.2,
+   "why": [
+    "explanatory"
+   ],
+   "also_in": null
+  },
+  {
+   "id": "33639b90eff9",
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "link": "https://latent.space/p/ainews-grok-5/",
+   "source": "Latent Space",
+   "authors": [
+    "swyx.ai"
+   ],
+   "published": "2027-01-01T02:03:22+00:00",
+   "bucket": "ai",
+   "excerpt": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+   "excerpt_origin": "feed summary",
+   "excerpt_shortened": false,
+   "full_words": 8653,
+   "access": "free",
+   "lang": "en",
+   "score": 3.92,
+   "why": [
+    "long-form"
+   ],
+   "also_in": null
+  }
+ ],
+ "world": {
+  "developments": [
+   {
+    "selection": {
+     "score": 3,
+     "region": "mena",
+     "adjustments": []
+    },
+    "id": "6c4cad3de3",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "DW"
+    ],
+    "names": [
+     "iran",
+     "israel",
+     "tehran",
+     "gulf"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Iran retaliates after US, Israel launch new strikes",
+      "link": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-02T11:31:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1902,
+      "id": "S1"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "published": "2027-01-02T10:00:45+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 1539,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "Al Jazeera",
+      "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+      "kind": "reporting",
+      "published": "2027-01-02T08:57:50+00:00"
+     },
+     {
+      "outlet": "BBC News",
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "kind": "analysis",
+      "published": "2027-01-02T11:15:04+00:00"
+     }
+    ],
+    "fetch_failures": [
+     {
+      "outlet": "BBC News",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "error": "only 87 words readable"
+     }
+    ],
+    "mode": "brief",
+    "explained": {
+     "headline": "US and Israel resume military strikes on Iran as conflict escalates",
+     "parts": {
+      "happened": [
+       {
+        "text": "Renewed United States and Israeli airstrikes struck at least 27 of Iran's 31 provinces, killing 97 people and injuring 389 others.",
+        "kind": "fact",
+        "cites": [
+         "S1",
+         "S2"
+        ]
+       },
+       {
+        "text": "Iran retaliated by launching missiles and drones at Israel and neighbouring Gulf countries that host United States military assets.",
+        "kind": "fact",
+        "cites": [
+         "S1",
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The conflict between the United States, Israel and Iran began on February 28, when joint strikes assassinated then Supreme Leader Ali Khamenei.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Mojtaba Khamenei succeeded his father as Iran's supreme leader, becoming the highest political and religious authority in the country.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "The current escalation follows previous military engagements including a 12-day war in June 2025 and a 40-war starting in February.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "European Union leaders Ursula von der Leyen and Antonio Costa warned that the escalation poses a threat to global peace and stability.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Military and intelligence analyst Elijah Magnier stated that Tehran's strategic objective is to increase the political and economic costs of the war until Washington considers a negotiated settlement.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Former United States diplomat Henry Ensher warned that if Iran lands a missile causing heavy casualties on United States forces, it would force an escalation requiring an even greater commitment of American resources.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "The Israeli military stated it is currently assessing the results of the strike on Mojtaba Khamenei to ascertain whether he is dead.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Analysts note that it remains uncertain whether more countries will become direct participants or how far the geographical limits and duration of the war will extend.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The sources show that there is no clear off-ramp or defined endpoint for the military operations.",
+        "kind": "interp",
+        "cites": []
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Supreme Leader",
+       "definition": "The head of state and highest political and religious authority in Iran."
+      },
+      {
+       "term": "International Atomic Energy Agency",
+       "definition": "An international organisation that seeks to promote the peaceful use of nuclear energy and inhibit its use for military purposes."
+      },
+      {
+       "term": "Islamic Revolutionary Guard Corps",
+       "definition": "A multi-branch military organisation tasked with defending Iran's Islamic system and domestic security."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "The Israeli army confirmed that it targeted Iran's Supreme Leader Mojtaba Khamenei and struck nuclear facilities, while Iranian state television reported the death of senior security official Ali Bagheri Kani.",
+        "why": [
+         "quote not found in S1"
+        ]
+       }
+      ],
+      "checked": 10,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "DW",
+       "title": "Iran retaliates after US, Israel launch new strikes",
+       "link": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
+       "excerpt": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
+       "kind": "reporting",
+       "published": "2027-01-02T11:31:00+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "Al Jazeera",
+       "title": "As US, Israel resume strikes on Iran, what happens next?",
+       "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+       "excerpt": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+       "kind": "reporting",
+       "published": "2027-01-02T10:00:45+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3.0,
+     "region": "global",
+     "adjustments": []
+    },
+    "id": "0fe5b41f69",
+    "significance": 2,
+    "outlets": [
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "cuban",
+     "cuba",
+     "act",
+     "trump"
+    ],
+    "sources": [
+     {
+      "outlet": "DW",
+      "title": "Cuba marks revolution anniversary amid questions over US strikes",
+      "link": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-01T20:48:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 556,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "published": "2027-01-01T01:02:27+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 436,
+      "id": "S2"
+     }
+    ],
+    "also": [],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Trump invokes 1950s anti-communist law following military strikes on Cuba",
+     "parts": {
+      "happened": [
+       {
+        "text": "Donald Trump directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a 1950s law that targeted the Communist party.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Cuba marked the anniversary of its revolution on Friday while confirming that a military-industrial facility targeted by United States strikes had housed a drone manufacturing operation.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Relations between the United States and Cuba have involved decades of hostility since revolutionary leader Fidel Castro established a socialist state following the departure of dictator Fulgencio Batista.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "US intelligence indicated that Cuba relied heavily on China for advanced components and received technical support from international partners including Russia, though no preparation to attack the United States was established.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Trump also left open the possibility of deploying United States ground troops to bring about regime change in Cuba.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Free-speech experts stated that the Communist Control Act is a blatant violation of the First Amendment that is unlikely to withstand legal scrutiny.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Separate United States media reports indicated that a Central Intelligence Agency assessment had found Cuban drones were incapable of reaching the United States mainland.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "First Amendment",
+       "definition": "The constitutional provision protecting freedoms including speech, religion and assembly in the United States."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "background.0",
+        "text": "The Communist Control Act was signed by President Dwight D Eisenhower in 1954 and has rarely been deployed in the past 70 years.",
+        "why": [
+         "number(s) not in evidence: 1954"
+        ]
+       },
+       {
+        "id": "background.1",
+        "text": "Cuba severed its remaining diplomatic ties with Washington following the strikes, with President Miguel Diaz-Canel describing the attack as an international crime.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Trump stated that he wanted to prevent extremist organizations operating inside the United States from illegally conspiring with the Cuban regime or seeking to overthrow the United States system of government.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "Nico Perrino of the free-speech organization Fire stated that using the act against those who have praised Cuba's government would be entirely unconstitutional.",
+        "why": [
+         "quote not found in S2"
+        ]
+       }
+      ],
+      "checked": 8,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+       "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+       "excerpt": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. …",
+       "kind": "reporting",
+       "published": "2027-01-01T01:02:27+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 3,
+     "region": "europe",
+     "adjustments": []
+    },
+    "id": "d4a1703d0e",
+    "significance": 3,
+    "outlets": [
+     "BBC News",
+     "DW",
+     "The Guardian"
+    ],
+    "names": [
+     "crans-montana",
+     "swiss",
+     "one",
+     "switzerland"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-01T15:21:46+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 673,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+      "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+      "published": "2027-01-01T13:49:01+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 912,
+      "id": "S2"
+     },
+     {
+      "outlet": "DW",
+      "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+      "link": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
+      "published": "2027-01-01T11:11:00+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 313,
+      "id": "S3"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "BBC News",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "kind": "reporting",
+      "published": "2027-01-01T12:16:53+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Swiss mark one year since fatal Crans-Montana bar fire",
+     "parts": {
+      "happened": [
+       {
+        "text": "A year after a devastating bar fire in Crans-Montana, hundreds of mourners, survivors and officials gathered for an official memorial ceremony in Grône.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "Le Constellation was a basement bar packed with young partygoers celebrating the arrival of the new year when the tragedy struck.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "Seventeen people, including the bar's French owners Jacques and Jessica Moretti and the mayor Nicolas Féraud, have been placed under formal investigation.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "Legal representatives have warned that the complex legal proceedings and potential trials could take as long as seven or eight years.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "No-one has yet been formally held to account or charged in connection with the fire, as police and judicial investigations continue.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       },
+       {
+        "text": "It remains unclear precisely when criminal trials will begin or how long the extensive evidence review will ultimately take to reach a conclusion.",
+        "kind": "fact",
+        "cites": [
+         "S1"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "Canton",
+       "definition": "A member state or administrative division within the Swiss Confederation."
+      },
+      {
+       "term": "Sparkler",
+       "definition": "A hand-held pyrotechnic device that burns slowly while emitting coloured flames and sparks."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "happened.2",
+        "text": "The blaze killed 41 people, more than half of them under the age of 18, and left another 115 individuals injured with severe burns and other wounds.",
+        "why": [
+         "number(s) not in evidence: 115, 18"
+        ]
+       },
+       {
+        "id": "background.2",
+        "text": "Local authorities subsequently admitted that annual fire safety inspections had not been conducted at the establishment since 2019.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "matters.0",
+        "text": "Addressing the anniversary gathering, the newly installed Swiss president Ignazio Cassis told survivors and families that they have a right to truth and justice.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "matters.1",
+        "text": "The public prosecutor's office stated that the ongoing investigation will proceed promptly while taking the time needed to clarify all circumstances.",
+        "why": [
+         "quote not found in S2"
+        ]
+       },
+       {
+        "id": "happened.1",
+        "text": "The fire broke out at the Le Constellation bar shortly after midnight on New Year's Day in 2026, when sparklers attached to champagne bottles ignited ceiling insulation.",
+        "why": [
+         "partial",
+         "The fire started at 1:26 am, not shortly after midnight."
+        ]
+       }
+      ],
+      "checked": 7,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "BBC News",
+       "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+       "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+       "excerpt": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+       "kind": "reporting",
+       "published": "2027-01-01T15:21:46+00:00",
+       "lang": "en"
+      },
+      {
+       "outlet": "The Guardian",
+       "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+       "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+       "excerpt": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. …",
+       "kind": "reporting",
+       "published": "2027-01-01T13:49:01+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   },
+   {
+    "selection": {
+     "score": 2.5,
+     "region": "russia-ukraine",
+     "adjustments": [
+      "covered in a recent edition"
+     ]
+    },
+    "id": "a2afff0668",
+    "significance": 3,
+    "outlets": [
+     "Al Jazeera",
+     "BBC News",
+     "The Guardian"
+    ],
+    "names": [
+     "russia",
+     "ukraine",
+     "cuba",
+     "year"
+    ],
+    "sources": [
+     {
+      "outlet": "BBC News",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "published": "2027-01-02T06:01:22+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 836,
+      "id": "S1"
+     },
+     {
+      "outlet": "The Guardian",
+      "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
+      "link": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends",
+      "published": "2027-01-02T00:12:06+00:00",
+      "kind": "reporting",
+      "lang": "en",
+      "words": 421,
+      "id": "S2"
+     }
+    ],
+    "also": [
+     {
+      "outlet": "The Guardian",
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "kind": "reporting",
+      "published": "2027-01-01T13:26:36+00:00"
+     },
+     {
+      "outlet": "Al Jazeera",
+      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+      "kind": "opinion",
+      "published": "2027-01-02T07:00:06+00:00"
+     }
+    ],
+    "fetch_failures": [],
+    "mode": "brief",
+    "explained": {
+     "headline": "Global tensions rise as holiday truce ends in Ukraine",
+     "parts": {
+      "happened": [
+       {
+        "text": "Ukraine and Russia accused each other of violating a 48-hour New Year truce with drone attacks and shelling.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The military general staff of Ukraine reported that Russian forces killed at least six civilians and wounded 15 since the truce began late on 30 December.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "A Russian defence ministry statement accused Ukraine of one missile attack, drone strikes and shelling.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "background": [
+       {
+        "text": "The ceasefire was one of the few concrete gains of long United States-led negotiations intended to bring closer an end to the nearly five-year-old war.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "Negotiations between the warring parties have also produced a series of prisoner swaps.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       },
+       {
+        "text": "The conflict escalated significantly when Russia invaded Ukraine in February 2022.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "matters": [
+       {
+        "text": "A spokesperson for United States European Command acknowledged activity on the line of contact but hailed the lack of major long-range strikes as a notable milestone and confidence-building measure.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ],
+      "uncertain": [
+       {
+        "text": "Reuters could not verify the battlefield reports issued by either side.",
+        "kind": "fact",
+        "cites": [
+         "S2"
+        ]
+       }
+      ]
+     },
+     "terms": [
+      {
+       "term": "United States European Command",
+       "definition": "A unified combatant command of the United States military responsible for operations across Europe."
+      },
+      {
+       "term": "United Nations",
+       "definition": "An international organisation designed to maintain international peace and security."
+      }
+     ],
+     "complete": false,
+     "report": {
+      "removed": [
+       {
+        "id": "matters.0",
+        "text": "David Miliband warned that 2027 is shaping up to be a dangerous year because global connectivity causes ripple effects like energy price increases in the United Kingdom from the war in Iran.",
+        "why": [
+         "quote not found in S1"
+        ]
+       },
+       {
+        "id": "uncertain.1",
+        "text": "David Miliband stated that the specific weapons systems, their origin and capabilities regarding the United States strike against Cuba remain unclear.",
+        "why": [
+         "unsupported",
+         "The evidence attribute the quote to an anonymous context, not David Miliband."
+        ]
+       }
+      ],
+      "checked": 9,
+      "coherence": null
+     }
+    },
+    "brief": {
+     "reports": [
+      {
+       "outlet": "The Guardian",
+       "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+       "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+       "excerpt": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people”. …",
+       "kind": "reporting",
+       "published": "2027-01-01T13:26:36+00:00",
+       "lang": "en"
+      }
+     ]
+    },
+    "why": "too little survived checking"
+   }
+  ],
+  "clusters_found": 9,
+  "items": 360,
+  "sources_ok": 8,
+  "sources_active": 8,
+  "sources_failed": [],
+  "notes": [],
+  "models": {
+   "writer": "gemini-3.5-flash-lite",
+   "judge": "gemini-3.1-flash-lite"
+  }
+ }
+}
